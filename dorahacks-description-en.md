@@ -24,9 +24,6 @@ max 1% per trade, 2% daily brake. The project also includes XLM forecasting
 (direction + confidence + reason + price source) and a realtime dashboard
 (price refreshes every 5 seconds, agent status every 10 seconds, no page reload).
 
-Note: the dashboard UI is in Indonesian because this product targets
-Indonesian users.
-
 ## Testnet proof (Stellar testnet — verify in the explorer)
 
 Explorer: https://stellar.expert/explorer/testnet

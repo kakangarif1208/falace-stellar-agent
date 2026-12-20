@@ -4,8 +4,6 @@ An AI agent for XLM trading and analysis on **Stellar testnet** + forecasting +
 an **x402 payment demo (USDC)** + a **realtime dashboard**. Built for the
 **Stellar Hacks: Full Orbit** hackathon (submission deadline Dec 29, 2026 20:00 UTC).
 
-> **Note:** the dashboard UI is in Indonesian because this product targets Indonesian users.
-
 > ⚠️ **TESTNET ONLY — ZERO real money, ZERO mainnet.** All accounts here are ephemeral
 > (created in memory, discarded when the process ends), and all XLM is valueless test XLM
 > from Friendbot. Never send real/mainnet assets to any address in this repo.
