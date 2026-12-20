@@ -64,6 +64,8 @@ npm run agent     # analysis + testnet paper trade (one run)
 npm run dashboard # realtime dashboard at http://localhost:8080
 ```
 
+The agent also runs automatically once an hour on a schedule, so the trade journal keeps growing.
+
 x402 demo (server + client) needs a testnet facilitator API key, generated
 free with no auth at https://channels.openzeppelin.com/testnet/gen — pass it
 as `X402_FACILITATOR_API_KEY` when starting the server (`npm run x402`).

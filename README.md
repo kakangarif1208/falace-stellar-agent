@@ -49,7 +49,8 @@ paper position (SL/TP) → check the daily brake → if the signal is BUY/SELL a
 the brake is not active, execute **1 paper trade** (a testnet payment to a new
 ephemeral account via `createAccount`, memo = short signal, max 28 characters) →
 write to `logs/`. Re-run any time; the agent never adds to a position that is
-already open in the same direction.
+already open in the same direction. The agent also runs automatically once an
+hour on a schedule, so the trade journal keeps growing without manual runs.
 
 ### 2. Realtime dashboard
 
