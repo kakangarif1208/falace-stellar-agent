@@ -1,162 +1,163 @@
 # falace-stellar-agent
 
-AI agent trading/analisa XLM di **Stellar testnet** + forecasting + demo pembayaran
-**x402 (USDC)** + dashboard **realtime**. Dibangun untuk hackathon
-**Stellar Hacks: Full Orbit** (deadline submit 29 Des 2026 20:00 UTC).
+An AI agent for XLM trading and analysis on **Stellar testnet** + forecasting +
+an **x402 payment demo (USDC)** + a **realtime dashboard**. Built for the
+**Stellar Hacks: Full Orbit** hackathon (submission deadline Dec 29, 2026 20:00 UTC).
 
-> ⚠️ **TESTNET SAJA — NOL uang asli, NOL mainnet.** Semua akun di sini ephemeral
-> (dibuat di memori, dibuang setelah proses selesai), semua XLM adalah test XLM
-> dari Friendbot yang tidak bernilai. Jangan pernah kirim aset asli/mainnet ke
-> alamat mana pun di repo ini.
+> **Note:** the dashboard UI is in Indonesian because this product targets Indonesian users.
 
-## Apa ini
+> ⚠️ **TESTNET ONLY — ZERO real money, ZERO mainnet.** All accounts here are ephemeral
+> (created in memory, discarded when the process ends), and all XLM is valueless test XLM
+> from Friendbot. Never send real/mainnet assets to any address in this repo.
 
-Agent membaca harga **XLM/USDT nyata** (Binance Vision, fallback CoinGecko),
-menghitung sinyal dari **RSI + support/resistance + tren SMA**, lalu mengeksekusi
-**paper trade** sebagai transaksi payment **testnet nyata** — setiap trade adalah
-transaksi Stellar sungguhan dengan memo berisi sinyal, jadi juri bisa memverifikasi
-tx hash-nya di explorer. Aturan risiko tim ditegakkan off-chain oleh agent:
-**maks 1% per trade, brake harian 2%**.
+## What is this
 
-## Fitur
+The agent reads the **live XLM/USDT price** (Binance Vision, CoinGecko fallback),
+computes signals from **RSI + support/resistance + SMA trend**, then executes
+**paper trades** as real testnet payment transactions — every trade is a genuine
+Stellar transaction with a memo carrying the signal, so judges can verify its
+tx hash in the explorer. The team's risk rules are enforced off-chain by the agent:
+**max 1% per trade, 2% daily brake**.
 
-| # | Fitur | Status |
+## Features
+
+| # | Feature | Status |
 |---|-------|--------|
-| 1 | Agent trading/analisa XLM (Node.js + `@stellar/stellar-sdk` 17.5.0) — sinyal RSI + S/R + tren, paper trade testnet nyata + memo sinyal, log JSON | ✅ Jalan, tx hash terverifikasi |
-| 2 | Forecasting XLM (arah naik/turun/netral + confidence + alasan + sumber harga) | ✅ Jalan, masuk log + dashboard |
-| 3 | Pembayaran x402 via facilitator resmi OpenZeppelin testnet (`@x402/express` + `@x402/stellar` v2.34.0) — endpoint berbayar $0.01 USDC testnet | ✅ Jalan end-to-end — settlement tx `9eecbd17…` terverifikasi, lihat § x402 |
-| 4 | Dashboard **realtime** — harga refresh tiap 5 detik, status agent tiap 10 detik, tanpa reload halaman | ✅ Jalan, bukti di bawah |
-| 5 | Soroban contract "TradeJournal" — jurnal trade on-chain (testnet) | ✅ Deployed testnet — contract `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`, lihat § Soroban |
+| 1 | XLM trading/analysis agent (Node.js + `@stellar/stellar-sdk` 17.5.0) — RSI + S/R + trend signals, real testnet paper trades + signal memo, JSON log | ✅ Working, tx hash verified |
+| 2 | XLM forecasting (up/down/neutral direction + confidence + reason + price source) | ✅ Working, in log + dashboard |
+| 3 | x402 payments via the official OpenZeppelin testnet facilitator (`@x402/express` + `@x402/stellar` v2.34.0) — paid endpoint, $0.01 testnet USDC | ✅ Working end-to-end — settlement tx `9eecbd17…` verified, see § x402 |
+| 4 | **Realtime dashboard** — price refreshes every 5 seconds, agent status every 10 seconds, no page reload | ✅ Working, proof below |
+| 5 | Soroban contract "TradeJournal" — on-chain trade journal (testnet) | ✅ Deployed on testnet — contract `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`, see § Soroban |
 
-## Cara menjalankan
+## How to run
 
-Prasyarat: **Node.js ≥ 22.12.0**. Tidak ada build step, tidak ada `.env`.
+Prerequisites: **Node.js ≥ 22.12.0**. No build step, no `.env` file.
 
 ```bash
-git clone <repo-ini>
+git clone <this-repo>
 cd falace-stellar-agent
 npm install
 ```
 
-### 1. Agent (analisa + paper trade testnet)
+### 1. Agent (analysis + testnet paper trades)
 
 ```bash
 npm run agent
-# atau tanpa transaksi (cek sinyal saja): npm run agent:dry
+# or without a transaction (signal check only): npm run agent:dry
 ```
 
-Satu run = ambil harga nyata → hitung sinyal → forecast → cek posisi paper yang
-terbuka (SL/TP) → cek brake harian → kalau sinyal BUY/SELL dan brake belum aktif,
-eksekusi **1 paper trade** (payment testnet ke akun ephemeral baru via
-`createAccount`, memo = sinyal singkat, maks 28 karakter) → tulis `logs/`.
-Jalankan ulang kapan saja; agent tidak menambah posisi searah yang sudah terbuka.
+One run = fetch the live price → compute the signal → forecast → check the open
+paper position (SL/TP) → check the daily brake → if the signal is BUY/SELL and
+the brake is not active, execute **1 paper trade** (a testnet payment to a new
+ephemeral account via `createAccount`, memo = short signal, max 28 characters) →
+write to `logs/`. Re-run any time; the agent never adds to a position that is
+already open in the same direction.
 
-### 2. Dashboard realtime
+### 2. Realtime dashboard
 
 ```bash
 npm run dashboard
-# buka http://localhost:8080
+# open http://localhost:8080
 ```
 
-Server kecil tanpa dependensi (`tools/serve.js`) yang:
+A small dependency-free server (`tools/serve.js`) that:
 
-- menyajikan `dashboard/index.html`,
-- `GET /api/status` — membaca `logs/trades.json` + `logs/state.json` **langsung
-  dari disk setiap request**, jadi dashboard ikut berubah begitu agent selesai
-  jalan (tanpa restart server, tanpa reload halaman),
-- `GET /api/price` — mem-proxy harga XLM dari Binance Vision (ticker 24j +
-  klines 1h untuk sparkline), fallback CoinGecko — proxy ini menghindari CORS.
+- serves `dashboard/index.html`,
+- `GET /api/status` — reads `logs/trades.json` + `logs/state.json` **straight
+  from disk on every request**, so the dashboard updates as soon as the agent
+  finishes a run (no server restart, no page reload),
+- `GET /api/price` — proxies the XLM price from Binance Vision (24h ticker +
+  1h klines for the sparkline), CoinGecko fallback — this proxy avoids CORS.
 
-Dashboard fetch `/api/price` tiap **5 detik** dan `/api/status` tiap **10 detik**
-dan update DOM. Yang tampil live: harga XLM + perubahan 24j + volume 24j +
-high/low, status agent (terakhir jalan jam berapa), sinyal terakhir + RSI +
-support/resistance + alasan, posisi paper trade terbuka, riwayat trade dari log,
-forecast terbaru, plus indikator **LIVE** + timestamp update terakhir.
+The dashboard fetches `/api/price` every **5 seconds** and `/api/status` every
+**10 seconds** and updates the DOM. Shown live: XLM price + 24h change + 24h
+volume + high/low, agent status (when it last ran), latest signal + RSI +
+support/resistance + reason, open paper trade position, trade history from the log,
+latest forecast, plus a **LIVE** indicator + last-update timestamp.
 
-> `file://` saja **tidak cukup** untuk dashboard realtime (fetch ke API akan
-> diblokir CORS / file lokal) — selalu jalankan via `npm run dashboard`.
+> Plain `file://` is **NOT enough** for the realtime dashboard (fetches to the API
+> will be blocked by CORS / local files) — always run it via `npm run dashboard`.
 
-### 3. Forecast saja
+### 3. Forecast only
 
 ```bash
 npm run forecast
 ```
 
-### 4. Demo x402 (server + client)
+### 4. x402 demo (server + client)
 
 ```bash
-# Terminal 1 — server (butuh API key facilitator testnet, generate gratis tanpa auth):
-curl https://channels.openzeppelin.com/testnet/gen   # salin "apiKey"-nya
+# Terminal 1 — server (needs a testnet facilitator API key, generated free with no auth):
+curl https://channels.openzeppelin.com/testnet/gen   # copy its "apiKey"
 X402_FACILITATOR_API_KEY=<key> npm run x402
-# Terminal 2 — cek 402:
+# Terminal 2 — check for 402:
 curl -i http://localhost:3000/premium-signal
-# Terminal 3 — client (butuh USDC testnet, lihat bawah):
+# Terminal 3 — client (needs testnet USDC, see below):
 node src/x402-client.js http://localhost:3000/premium-signal
 ```
 
-**Status jujur x402 (20 Des 2026):** server **terbukti** menjawab `HTTP 402` +
-header `PAYMENT-REQUIRED` (scheme `exact`, network `stellar:testnet`,
-amount `100000` = $0.01 USDC 7 desimal, aset = kontrak USDC testnet
-`CBIELTK6...`, `areFeesSponsored: true`). Client **terbukti** sampai titik
-menunggu dana: membuat payer ephemeral, fund XLM via Friendbot, pasang trustline
-USDC, lalu polling saldo. **Pembayaran penuh SELESAI 20 Des 2026 ~23:35 WIB**
-(lihat bawah) — Circle faucet butuh captcha dan tidak bisa di-script, jadi
-klaim USDC-nya langkah manual.
+**Honest x402 status (Dec 20, 2026):** the server is **proven** to answer `HTTP 402` +
+the `PAYMENT-REQUIRED` header (scheme `exact`, network `stellar:testnet`,
+amount `100000` = $0.01 USDC, 7 decimals, asset = testnet USDC contract
+`CBIELTK6...`, `areFeesSponsored: true`). The client is **proven** to reach the
+point of waiting for funds: it creates an ephemeral payer, funds XLM via Friendbot,
+installs the USDC trustline, then polls the balance. **Full payment COMPLETED
+Dec 20, 2026 ~23:35 WIB** (see below) — the Circle faucet requires a captcha and
+cannot be scripted, so claiming USDC is a manual step.
 
-**Bug yang ketemu + diperbaiki (20 Des 2026 ~23:23 WIB):** USDC 20 akhirnya masuk
-ke payer pertama, client lanjut bayar, tapi facilitator **gagal settle**:
-`Stellar trustline is missing for account GBYIDBJ5... (payTo) — HostError:
-Error(Contract, #13)`. Penyebab: server membuat akun penerima (`payTo`) acak
-tapi tidak pernah di-fund / dipasangi trustline USDC, jadi facilitator tidak
-bisa mengirim USDC ke sana. Perbaikan: server kini fund `payTo` via Friendbot +
-pasang trustline USDC saat startup (`preparePayTo()` di `src/x402-server.js`,
-fail-fast) — terverifikasi di Horizon (trustline ada, XLM 10.000). 20 USDC
-pertama nyangkut di payer lama (key ephemeral hilang bersama proses yang mati;
-testnet, tanpa nilai).
+**Bug found and fixed (Dec 20, 2026 ~23:23 WIB):** the 20 USDC finally arrived in
+the first payer, the client proceeded to pay, but the facilitator **failed to
+settle**: `Stellar trustline is missing for account GBYIDBJ5... (payTo) — HostError:
+Error(Contract, #13)`. Cause: the server created a random receiver account (`payTo`)
+but never funded it or installed a USDC trustline, so the facilitator could not
+send USDC to it. Fix: the server now funds `payTo` via Friendbot + installs the
+USDC trustline at startup (`preparePayTo()` in `src/x402-server.js`, fail-fast) —
+verified on Horizon (trustline present, XLM 10,000). The first 20 USDC is stuck in
+the old payer (its ephemeral key was lost when the process died; testnet, no value).
 
-**PEMBAYARAN PENUH SELESAI (20 Des 2026 ~23:35 WIB):** percobaan ulang dengan
-payer baru `GADKDOF5GMI7B7N5UWBNHB4ESQLXMKYGARFLIKR77UTPC7MEJTA2TIWG` — USDC 20
-masuk (~10 menit), client bayar $0,01, facilitator settle, server jawab HTTP 200
-`{"paid":true}`. Tx settlement (terverifikasi via Horizon, `successful: true`,
+**FULL PAYMENT COMPLETED (Dec 20, 2026 ~23:35 WIB):** retry with a new payer
+`GADKDOF5GMI7B7N5UWBNHB4ESQLXMKYGARFLIKR77UTPC7MEJTA2TIWG` — 20 USDC arrived
+(~10 minutes), the client paid $0.01, the facilitator settled, the server answered
+HTTP 200 `{"paid":true}`. Settlement tx (verified via Horizon, `successful: true`,
 ledger 6352176): `9eecbd176ba8c863553220566d3bbf7faa9b9ca618ad34533db4b487046bf697` —
-contract call `transfer` USDC 0,01 (100000, 7 desimal) dari payer ke payTo
-`GD24YFXDXPN3H776AUPY2WOP4DSUJNX2HQG5VAINHIXJVWGYSUQSQYHF`; saldo payer sesudahnya
-19,99 USDC. x402 kini lengkap end-to-end (402 → sign → settle → 200).
+contract call `transfer` of 0.01 USDC (100000, 7 decimals) from payer to payTo
+`GD24YFXDXPN3H776AUPY2WOP4DSUJNX2HQG5VAINHIXJVWGYSUQSQYHF`; payer balance
+afterwards 19.99 USDC. x402 is now complete end-to-end (402 → sign → settle → 200).
 
-**Langkah manual Kakang (~1 menit, dari HP) untuk menyelesaikan pembayaran:**
+**Kakang's manual step (~1 minute, from a phone) to complete the payment:**
 
-1. Jalankan `node src/x402-client.js` — catat **alamat payer** yang dicetak
-   (akun testnet sekali pakai, ephemeral).
-2. Buka https://faucet.circle.com/ di HP → pilih network **Stellar, Testnet**.
-3. Paste alamat payer itu → selesaikan captcha → klaim.
-4. Script mendeteksi saldo USDC (poll tiap 15 detik, maks 20 menit), lalu
-   otomatis: request → 402 → sign auth-entry → kirim `PAYMENT-SIGNATURE` →
-   facilitator settle → cetak hasil + tx hash.
+1. Run `node src/x402-client.js` — note the **payer address** it prints
+   (a one-time-use testnet account, ephemeral).
+2. Open https://faucet.circle.com/ on a phone → select network **Stellar, Testnet**.
+3. Paste that payer address → solve the captcha → claim.
+4. The script detects the USDC balance (polls every 15 seconds, max 20 minutes), then
+   automatically: request → 402 → sign auth-entry → send `PAYMENT-SIGNATURE` →
+   facilitator settles → prints the result + tx hash.
 
-Yang **sudah dicoba dan GAGAL** (jadi jangan ulangi): Friendbot dengan parameter
-`?addr=<G>&asset=USDC:<issuer>` — dijawab HTTP 200 tapi transaksi yang dikirim
-tetap **10.000 XLM, 0 USDC** (tx
+What was tried and **FAILED** (so don't repeat it): Friendbot with the parameter
+`?addr=<G>&asset=USDC:<issuer>` — answered HTTP 200 but the transaction it sent
+was still **10,000 XLM, 0 USDC** (tx
 `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9`).
-Parameter `asset` diabaikan Friendbot.
+Friendbot ignores the `asset` parameter.
 
 ## Soroban — contract "TradeJournal" (testnet)
 
-Jurnal trade on-chain: setiap trade yang dibuat agent dicatat di blockchain
-(melalui contract), jadi riwayat trade bisa diverifikasi siapa pun dari chain —
-bukan cuma dari log lokal. Kode contract di `contracts/trade-journal/`
-(Rust + `soroban-sdk` 30, 4 unit test lolos).
+On-chain trade journal: every trade the agent makes is recorded on the blockchain
+(via the contract), so anyone can verify the trade history from the chain — not
+only from a local log. Contract code in `contracts/trade-journal/`
+(Rust + `soroban-sdk` 30, 4 unit tests passing).
 
 **Contract ID (testnet):** `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`
-([lihat di Stellar Lab](https://lab.stellar.org/r/testnet/contract/CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5))
+([view in Stellar Lab](https://lab.stellar.org/r/testnet/contract/CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5))
 
-**Bukti on-chain (terverifikasi via Horizon, `successful: true`):**
+**On-chain proof (verified via Horizon, `successful: true`):**
 
-| Keterangan | Tx hash |
+| Description | Tx hash |
 |---|---|
-| Deploy contract (ledger 6352749, 21 Des 2026 00:23 WIB) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
-| `record_trade` trade paper pertama — BUY XLM @ $0.1170, 20 Des 2026 23:02 WIB (ledger 6352752) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
+| Deploy contract (ledger 6352749, Dec 21, 2026 00:23 WIB) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
+| `record_trade` of the first paper trade — BUY XLM @ $0.1170, Dec 20, 2026 23:02 WIB (ledger 6352752) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
 
-**Verifikasi baca-balik (langsung dari ledger testnet):**
+**Read-back verification (straight from the testnet ledger):**
 
 ```json
 get_trade(0) → {"entry_price":"1170000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797782576}
@@ -164,151 +165,153 @@ trade_count  → 1
 get_stats    → {"losses":0,"total_pnl":"0","total_trades":1,"wins":0}
 ```
 
-**Fungsi contract:** `record_trade(symbol, side, entry_price, exit_price,
-pnl, timestamp)` → index trade (harga & P/L integer × 1e7, misal $0.1170 =
-`1170000`, tanpa float agar deterministik); `get_trade(index)`;
-`trade_count()`; `get_stats()` (total trade, total P/L, menang, kalah).
-Validasi: `entry_price` harus > 0, `side` harus `buy`/`sell`.
+**Contract functions:** `record_trade(symbol, side, entry_price, exit_price,
+pnl, timestamp)` → trade index (prices & P/L are integers × 1e7, e.g. $0.1170 =
+`1170000`, no floats so it stays deterministic); `get_trade(index)`;
+`trade_count()`; `get_stats()` (total trades, total P/L, wins, losses).
+Validation: `entry_price` must be > 0, `side` must be `buy`/`sell`.
 
-**Bangun & deploy ulang (butuh Rust ≥ 1.84 + Stellar CLI 30.x):**
+**Rebuild & redeploy (requires Rust ≥ 1.84 + Stellar CLI 30.x):**
 
 ```bash
 cd contracts/trade-journal
 rustup target add wasm32v1-none
-cargo test -p trade-journal   # 4 test
+cargo test -p trade-journal   # 4 tests
 stellar contract build        # → target/wasm32v1-none/release/trade_journal.wasm
-stellar keys generate <nama> --network testnet --fund   # akun deployer ephemeral
+stellar keys generate <name> --network testnet --fund   # ephemeral deployer account
 stellar contract deploy --wasm target/wasm32v1-none/release/trade_journal.wasm \
-  --source-account <nama> --network testnet
-# Catat trade (contoh: trade paper pertama):
+  --source-account <name> --network testnet
+# Record a trade (example: the first paper trade):
 stellar contract invoke --id <CONTRACT_ID> --network testnet \
-  --source-account <nama> -- record_trade \
+  --source-account <name> -- record_trade \
   --symbol XLM --side buy --entry-price 1170000 --exit-price 0 --pnl 0 \
   --timestamp 1797782576
 ```
 
-**Catatan jujur:** deploy dari server ini butuh trik — Stellar CLI tidak bisa
-lewat egress proxy server ini (`client error (Connect)`), jadi deploy memakai
-forward proxy lokal kecil `contracts/trade-journal/rpc-proxy.py` (meneruskan
-JSON-RPC ke `https://soroban-testnet.stellar.org` via curl) dan flag
+**Honest note:** deploying from this server needs a workaround — the Stellar CLI
+cannot go through this server's egress proxy (`client error (Connect)`), so deploys
+use a small local forward proxy, `contracts/trade-journal/rpc-proxy.py` (which relays
+JSON-RPC to `https://soroban-testnet.stellar.org` via curl), plus the flags
 `--rpc-url http://127.0.0.1:8899 --network-passphrase "Test SDF Network ;
-September 2015"`. Di laptop/VPS biasa, deploy langsung tanpa proxy.
-Secret key akun deployer ephemeral sudah dibuang setelah deploy (file identity
-dihapus); hanya alamat publiknya yang tercatat di repo ini. Entri journal
-tersimpan di persistent storage — seperti semua data Soroban, ada TTL-nya;
-perpanjang dengan `stellar contract extend` bila jurnal harus hidup lama.
+September 2015"`. On a normal laptop/VPS, deploy directly without the proxy.
+The ephemeral deployer account's secret key was discarded after deployment
+(identity file deleted); only its public address is recorded in this repo. Journal
+entries live in persistent storage — like all Soroban data, they have a TTL;
+extend it with `stellar contract extend` if the journal must live longer.
 
-## Transaksi testnet yang sudah terjadi (verifikasi di explorer)
+## Testnet transactions so far (verify in the explorer)
 
 Explorer: https://stellar.expert/explorer/testnet
 
-| Keterangan | Tx hash |
+| Description | Tx hash |
 |---|---|
-| **Paper trade agent — BUY 51.2820513 XLM, memo `BUY RSI42 S0.1170`** (ledger 6351784, sukses, terverifikasi ulang via Horizon) | `9784bbe7b980b22c838c1f37195cb8fc2104a4256a57d5481335c543b176326f` |
-| Friendbot fund akun agent | `19d8528fa0302fb5ee5f7564509ad07f233fb4df8dddef2d96ec82b8a50db52c` |
-| Percobaan Friendbot USDC (hasil: 10.000 XLM, 0 USDC — parameter diabaikan) | `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9` |
-| **Soroban TradeJournal — deploy contract** (ledger 6352749, sukses) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
-| **Soroban TradeJournal — `record_trade` trade paper pertama** (BUY XLM @ $0.1170, ledger 6352752, sukses) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
+| **Agent paper trade — BUY 51.2820513 XLM, memo `BUY RSI42 S0.1170`** (ledger 6351784, successful, re-verified via Horizon) | `9784bbe7b980b22c838c1f37195cb8fc2104a4256a57d5481335c543b176326f` |
+| Friendbot funding of the agent account | `19d8528fa0302fb5ee5f7564509ad07f233fb4df8dddef2d96ec82b8a50db52c` |
+| Friendbot USDC attempt (result: 10,000 XLM, 0 USDC — parameter ignored) | `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9` |
+| **Soroban TradeJournal — contract deploy** (ledger 6352749, successful) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
+| **Soroban TradeJournal — `record_trade` of the first paper trade** (BUY XLM @ $0.1170, ledger 6352752, successful) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
 
-- Alamat agent (run pertama, ephemeral — secret sudah dibuang):
+- Agent address (first run, ephemeral — secret discarded):
   `GDJ437GOF4KYLIAWHYDUCUQP45ZJAVQLUZQKP6KFV52BYRUAUC4KQMUH`
-- Akun tujuan paper trade (ephemeral, `createAccount` 51.2820513 XLM):
+- Paper-trade destination account (ephemeral, `createAccount` 51.2820513 XLM):
   `GCWGPFWTBDZG54E4Q6TPNPW2T35S3C32ICOJFFTT3WCCTN4HDVISMERJ`
 
-## Bukti realtime dashboard (20 Des 2026 ~23:03 WIB)
+## Realtime dashboard proof (Dec 20, 2026 ~23:03 WIB)
 
-Dua fetch `/api/price` berselang 6 detik — angka **berubah**, bukan tempelan:
+Two `/api/price` fetches 6 seconds apart — the numbers **changed**, they are not
+pasted in:
 
 | | Fetch #1 (16:03:07Z) | Fetch #2 (16:03:14Z) |
 |---|---|---|
-| Harga XLM | $0.1170 | **$0.1171** |
-| Perubahan 24j | -2.174% | **-2.09%** |
-| Volume 24j | 33.245.945 XLM | **33.248.043 XLM** |
+| XLM price | $0.1170 | **$0.1171** |
+| 24h change | -2.174% | **-2.09%** |
+| 24h volume | 33,245,945 XLM | **33,248,043 XLM** |
 
-Dan `/api/status` ikut berubah **tanpa restart server dashboard**: `runs: 1` →
-`runs: 2` setelah agent dijalankan kedua kalinya (run ke-2 mencatat sinyal BUY
-lagi tapi melewati trade karena posisi BUY sudah terbuka).
+And `/api/status` changed too, **without restarting the dashboard server**: `runs: 1` →
+`runs: 2` after the agent ran a second time (the second run recorded another BUY
+signal but skipped the trade because a BUY position was already open).
 
-## Cara kerja
+## How it works
 
 ```
-Harga nyata (Binance Vision / CoinGecko)
+Live price (Binance Vision / CoinGecko)
         │  src/price.js
         ▼
-Sinyal: RSI(14) 1h + 15m, support/resistance 24j, SMA20 vs SMA50   src/signals.js
-  BUY  = RSI < 45 di kedua timeframe + harga ≤1,5% di atas support
-  SELL = RSI > 60 + harga ≤1,5% di bawah resistance
-  selain itu HOLD (agent tidak memaksakan trade)
+Signal: RSI(14) 1h + 15m, 24h support/resistance, SMA20 vs SMA50   src/signals.js
+  BUY  = RSI < 45 on both timeframes + price ≤1.5% above support
+  SELL = RSI > 60 + price ≤1.5% below resistance
+  otherwise HOLD (the agent never forces a trade)
         │
         ▼
-Forecast skor gabungan (RSI 40 + tren 30 + momentum 24j 30)        src/forecast.js
+Forecast combined score (RSI 40 + trend 30 + 24h momentum 30)      src/forecast.js
         │
         ▼
-Risk engine: modal paper $60, notional $6/trade, SL 10% → risiko $0,60 (1%),
-TP 20%, brake harian 2% ($1,20)                                    src/agent.js
+Risk engine: $60 paper capital, $6 notional/trade, SL 10% → $0.60 risk (1%),
+TP 20%, 2% daily brake ($1.20)                                     src/agent.js
         │
         ▼
-Stellar testnet: Friendbot → createAccount (akun baru) + memo sinyal
+Stellar testnet: Friendbot → createAccount (new account) + signal memo
         │  Horizon https://horizon-testnet.stellar.org, setTimeout(180)
         ▼
-logs/trades.json + logs/state.json  →  dashboard realtime (tools/serve.js)
+logs/trades.json + logs/state.json  →  realtime dashboard (tools/serve.js)
 ```
 
-**Paper trade, jujur soal maknanya:** transaksi on-chain adalah *jurnal* sinyal —
-payment testnet ke akun ephemeral baru dengan memo sinyal. Posisi paper
-(entry, SL, TP, P/L USD) dilacak off-chain di `logs/state.json`; settlement
-SL/TP dievaluasi tiap run agent terhadap harga live. Transaksi testnet tidak
-memindahkan nilai ekonomi apa pun.
+**Paper trade — an honest note on what it means:** the on-chain transaction is a
+*signal journal* — a testnet payment to a new ephemeral account with a signal memo.
+The paper position (entry, SL, TP, P/L in USD) is tracked off-chain in
+`logs/state.json`; SL/TP settlement is evaluated on every agent run against the
+live price. Testnet transactions move no economic value whatsoever.
 
-## Struktur repo
+## Repository structure
 
 ```
 falace-stellar-agent/
 ├── src/
-│   ├── agent.js        # agent utama: sinyal + risk + eksekusi testnet + log
-│   ├── price.js        # harga XLM (Binance Vision, fallback CoinGecko)
-│   ├── signals.js      # RSI, SMA, support/resistance, logika sinyal
-│   ├── forecast.js     # forecasting XLM (bisa jalan sendiri)
-│   ├── x402-server.js  # server demo x402 (Express + @x402/express, USDC $0.01)
-│   └── x402-client.js  # client x402: fund, trustline, tunggu USDC, bayar
+│   ├── agent.js        # main agent: signals + risk + testnet execution + logging
+│   ├── price.js        # XLM price (Binance Vision, CoinGecko fallback)
+│   ├── signals.js      # RSI, SMA, support/resistance, signal logic
+│   ├── forecast.js     # XLM forecasting (can run standalone)
+│   ├── x402-server.js  # x402 demo server (Express + @x402/express, $0.01 USDC)
+│   └── x402-client.js  # x402 client: fund, trustline, wait for USDC, pay
 ├── dashboard/
-│   └── index.html      # dashboard realtime (auto-refresh 5s/10s, tanpa reload)
+│   └── index.html      # realtime dashboard (auto-refresh 5s/10s, no reload)
 ├── tools/
-│   └── serve.js        # server dashboard realtime (Node http, tanpa dependensi)
+│   └── serve.js        # realtime dashboard server (Node http, no dependencies)
 ├── logs/
-│   ├── trades.json     # riwayat run agent (sinyal, forecast, trade, tx hash)
-│   └── state.json      # posisi paper terbuka + P/L harian
+│   ├── trades.json     # agent run history (signals, forecast, trades, tx hashes)
+│   └── state.json      # open paper position + daily P/L
 ├── package.json
 └── README.md
 ```
 
-## Keamanan
+## Security
 
-- **Secret key tidak pernah ditulis** ke file, log, kode, atau laporan. Keypair
-  dibuat dengan `Keypair.random()` di memori proses dan hilang saat proses
-  selesai. Yang dicatat hanya public address + tx hash.
-- **Tidak ada file `.env`** dan tidak ada secret di repo ini. API key facilitator
-  x402 testnet hanya lewat environment variable saat menjalankan server.
-- Testnet saja; tidak ada kode yang menyentuh mainnet.
-- Gotcha yang ditangani: payment ke akun baru gagal `op_no_destination` → pakai
-  `createAccount`; `setTimeout(180)` (bukan 30, sempat `tx_too_late`); memo teks
-  maks 28 byte; Horizon rate limit 3.600 req/jam/IP (agent hanya beberapa request
-  per run); `api.binance.com` 451 → pakai `data-api.binance.vision`.
+- **Secret keys are never written** to any file, log, code, or report. Keypairs
+  are created with `Keypair.random()` in process memory and vanish when the process
+  ends. Only public addresses + tx hashes are recorded.
+- **There is no `.env` file** and no secret anywhere in this repo. The testnet x402
+  facilitator API key is passed only as an environment variable when starting the server.
+- Testnet only; no code touches mainnet.
+- Gotchas handled: payments to a new account fail with `op_no_destination` → use
+  `createAccount`; `setTimeout(180)` (not 30 — `tx_too_late` happened once); text
+  memos max 28 bytes; Horizon rate limit 3,600 req/hour/IP (the agent makes only a
+  few requests per run); `api.binance.com` returns 451 → use `data-api.binance.vision`.
 
-## Yang belum selesai / risiko
+## Known limitations / risks
 
-1. **Sinyal BUY vs forecast "turun" pada run pertama** — keduanya dihitung dari
-   indikator yang sama tapi bobot berbeda (sinyal: RSI oversold di support;
-   forecast: tren SMA + momentum 24j negatif). Ini diekspos apa adanya di log
-   dan dashboard, bukan disembunyikan. Penjelasan desain: sinyal ini
-   **mean-reversion** (beli saat RSI oversold di support), sedangkan forecast
-   **tren-following** (ikut arah SMA + momentum) — keduanya bisa berbeda dan itu
-   by design, bukan bug. Sinyal ini paper trade, bukan rekomendasi.
-2. **Testnet di-reset berkala** (sekitar tiap kuartal) — akun dan riwayat testnet
-   bisa hilang saat reset; tx hash di README ini merujuk ke state testnet saat ini.
-3. Dashboard realtime butuh server (`npm run dashboard`); tidak bisa hanya
-   `file://` + reload manual.
+1. **BUY signal vs a "down" forecast on the first run** — both are computed from
+   the same indicators with different weights (signal: RSI oversold at support;
+   forecast: SMA trend + negative 24h momentum). This is shown as-is in the log
+   and dashboard, not hidden. Design note: the signal is **mean-reversion** (buy
+   when RSI is oversold at support), while the forecast is **trend-following**
+   (follows the SMA direction + momentum) — they can disagree, and that is by
+   design, not a bug. This signal is a paper trade, not a recommendation.
+2. **Testnet is reset periodically** (roughly every quarter) — testnet accounts and
+   history can disappear on reset; the tx hashes in this README refer to the
+   current testnet state.
+3. The realtime dashboard needs its server (`npm run dashboard`); it cannot run
+   from plain `file://` with manual reloads.
 
-## Lisensi
+## License
 
 MIT
