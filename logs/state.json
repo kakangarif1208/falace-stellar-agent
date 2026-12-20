@@ -1,0 +1,15 @@
+{
+  "openPositions": [
+    {
+      "side": "BUY",
+      "entry": 0.117,
+      "notionalUsd": 6,
+      "amountXlm": 51.2820513,
+      "txHash": "9784bbe7b980b22c838c1f37195cb8fc2104a4256a57d5481335c543b176326f",
+      "openedAt": "2026-12-20T16:02:48.230Z"
+    }
+  ],
+  "dailyPnl": {
+    "2026-12-20": 0
+  }
+}
