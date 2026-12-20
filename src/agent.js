@@ -25,6 +25,7 @@ import { fileURLToPath } from "node:url";
 import { getSpotPrice, getKlines } from "./price.js";
 import { computeSignal } from "./signals.js";
 import { forecastXlm } from "./forecast.js";
+import { recordTradeOnChain } from "./journal.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
@@ -42,6 +43,13 @@ const STOP_PCT = 0.1; // SL 10% dari harga entry
 const TP_PCT = 0.2; // TP 20%
 
 const DRY_RUN = process.argv.includes("--dry-run");
+
+// TradeJournal v2 contract (testnet) — every executed paper trade is also
+// recorded on-chain here. The recorder key lives ONLY in the keystore file
+// (mode 600); if it is missing, on-chain recording is skipped with one log
+// line and the run continues — it never fails a run.
+const JOURNAL_CONTRACT_ID = "CCQHRBZFMFIBYHIQQKC52PVPBSZQ6DKNETA2EPCFWVWA6ZSDGRTDWI7A";
+const RECORDER_KEYSTORE = path.join(ROOT, "contracts", "trade-journal", "recorder-key.json");
 
 async function loadJson(file, fallback) {
   try {
@@ -186,6 +194,32 @@ async function main() {
         });
       } finally {
         // Secret key tidak pernah ditulis ke mana pun; keypair hilang bersama proses.
+      }
+
+      // 4b. Catat trade ini di jurnal on-chain (TradeJournal v2). Kegagalan
+      // di sini TIDAK menggagalkan run — trade tetap tercatat di log lokal.
+      try {
+        const j = await recordTradeOnChain({
+          contractId: JOURNAL_CONTRACT_ID,
+          trade: {
+            symbol: "XLM",
+            side: signal.action.toLowerCase(),
+            entryPrice: price,
+            exitPrice: 0,
+            pnlUsd: 0,
+            timestamp: Math.floor(Date.now() / 1000),
+          },
+          keystorePath: RECORDER_KEYSTORE,
+        });
+        if (j.skipped) {
+          console.log("On-chain journal: recorder keystore not found — skipping on-chain record (paper trade still logged locally).");
+        } else {
+          console.log(`On-chain journal: trade recorded (index ${j.index}, tx ${j.txHash})`);
+          run.trade.journalTxHash = j.txHash;
+          run.trade.journalIndex = j.index;
+        }
+      } catch (e) {
+        console.log(`On-chain journal: FAILED (${e.message}) — paper trade still logged locally.`);
       }
     }
   }
