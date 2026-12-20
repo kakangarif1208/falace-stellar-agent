@@ -36,19 +36,34 @@ Explorer: https://stellar.expert/explorer/testnet
   ledger 6352176, successful):
   `9eecbd176ba8c863553220566d3bbf7faa9b9ca618ad34533db4b487046bf697`
 
-## Soroban contract "TradeJournal" — deployed on Stellar testnet
+## Soroban contract "TradeJournal" v2 — deployed on Stellar testnet
 
-- Contract ID:
-  `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`
-- Deploy tx: `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b`
-  (ledger 6352749, successful)
+- Contract ID (v2, current):
+  `CCQHRBZFMFIBYHIQQKC52PVPBSZQ6DKNETA2EPCFWVWA6ZSDGRTDWI7A`
+- Deploy tx: `6658e4bd3741e653eb7ab509242045f35a305430c87e0f0624caabc36a36a779`
+  (ledger 6353368, successful)
+- `init(admin)` tx: `1317a6b41b66199034ae083ee04104b765365c1e7282dbdc8aaef17b1a6a79bc`
+  (ledger 6353371, successful)
 - `record_trade` tx (first paper trade recorded on-chain):
-  `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f`
-  (ledger 6352752, successful)
-- Functions: `record_trade`, `get_trade`, `trade_count`, `get_stats`.
+  `6a52147d7d1b0de9b357496c33b4e461bec0f7656c9c67ffdf0203814c037e61`
+  (ledger 6353376, successful)
+- Functions: `init`, `set_recorder`, `get_admin`, `get_recorder`,
+  `record_trade`, `get_trade`, `trade_count`, `get_stats`.
   Verified read-back: `get_trade(0)` returns BUY XLM @ $0.1170 (the first
-  paper trade). Source code in the repo under `contracts/trade-journal/`
-  (Rust, soroban-sdk, 4 unit tests passing).
+  paper trade), `trade_count` is 1. Source code in the repo under
+  `contracts/trade-journal/` (Rust, soroban-sdk, 9 unit tests passing).
+- **Access control (v2 security fix):** v1 let anyone call `record_trade`,
+  so anyone could write fake trades into the journal. v2 only allows the
+  designated recorder to record trades (signed call), only the admin can
+  rotate the recorder, and `init` runs exactly once. A fake `record_trade`
+  attempted from a random funded account was rejected before reaching the
+  chain — the exact error was `Missing signing key for account
+  GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7` (the recorder's
+  signature the contract demands), and `trade_count` stayed 1.
+- **v1 — superseded:** contract
+  `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5` (deploy tx
+  `ee8290dd…`, `record_trade` tx `544a4100…`) had no access control and was
+  replaced by v2; kept here as history.
 
 ## How to run
 

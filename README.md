@@ -25,7 +25,7 @@ tx hash in the explorer. The team's risk rules are enforced off-chain by the age
 | 2 | XLM forecasting (up/down/neutral direction + confidence + reason + price source) | ✅ Working, in log + dashboard |
 | 3 | x402 payments via the official OpenZeppelin testnet facilitator (`@x402/express` + `@x402/stellar` v2.34.0) — paid endpoint, $0.01 testnet USDC | ✅ Working end-to-end — settlement tx `9eecbd17…` verified, see § x402 |
 | 4 | **Realtime dashboard** — price refreshes every 5 seconds, agent status every 10 seconds, no page reload | ✅ Working, proof below |
-| 5 | Soroban contract "TradeJournal" — on-chain trade journal (testnet) | ✅ Deployed on testnet — contract `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`, see § Soroban |
+| 5 | Soroban contract "TradeJournal" v2 — on-chain trade journal with access control (testnet) | ✅ Deployed on testnet — contract `CCQHRBZFMFIBYHIQQKC52PVPBSZQ6DKNETA2EPCFWVWA6ZSDGRTDWI7A`, see § Soroban |
 
 ## How to run
 
@@ -139,22 +139,26 @@ was still **10,000 XLM, 0 USDC** (tx
 `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9`).
 Friendbot ignores the `asset` parameter.
 
-## Soroban — contract "TradeJournal" (testnet)
+## Soroban — contract "TradeJournal" v2 (testnet)
 
 On-chain trade journal: every trade the agent makes is recorded on the blockchain
 (via the contract), so anyone can verify the trade history from the chain — not
 only from a local log. Contract code in `contracts/trade-journal/`
-(Rust + `soroban-sdk` 30, 4 unit tests passing).
+(Rust + `soroban-sdk` 30, 9 unit tests passing). The agent records each executed
+paper trade automatically (`src/journal.js`); if the recorder keystore is
+missing, the agent skips the on-chain record with one log line and the run
+continues — recording never fails a run.
 
-**Contract ID (testnet):** `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`
-([view in Stellar Lab](https://lab.stellar.org/r/testnet/contract/CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5))
+**Contract ID (testnet, v2 — current):** `CCQHRBZFMFIBYHIQQKC52PVPBSZQ6DKNETA2EPCFWVWA6ZSDGRTDWI7A`
+([view in Stellar Lab](https://lab.stellar.org/r/testnet/contract/CCQHRBZFMFIBYHIQQKC52PVPBSZQ6DKNETA2EPCFWVWA6ZSDGRTDWI7A))
 
 **On-chain proof (verified via Horizon, `successful: true`):**
 
 | Description | Tx hash |
 |---|---|
-| Deploy contract (ledger 6352749, Dec 21, 2026 00:23 WIB) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
-| `record_trade` of the first paper trade — BUY XLM @ $0.1170, Dec 20, 2026 23:02 WIB (ledger 6352752) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
+| Deploy contract v2 (ledger 6353368, Dec 21, 2026 01:14 WIB) | `6658e4bd3741e653eb7ab509242045f35a305430c87e0f0624caabc36a36a779` |
+| `init(admin)` — admin + first recorder = deployer (ledger 6353371) | `1317a6b41b66199034ae083ee04104b765365c1e7282dbdc8aaef17b1a6a79bc` |
+| `record_trade` of the first paper trade — BUY XLM @ $0.1170, Dec 20, 2026 23:02 WIB (ledger 6353376) | `6a52147d7d1b0de9b357496c33b4e461bec0f7656c9c67ffdf0203814c037e61` |
 
 **Read-back verification (straight from the testnet ledger):**
 
@@ -162,27 +166,66 @@ only from a local log. Contract code in `contracts/trade-journal/`
 get_trade(0) → {"entry_price":"1170000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797782576}
 trade_count  → 1
 get_stats    → {"losses":0,"total_pnl":"0","total_trades":1,"wins":0}
+get_admin    → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
+get_recorder → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 ```
 
-**Contract functions:** `record_trade(symbol, side, entry_price, exit_price,
-pnl, timestamp)` → trade index (prices & P/L are integers × 1e7, e.g. $0.1170 =
-`1170000`, no floats so it stays deterministic); `get_trade(index)`;
-`trade_count()`; `get_stats()` (total trades, total P/L, wins, losses).
-Validation: `entry_price` must be > 0, `side` must be `buy`/`sell`.
+**Security fix in v2 (access control):** v1 let *anyone* call `record_trade`,
+so anyone could write fake trades into the journal. v2 closes that hole:
+`init(admin)` runs exactly once (a second init panics) and stores the admin;
+only the current recorder may call `record_trade` — they must sign the call
+(`recorder.require_auth()`); only the admin may rotate the recorder via
+`set_recorder(new)` (also signed). 9 unit tests cover the rules, including:
+a non-recorder's `record_trade` fails, the recorder's succeeds, a second
+`init` fails, `set_recorder` by a non-admin fails, and after rotation the old
+recorder fails while the new one succeeds.
+
+**Attack blocked — proven on testnet:** a fake `record_trade` (SELL XLM @
+$0.1200) attempted from a random funded account that is *not* the recorder
+was rejected before anything reached the chain. The Stellar CLI refused with
+the exact error: `Missing signing key for account
+GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7` — it could not
+produce the recorder's signature the contract demands. A Soroban RPC
+simulation of the same attempt confirms the host itself requires an
+authorization from the recorder address (`GACW2NJP…`) for that exact call,
+with the signature left `void` (unsigned). `trade_count` stayed 1 afterwards
+— the fake trade never landed.
+
+**Contract functions:** `init(admin)` (once only); `set_recorder(new)` (admin
+only, signed); `get_admin()`; `get_recorder()`; `record_trade(symbol, side,
+entry_price, exit_price, pnl, timestamp)` → trade index (prices & P/L are
+integers × 1e7, e.g. $0.1170 = `1170000`, no floats so it stays deterministic);
+`get_trade(index)`; `trade_count()`; `get_stats()` (total trades, total P/L,
+wins, losses). Validation: `entry_price` must be > 0, `side` must be
+`buy`/`sell`.
+
+**v1 — superseded (kept as history):** contract
+`CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`, deploy tx
+`ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` (ledger
+6352749), `record_trade` tx
+`544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` (ledger
+6352752). v1 had no access control — anyone could record a trade — so it was
+replaced by v2. Its one recorded trade (the same first paper trade) is
+preserved here for the record; the live journal is v2.
 
 **Rebuild & redeploy (requires Rust ≥ 1.84 + Stellar CLI 30.x):**
 
 ```bash
 cd contracts/trade-journal
 rustup target add wasm32v1-none
-cargo test -p trade-journal   # 4 tests
+cargo test -p trade-journal   # 9 tests
 stellar contract build        # → target/wasm32v1-none/release/trade_journal.wasm
-stellar keys generate <name> --network testnet --fund   # ephemeral deployer account
+# The v2 deployer/recorder key lives ONLY in contracts/trade-journal/recorder-key.json
+# (mode 600, gitignored, testnet only) — the agent reads it to record trades.
+# Deploy with that key as source account, then init with its public address:
 stellar contract deploy --wasm target/wasm32v1-none/release/trade_journal.wasm \
-  --source-account <name> --network testnet
+  --source-account <recorder-secret> --network testnet
+stellar contract invoke --id <CONTRACT_ID> --network testnet \
+  --source-account <recorder-secret> -- init \
+  --admin <recorder-public-key>
 # Record a trade (example: the first paper trade):
 stellar contract invoke --id <CONTRACT_ID> --network testnet \
-  --source-account <name> -- record_trade \
+  --source-account <recorder-secret> -- record_trade \
   --symbol XLM --side buy --entry-price 1170000 --exit-price 0 --pnl 0 \
   --timestamp 1797782576
 ```
@@ -193,10 +236,12 @@ use a small local forward proxy, `contracts/trade-journal/rpc-proxy.py` (which r
 JSON-RPC to `https://soroban-testnet.stellar.org` via curl), plus the flags
 `--rpc-url http://127.0.0.1:8899 --network-passphrase "Test SDF Network ;
 September 2015"`. On a normal laptop/VPS, deploy directly without the proxy.
-The ephemeral deployer account's secret key was discarded after deployment
-(identity file deleted); only its public address is recorded in this repo. Journal
-entries live in persistent storage — like all Soroban data, they have a TTL;
-extend it with `stellar contract extend` if the journal must live longer.
+Unlike v1 (whose deployer secret was discarded), the v2 recorder secret is kept
+in `contracts/trade-journal/recorder-key.json` (mode 600, gitignored, never
+committed) because the agent needs it to record future trades — it is testnet
+only and holds no real value. Journal entries live in persistent storage —
+like all Soroban data, they have a TTL; extend it with `stellar contract
+extend` if the journal must live longer.
 
 ## Testnet transactions so far (verify in the explorer)
 
@@ -209,6 +254,9 @@ Explorer: https://stellar.expert/explorer/testnet
 | Friendbot USDC attempt (result: 10,000 XLM, 0 USDC — parameter ignored) | `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9` |
 | **Soroban TradeJournal — contract deploy** (ledger 6352749, successful) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
 | **Soroban TradeJournal — `record_trade` of the first paper trade** (BUY XLM @ $0.1170, ledger 6352752, successful) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
+| **Soroban TradeJournal v2 — contract deploy** (ledger 6353368, successful) | `6658e4bd3741e653eb7ab509242045f35a305430c87e0f0624caabc36a36a779` |
+| **Soroban TradeJournal v2 — `init(admin)`** (ledger 6353371, successful) | `1317a6b41b66199034ae083ee04104b765365c1e7282dbdc8aaef17b1a6a79bc` |
+| **Soroban TradeJournal v2 — `record_trade` of the first paper trade** (BUY XLM @ $0.1170, ledger 6353376, successful) | `6a52147d7d1b0de9b357496c33b4e461bec0f7656c9c67ffdf0203814c037e61` |
 
 - Agent address (first run, ephemeral — secret discarded):
   `GDJ437GOF4KYLIAWHYDUCUQP45ZJAVQLUZQKP6KFV52BYRUAUC4KQMUH`

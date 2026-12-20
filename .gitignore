@@ -4,3 +4,4 @@ node_modules/
 .env.*
 tools-bin/
 contracts/trade-journal/target/
+contracts/trade-journal/recorder-key.json
