@@ -4,3 +4,5 @@ target
 # Local settings
 .soroban
 .stellar
+# v2 recorder keystore (testnet only) — never commit
+recorder-key.json
