@@ -59,6 +59,11 @@ npm run dashboard
 # open http://localhost:8080
 ```
 
+Live demo (public web page, snapshot 21 Dec 2026 01:49 WIB, in English):
+https://muse.ai/s/dashboard-stellar-public-xbg7iyxulxuaxur/nY8EIM_3Y5c7XpiKTgn5Y4NSRB12yGeZbWBQjNKi9jo
+— the full live dashboard runs from the repo as above; the public page is a
+snapshot with links to verify every transaction in the explorer.
+
 A small dependency-free server (`tools/serve.js`) that:
 
 - serves `dashboard/index.html`,
