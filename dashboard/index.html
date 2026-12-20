@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>falace-stellar-agent — Dashboard Realtime (Stellar Testnet)</title>
+<title>falace-stellar-agent — Realtime Dashboard (Stellar Testnet)</title>
 <style>
   :root { --bg:#0d0b1e; --card:#17132e; --card2:#1e1840; --text:#ece9ff; --muted:#a49ed1;
     --accent:#7c3aed; --gold:#f5c542; --green:#34d399; --red:#f87171; --border:#2c2560; }
@@ -43,7 +43,7 @@
 </head>
 <body>
 <header>
-  <h1>falace-stellar-agent <small>AI agent trading XLM — Stellar TESTNET (bukan mainnet, tanpa uang asli)</small></h1>
+  <h1>falace-stellar-agent <small>AI agent trading XLM — Stellar TESTNET (not mainnet, no real money)</small></h1>
   <div>
     <div class="live" id="liveBadge"><span class="dot"></span><span id="liveText">LIVE</span></div>
     <div class="updated" id="clock"></div>
@@ -52,59 +52,59 @@
 
 <main>
   <section class="card">
-    <h2>Harga XLM / USDT — live</h2>
+    <h2>XLM / USDT price — live</h2>
     <div class="big" id="price">—</div>
     <div id="change24h" class="muted">—</div>
     <canvas id="spark" width="600" height="64"></canvas>
-    <div class="row"><span>High 24j</span><b id="high24h">—</b></div>
-    <div class="row"><span>Low 24j</span><b id="low24h">—</b></div>
-    <div class="row"><span>Volume 24j</span><b id="vol24h">—</b></div>
-    <div class="row"><span>Sumber</span><b id="priceSource">—</b></div>
-    <div class="updated">Update harga: <span id="priceUpdated">—</span> (refresh tiap 5 detik)</div>
+    <div class="row"><span>24h high</span><b id="high24h">—</b></div>
+    <div class="row"><span>24h low</span><b id="low24h">—</b></div>
+    <div class="row"><span>24h volume</span><b id="vol24h">—</b></div>
+    <div class="row"><span>Source</span><b id="priceSource">—</b></div>
+    <div class="updated">Price updated: <span id="priceUpdated">—</span> (refreshes every 5 seconds)</div>
   </section>
 
   <section class="card">
-    <h2>Status agent &amp; sinyal terakhir</h2>
-    <div class="row"><span>Terakhir jalan</span><b id="lastRun">—</b></div>
-    <div class="row"><span>Total run</span><b id="totalRuns">—</b></div>
-    <div class="row"><span>Sinyal</span><b><span class="badge HOLD" id="signalBadge">—</span></b></div>
-    <div class="row"><span>Harga saat sinyal</span><b id="signalPrice">—</b></div>
+    <h2>Agent status &amp; latest signal</h2>
+    <div class="row"><span>Last run</span><b id="lastRun">—</b></div>
+    <div class="row"><span>Total runs</span><b id="totalRuns">—</b></div>
+    <div class="row"><span>Signal</span><b><span class="badge HOLD" id="signalBadge">—</span></b></div>
+    <div class="row"><span>Price at signal</span><b id="signalPrice">—</b></div>
     <div class="row"><span>RSI 1h / 15m</span><b id="signalRsi">—</b></div>
     <div class="row"><span>Support / Resistance</span><b id="signalSr">—</b></div>
-    <div class="row"><span>Tren</span><b id="signalTrend">—</b></div>
-    <div class="row"><span>Brake harian 2%</span><b id="brake">—</b></div>
-    <div class="row"><span>P/L hari ini</span><b id="pnlToday">—</b></div>
-    <div><strong>Alasan sinyal:</strong><ul id="signalReasons"><li>—</li></ul></div>
-    <div class="updated">Update status: <span id="statusUpdated">—</span> (refresh tiap 10 detik)</div>
+    <div class="row"><span>Trend</span><b id="signalTrend">—</b></div>
+    <div class="row"><span>2% daily brake</span><b id="brake">—</b></div>
+    <div class="row"><span>P/L today</span><b id="pnlToday">—</b></div>
+    <div><strong>Signal reasons:</strong><ul id="signalReasons"><li>—</li></ul></div>
+    <div class="updated">Status updated: <span id="statusUpdated">—</span> (refreshes every 10 seconds)</div>
   </section>
 
   <section class="card">
     <h2>Forecast XLM</h2>
     <div class="big" id="forecastDir">—</div>
     <div class="row"><span>Confidence</span><b id="forecastConf">—</b></div>
-    <div class="row"><span>Skor</span><b id="forecastScore">—</b></div>
-    <div><strong>Alasan:</strong><ul id="forecastReasons"><li>—</li></ul></div>
-    <div class="muted">Forecast statistik dari indikator teknikal, BUKAN jaminan. Bukan nasihat keuangan.</div>
+    <div class="row"><span>Score</span><b id="forecastScore">—</b></div>
+    <div><strong>Reasons:</strong><ul id="forecastReasons"><li>—</li></ul></div>
+    <div class="muted">Statistical forecast from technical indicators — NOT a guarantee. Not financial advice.</div>
   </section>
 
   <section class="card">
-    <h2>Posisi paper trade terbuka</h2>
-    <div id="positions"><p class="muted">Tidak ada posisi terbuka.</p></div>
+    <h2>Open paper trade positions</h2>
+    <div id="positions"><p class="muted">No open positions.</p></div>
   </section>
 
   <section class="card" style="grid-column:1/-1">
-    <h2>Riwayat run &amp; trade (dari log agent — live)</h2>
+    <h2>Run &amp; trade history (from agent logs — live)</h2>
     <table>
-      <thead><tr><th>Waktu</th><th>Harga</th><th>Sinyal</th><th>Forecast</th><th>Trade / Tx Hash</th></tr></thead>
-      <tbody id="history"><tr><td colspan="5" class="muted">Belum ada run agent. Jalankan: <span class="mono">npm run agent</span></td></tr></tbody>
+      <thead><tr><th>Time</th><th>Price</th><th>Signal</th><th>Forecast</th><th>Trade / Tx Hash</th></tr></thead>
+      <tbody id="history"><tr><td colspan="5" class="muted">No agent runs yet. Run: <span class="mono">npm run agent</span></td></tr></tbody>
     </table>
   </section>
 </main>
 
 <footer>
-  Testnet saja — semua transaksi XLM di sini tanpa nilai. Tx hash bisa diverifikasi di
+  Testnet only — all XLM transactions here carry no value. Tx hashes can be verified at
   <a href="https://stellar.expert/explorer/testnet" target="_blank" rel="noopener">stellar.expert/explorer/testnet</a>.
-  Dashboard ini refresh otomatis: harga tiap 5 detik, status agent tiap 10 detik, tanpa reload halaman.
+  This dashboard refreshes automatically: price every 5 seconds, agent status every 10 seconds, no page reload.
 </footer>
 
 <script>
@@ -136,10 +136,10 @@ async function refreshPrice() {
     $("price").textContent = fmtUsd(d.price, 4) + " USDT";
     const chg = $("change24h");
     if (d.change24hPct != null) {
-      chg.textContent = `24j: ${d.change24hPct >= 0 ? "+" : ""}${d.change24hPct.toFixed(2)}%` +
+      chg.textContent = `24h: ${d.change24hPct >= 0 ? "+" : ""}${d.change24hPct.toFixed(2)}%` +
         (d.change24hUsd != null ? ` (${d.change24hUsd >= 0 ? "+" : ""}$${d.change24hUsd.toFixed(4)})` : "");
       chg.className = "muted " + (d.change24hPct >= 0 ? "up" : "down");
-    } else chg.textContent = "24j: —";
+    } else chg.textContent = "24h: —";
     $("high24h").textContent = fmtUsd(d.high24h);
     $("low24h").textContent = fmtUsd(d.low24h);
     $("vol24h").textContent = d.volume24h != null ? Number(d.volume24h).toLocaleString("id-ID") + " XLM" : "—";
@@ -159,7 +159,7 @@ async function refreshStatus() {
     $("totalRuns").textContent = d.runs;
     $("statusUpdated").textContent = fmtTime(d.serverTime);
     const last = d.lastRun;
-    if (!last) { $("lastRun").textContent = "Belum pernah jalan"; }
+    if (!last) { $("lastRun").textContent = "Never run"; }
     else {
       $("lastRun").textContent = fmtTime(last.timestamp);
       const b = $("signalBadge");
@@ -169,7 +169,7 @@ async function refreshStatus() {
       $("signalRsi").textContent = `${last.signal.rsi1h} / ${last.signal.rsi15m}`;
       $("signalSr").textContent = `${fmtUsd(last.signal.support)} / ${fmtUsd(last.signal.resistance)}`;
       $("signalTrend").textContent = last.signal.trend;
-      $("brake").textContent = last.brakeActive ? "AKTIF — stop hari ini" : "Tidak aktif";
+      $("brake").textContent = last.brakeActive ? "ACTIVE — stopped for today" : "Not active";
       const today = new Date().toISOString().slice(0, 10);
       const pnl = (d.dailyPnl && d.dailyPnl[today]) || 0;
       $("pnlToday").textContent = `$${Number(pnl).toFixed(2)}`;
@@ -191,16 +191,16 @@ async function refreshStatus() {
         <div class="mono">tx: <a href="https://stellar.expert/explorer/testnet/tx/${p.txHash}" target="_blank" rel="noopener">${p.txHash}</a></div>
       `).join("<hr>");
     } else {
-      pos.innerHTML = '<p class="muted">Tidak ada posisi terbuka.</p>';
+      pos.innerHTML = '<p class="muted">No open positions.</p>';
     }
     // Riwayat
     const tb = $("history");
     if (d.history && d.history.length) {
       tb.innerHTML = d.history.map((h) => {
         const t = h.trade;
-        let tradeCell = "<span class='muted'>tidak ada trade</span>";
+        let tradeCell = "<span class='muted'>no trade</span>";
         if (t && t.txHash) tradeCell = `${t.side} ${t.amountXlm} XLM<br><a class="mono" href="${t.explorerUrl}" target="_blank" rel="noopener">${t.txHash.slice(0, 16)}…</a>`;
-        else if (t && t.skipped) tradeCell = `<span class="muted">dilewati (${t.reason})</span>`;
+        else if (t && t.skipped) tradeCell = `<span class="muted">skipped (${t.reason})</span>`;
         else if (t && t.dryRun) tradeCell = "<span class='muted'>dry-run</span>";
         return `<tr><td>${fmtTime(h.timestamp)}</td><td>${fmtUsd(h.price)}</td>
           <td><span class="badge ${h.signal.action}">${h.signal.action}</span></td>
@@ -214,10 +214,10 @@ async function refreshStatus() {
 function updateLiveBadge() {
   const ok = lastPriceFetchOk && lastStatusFetchOk;
   $("liveBadge").classList.toggle("off", !ok);
-  $("liveText").textContent = ok ? "LIVE" : "TERPUTUS — cek server";
+  $("liveText").textContent = ok ? "LIVE" : "DISCONNECTED — check server";
 }
 
-function tickClock() { $("clock").textContent = "Waktu lokal: " + new Date().toLocaleString("id-ID", { timeZone: "Asia/Jakarta" }) + " WIB"; }
+function tickClock() { $("clock").textContent = "Local time: " + new Date().toLocaleString("id-ID", { timeZone: "Asia/Jakarta" }) + " WIB"; }
 
 refreshPrice(); refreshStatus(); tickClock();
 setInterval(refreshPrice, 5000);    // harga tiap 5 detik
