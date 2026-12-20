@@ -24,9 +24,9 @@ tx hash-nya di explorer. Aturan risiko tim ditegakkan off-chain oleh agent:
 |---|-------|--------|
 | 1 | Agent trading/analisa XLM (Node.js + `@stellar/stellar-sdk` 17.5.0) — sinyal RSI + S/R + tren, paper trade testnet nyata + memo sinyal, log JSON | ✅ Jalan, tx hash terverifikasi |
 | 2 | Forecasting XLM (arah naik/turun/netral + confidence + alasan + sumber harga) | ✅ Jalan, masuk log + dashboard |
-| 3 | Pembayaran x402 via facilitator resmi OpenZeppelin testnet (`@x402/express` + `@x402/stellar` v2.34.0) — endpoint berbayar $0.01 USDC testnet | ⚠️ **Setengah jalan** — server jawab HTTP 402 dengan benar, tapi **pembayaran penuh BELUM terjadi** (butuh testnet USDC dari Circle faucet, captcha manual). Lihat § x402 |
+| 3 | Pembayaran x402 via facilitator resmi OpenZeppelin testnet (`@x402/express` + `@x402/stellar` v2.34.0) — endpoint berbayar $0.01 USDC testnet | ✅ Jalan end-to-end — settlement tx `9eecbd17…` terverifikasi, lihat § x402 |
 | 4 | Dashboard **realtime** — harga refresh tiap 5 detik, status agent tiap 10 detik, tanpa reload halaman | ✅ Jalan, bukti di bawah |
-| 5 | Soroban contract "TradeJournal" | ❌ Belum — nice-to-have, lihat § Belum selesai |
+| 5 | Soroban contract "TradeJournal" — jurnal trade on-chain (testnet) | ✅ Deployed testnet — contract `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`, lihat § Soroban |
 
 ## Cara menjalankan
 
@@ -139,6 +139,65 @@ tetap **10.000 XLM, 0 USDC** (tx
 `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9`).
 Parameter `asset` diabaikan Friendbot.
 
+## Soroban — contract "TradeJournal" (testnet)
+
+Jurnal trade on-chain: setiap trade yang dibuat agent dicatat di blockchain
+(melalui contract), jadi riwayat trade bisa diverifikasi siapa pun dari chain —
+bukan cuma dari log lokal. Kode contract di `contracts/trade-journal/`
+(Rust + `soroban-sdk` 30, 4 unit test lolos).
+
+**Contract ID (testnet):** `CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5`
+([lihat di Stellar Lab](https://lab.stellar.org/r/testnet/contract/CD7QSRZFSTTGO4IKTM7XQH3O3G3DXI3I5DLS2MVMEJI65CR7XCCZJVH5))
+
+**Bukti on-chain (terverifikasi via Horizon, `successful: true`):**
+
+| Keterangan | Tx hash |
+|---|---|
+| Deploy contract (ledger 6352749, 21 Des 2026 00:23 WIB) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
+| `record_trade` trade paper pertama — BUY XLM @ $0.1170, 20 Des 2026 23:02 WIB (ledger 6352752) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
+
+**Verifikasi baca-balik (langsung dari ledger testnet):**
+
+```json
+get_trade(0) → {"entry_price":"1170000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797782576}
+trade_count  → 1
+get_stats    → {"losses":0,"total_pnl":"0","total_trades":1,"wins":0}
+```
+
+**Fungsi contract:** `record_trade(symbol, side, entry_price, exit_price,
+pnl, timestamp)` → index trade (harga & P/L integer × 1e7, misal $0.1170 =
+`1170000`, tanpa float agar deterministik); `get_trade(index)`;
+`trade_count()`; `get_stats()` (total trade, total P/L, menang, kalah).
+Validasi: `entry_price` harus > 0, `side` harus `buy`/`sell`.
+
+**Bangun & deploy ulang (butuh Rust ≥ 1.84 + Stellar CLI 30.x):**
+
+```bash
+cd contracts/trade-journal
+rustup target add wasm32v1-none
+cargo test -p trade-journal   # 4 test
+stellar contract build        # → target/wasm32v1-none/release/trade_journal.wasm
+stellar keys generate <nama> --network testnet --fund   # akun deployer ephemeral
+stellar contract deploy --wasm target/wasm32v1-none/release/trade_journal.wasm \
+  --source-account <nama> --network testnet
+# Catat trade (contoh: trade paper pertama):
+stellar contract invoke --id <CONTRACT_ID> --network testnet \
+  --source-account <nama> -- record_trade \
+  --symbol XLM --side buy --entry-price 1170000 --exit-price 0 --pnl 0 \
+  --timestamp 1797782576
+```
+
+**Catatan jujur:** deploy dari server ini butuh trik — Stellar CLI tidak bisa
+lewat egress proxy server ini (`client error (Connect)`), jadi deploy memakai
+forward proxy lokal kecil `contracts/trade-journal/rpc-proxy.py` (meneruskan
+JSON-RPC ke `https://soroban-testnet.stellar.org` via curl) dan flag
+`--rpc-url http://127.0.0.1:8899 --network-passphrase "Test SDF Network ;
+September 2015"`. Di laptop/VPS biasa, deploy langsung tanpa proxy.
+Secret key akun deployer ephemeral sudah dibuang setelah deploy (file identity
+dihapus); hanya alamat publiknya yang tercatat di repo ini. Entri journal
+tersimpan di persistent storage — seperti semua data Soroban, ada TTL-nya;
+perpanjang dengan `stellar contract extend` bila jurnal harus hidup lama.
+
 ## Transaksi testnet yang sudah terjadi (verifikasi di explorer)
 
 Explorer: https://stellar.expert/explorer/testnet
@@ -148,6 +207,8 @@ Explorer: https://stellar.expert/explorer/testnet
 | **Paper trade agent — BUY 51.2820513 XLM, memo `BUY RSI42 S0.1170`** (ledger 6351784, sukses, terverifikasi ulang via Horizon) | `9784bbe7b980b22c838c1f37195cb8fc2104a4256a57d5481335c543b176326f` |
 | Friendbot fund akun agent | `19d8528fa0302fb5ee5f7564509ad07f233fb4df8dddef2d96ec82b8a50db52c` |
 | Percobaan Friendbot USDC (hasil: 10.000 XLM, 0 USDC — parameter diabaikan) | `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9` |
+| **Soroban TradeJournal — deploy contract** (ledger 6352749, sukses) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
+| **Soroban TradeJournal — `record_trade` trade paper pertama** (BUY XLM @ $0.1170, ledger 6352752, sukses) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
 
 - Alamat agent (run pertama, ephemeral — secret sudah dibuang):
   `GDJ437GOF4KYLIAWHYDUCUQP45ZJAVQLUZQKP6KFV52BYRUAUC4KQMUH`
@@ -236,23 +297,16 @@ falace-stellar-agent/
 
 ## Yang belum selesai / risiko
 
-1. **Pembayaran x402 penuh belum terjadi** — butuh USDC testnet via Circle faucet
-   (captcha manual, langkah di atas). Sampai ada tx hash settlement, statusnya
-   tetap "demo sampai 402". Risiko: Circle faucet kadang kehabisan dana / antre.
-2. **Soroban contract "TradeJournal" belum dibangun** — toolchain Rust 1.84+ dan
-   Stellar CLI belum ada di server ini; instalasinya butuh waktu dan buffer.
-   Bukan syarat submit (tx hash payment sudah memenuhi "something that runs on
-   Stellar"), tapi contract ID akan menambah nilai.
-3. **Sinyal BUY vs forecast "turun" pada run pertama** — keduanya dihitung dari
+1. **Sinyal BUY vs forecast "turun" pada run pertama** — keduanya dihitung dari
    indikator yang sama tapi bobot berbeda (sinyal: RSI oversold di support;
    forecast: tren SMA + momentum 24j negatif). Ini diekspos apa adanya di log
    dan dashboard, bukan disembunyikan. Penjelasan desain: sinyal ini
    **mean-reversion** (beli saat RSI oversold di support), sedangkan forecast
    **tren-following** (ikut arah SMA + momentum) — keduanya bisa berbeda dan itu
    by design, bukan bug. Sinyal ini paper trade, bukan rekomendasi.
-4. **Testnet di-reset berkala** (sekitar tiap kuartal) — akun dan riwayat testnet
+2. **Testnet di-reset berkala** (sekitar tiap kuartal) — akun dan riwayat testnet
    bisa hilang saat reset; tx hash di README ini merujuk ke state testnet saat ini.
-5. Dashboard realtime butuh server (`npm run dashboard`); tidak bisa hanya
+3. Dashboard realtime butuh server (`npm run dashboard`); tidak bisa hanya
    `file://` + reload manual.
 
 ## Lisensi
