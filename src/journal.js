@@ -75,9 +75,12 @@ export async function recordTradeOnChain({
     return { simulated: true, index };
   }
 
+  // SDK >= 13: assembleTransaction returns a TransactionBuilder, not a
+  // Transaction — build it first, then sign the built transaction.
   const assembled = StellarSdk.rpc.assembleTransaction(tx, sim);
-  assembled.sign(recorderKp);
-  const sendRes = await server.sendTransaction(assembled);
+  const built = assembled.build();
+  built.sign(recorderKp);
+  const sendRes = await server.sendTransaction(built);
   if (sendRes.status === "ERROR") {
     throw new Error(`journal submit failed: ${JSON.stringify(sendRes.errorResult)}`);
   }
