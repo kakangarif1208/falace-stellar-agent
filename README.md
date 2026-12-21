@@ -59,7 +59,7 @@ npm run dashboard
 # open http://localhost:8080
 ```
 
-Live demo (public web page, snapshot 21 Dec 2026 01:49 WIB, in English):
+Live demo (public web page, snapshot 22 Dec 2026 01:03 WIB, in English):
 https://muse.ai/s/dashboard-stellar-public-xbg7iyxulxuaxur/nY8EIM_3Y5c7XpiKTgn5Y4NSRB12yGeZbWBQjNKi9jo
 — the full live dashboard runs from the repo as above; the public page is a
 snapshot with links to verify every transaction in the explorer.
@@ -169,11 +169,14 @@ continues — recording never fails a run.
 
 ```json
 get_trade(0) → {"entry_price":"1170000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797782576}
-trade_count  → 1
-get_stats    → {"losses":0,"total_pnl":"0","total_trades":1,"wins":0}
+get_trade(3) → {"entry_price":"1113000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797868443}
+trade_count  → 4
+get_stats    → {"losses":0,"total_pnl":"0","total_trades":4,"wins":0}
 get_admin    → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 get_recorder → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 ```
+(Read-back as of Dec 22, 2026 01:00 WIB; the first block above was verified
+at deploy time, when `trade_count` was 1.)
 
 **Security fix in v2 (access control):** v1 let *anyone* call `record_trade`,
 so anyone could write fake trades into the journal. v2 closes that hole:
@@ -193,7 +196,7 @@ GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7` — it could not
 produce the recorder's signature the contract demands. A Soroban RPC
 simulation of the same attempt confirms the host itself requires an
 authorization from the recorder address (`GACW2NJP…`) for that exact call,
-with the signature left `void` (unsigned). `trade_count` stayed 1 afterwards
+with the signature left `void` (unsigned). `trade_count` stayed 1 at that time
 — the fake trade never landed.
 
 **Contract functions:** `init(admin)` (once only); `set_recorder(new)` (admin
@@ -255,6 +258,9 @@ Explorer: https://stellar.expert/explorer/testnet
 | Description | Tx hash |
 |---|---|
 | **Agent paper trade — BUY 51.2820513 XLM, memo `BUY RSI42 S0.1170`** (ledger 6351784, successful, re-verified via Horizon) | `9784bbe7b980b22c838c1f37195cb8fc2104a4256a57d5481335c543b176326f` |
+| **Agent paper trade — BUY 10.7238606 XLM, memo `BUY RSI23 S0.1112`** (ledger 6366793, successful) | `8be45e4183d342d5bf2128ac4f49049f1e4e8a4b19a40ced215bfd88b32c9568` |
+| **Agent paper trade — BUY 10.8205591 XLM, memo `BUY RSI16 S0.1106`** (ledger 6368232, successful) | `cac64f669ff5d678297e7c95c7f97dfc15a482b3772564ec943ca0f9c02dd69c` |
+| **Agent paper trade — BUY 10.7816712 XLM, memo `BUY RSI21 S0.1106`** (ledger 6368959, successful) | `58805e1b312d36023cee7c6f39638db8bc2d2b232038f27cccfa05540872db92` |
 | Friendbot funding of the agent account | `19d8528fa0302fb5ee5f7564509ad07f233fb4df8dddef2d96ec82b8a50db52c` |
 | Friendbot USDC attempt (result: 10,000 XLM, 0 USDC — parameter ignored) | `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9` |
 | **Soroban TradeJournal — contract deploy** (ledger 6352749, successful) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
@@ -262,6 +268,9 @@ Explorer: https://stellar.expert/explorer/testnet
 | **Soroban TradeJournal v2 — contract deploy** (ledger 6353368, successful) | `6658e4bd3741e653eb7ab509242045f35a305430c87e0f0624caabc36a36a779` |
 | **Soroban TradeJournal v2 — `init(admin)`** (ledger 6353371, successful) | `1317a6b41b66199034ae083ee04104b765365c1e7282dbdc8aaef17b1a6a79bc` |
 | **Soroban TradeJournal v2 — `record_trade` of the first paper trade** (BUY XLM @ $0.1170, ledger 6353376, successful) | `6a52147d7d1b0de9b357496c33b4e461bec0f7656c9c67ffdf0203814c037e61` |
+| **Soroban TradeJournal v2 — `record_trade` index 1** (BUY XLM @ $0.1119, ledger 6366818, successful) | `f92b05244e854b5e72f4ae9ffa879c2cd22571cec5a9d5f0d97d0f3a1ad311fa` |
+| **Soroban TradeJournal v2 — `record_trade` index 2** (BUY XLM @ $0.1109, ledger 6368233, successful) | `cd76f1006182d7a0b8a25a0e8b4149d1ea3a424ab509f3f5d1f22cd397192129` |
+| **Soroban TradeJournal v2 — `record_trade` index 3** (BUY XLM @ $0.1113, ledger 6368960, successful) | `f0d74074927cf267bce137ffb1f69020ed05be4745dea5816f130a3f8734788e` |
 
 - Agent address (first run, ephemeral — secret discarded):
   `GDJ437GOF4KYLIAWHYDUCUQP45ZJAVQLUZQKP6KFV52BYRUAUC4KQMUH`
