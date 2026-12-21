@@ -1141,5 +1141,73 @@
     "dailyPnlUsd": 0,
     "brakeActive": false,
     "trade": null
+  },
+  {
+    "timestamp": "2026-12-21T18:59:57.177Z",
+    "price": 0.1114,
+    "priceSource": "binance-vision",
+    "signal": {
+      "action": "HOLD",
+      "rsi1h": 22.81,
+      "rsi15m": 56,
+      "support": 0.1106,
+      "resistance": 0.1183,
+      "trend": "down",
+      "reasons": [
+        "RSI(1h)=22.8",
+        "RSI(15m)=56.0",
+        "harga $0.1114 vs support $0.1106 (0.72% di atas) / resistance $0.1183",
+        "trend SMA20 0.1130 vs SMA50 0.1162 = down",
+        "Tidak ada kondisi BUY/SELL yang terpenuhi — HOLD, tidak ada trade."
+      ]
+    },
+    "forecast": {
+      "direction": "turun",
+      "confidence": 28,
+      "score": -20,
+      "reasons": [
+        "RSI 22.8 sangat oversold (<30) -> pantulan naik mungkin",
+        "SMA20 ($0.1130) di bawah SMA50 ($0.1162) -> tren turun",
+        "Momentum 24j -5.75%"
+      ]
+    },
+    "settledPositions": [],
+    "dailyPnlUsd": 0,
+    "brakeActive": false,
+    "trade": null
+  },
+  {
+    "timestamp": "2026-12-21T19:00:09.411Z",
+    "price": 0.1113,
+    "priceSource": "binance-vision",
+    "signal": {
+      "action": "HOLD",
+      "rsi1h": 22.81,
+      "rsi15m": 47.83,
+      "support": 0.1106,
+      "resistance": 0.1181,
+      "trend": "down",
+      "reasons": [
+        "RSI(1h)=22.8",
+        "RSI(15m)=47.8",
+        "harga $0.1113 vs support $0.1106 (0.63% di atas) / resistance $0.1181",
+        "trend SMA20 0.1127 vs SMA50 0.1160 = down",
+        "Tidak ada kondisi BUY/SELL yang terpenuhi — HOLD, tidak ada trade."
+      ]
+    },
+    "forecast": {
+      "direction": "turun",
+      "confidence": 28,
+      "score": -20,
+      "reasons": [
+        "RSI 22.8 sangat oversold (<30) -> pantulan naik mungkin",
+        "SMA20 ($0.1127) di bawah SMA50 ($0.1160) -> tren turun",
+        "Momentum 24j -5.60%"
+      ]
+    },
+    "settledPositions": [],
+    "dailyPnlUsd": 0,
+    "brakeActive": false,
+    "trade": null
   }
 ]
