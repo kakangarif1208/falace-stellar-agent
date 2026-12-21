@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-22 03:21 WIB",
-  "asOfUtc": "2026-12-21T20:21:33.544495+00:00",
+  "asOf": "2026-12-22 04:20 WIB",
+  "asOfUtc": "2026-12-21T21:20:43.686827+00:00",
   "sentiment": "bearish",
-  "score": -30,
-  "summary": "XLM declined 5.68% in 24h, while the recent headlines are generic and do not reveal a specific bullish catalyst, suggesting bearish short-term sentiment.",
+  "score": -45,
+  "summary": "Stellar (XLM) dropped 5.38% to $0.1109, indicating bearish sentiment as the broader crypto market shows weakness.",
   "drivers": [
-    "XLM down 5.68% in 24h",
-    "Generic news aggregation headlines",
-    "No clear bullish catalyst"
+    "XLM price down 5.38% in the last 24 hours",
+    "General crypto market downturn affecting altcoins",
+    "Limited positive news flow in the recent headlines"
   ],
   "headlines": [
     {
@@ -21,19 +21,39 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    },
+    {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
-    "xlm": 0.1112,
-    "change24hPct": -5.683
+    "xlm": 0.1109,
+    "change24hPct": -5.375
   },
   "model": "openrouter/free",
   "advisory": true,
