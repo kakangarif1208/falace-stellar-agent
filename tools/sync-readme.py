@@ -16,6 +16,7 @@ Writes logs/sync-state.json (watermark: last trade count + commit).
 Exit 0 = ok (possibly no changes), 1 = a trade failed verification or push.
 """
 
+import hashlib
 import json
 import re
 import subprocess
@@ -27,6 +28,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 TRADES_JSON = ROOT / "logs" / "trades.json"
+STATE_JSON = ROOT / "logs" / "state.json"
 README = ROOT / "README.md"
 DORA_DESC = ROOT / "dorahacks-description-en.md"
 SYNC_STATE = ROOT / "logs" / "sync-state.json"
@@ -254,9 +256,32 @@ def update_dora_desc(trades, journaled):
     return text
 
 
+def file_sha256(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def push_file(repo_path, local_path, message):
+    proc = subprocess.run(
+        ["python3", str(UPDATE_FILE), REPO, repo_path, str(local_path), message],
+        capture_output=True, text=True, timeout=120,
+    )
+    print(proc.stdout, end="")
+    if proc.stderr:
+        print(proc.stderr, file=sys.stderr)
+    if proc.returncode != 0:
+        return None
+    return json.loads(proc.stdout).get("commit_sha")
+
+
 def main(argv):
     push = "--push" in argv
     check_only = "--check" in argv
+    old_state = {}
+    if SYNC_STATE.exists():
+        try:
+            old_state = json.loads(SYNC_STATE.read_text(encoding="utf-8"))
+        except Exception:
+            old_state = {}
     trades = load_trades()
     journaled = []
     problems = []
@@ -299,6 +324,7 @@ def main(argv):
         "changed": changed,
         "push": False,
         "commit_sha": None,
+        "logsPushed": [],
     }
     if check_only:
         print(json.dumps(summary, indent=2))
@@ -309,23 +335,35 @@ def main(argv):
         DORA_DESC.write_text(new_desc, encoding="utf-8")
     if push and "README.md" in changed:
         msg = f"Auto-sync trade journal: {len(journaled)} trades, trade_count {len(journaled)}"
-        proc = subprocess.run(
-            ["python3", str(UPDATE_FILE), REPO, "README.md", str(README), msg],
-            capture_output=True, text=True, timeout=120,
-        )
-        print(proc.stdout, end="")
-        if proc.stderr:
-            print(proc.stderr, file=sys.stderr)
-        if proc.returncode != 0:
-            summary["problems"].append("github push failed")
+        sha = push_file("README.md", README, msg)
+        if sha is None:
+            summary["problems"].append("github push failed (README)")
             print(json.dumps(summary, indent=2))
             return 1
-        out = json.loads(proc.stdout)
         summary["push"] = True
-        summary["commit_sha"] = out.get("commit_sha")
+        summary["commit_sha"] = sha
+    # Agent logs: the live dashboard reads logs/trades.json from GitHub, so
+    # push it (and state.json) whenever their content changed since the last
+    # sync — otherwise the dashboard's run history stays stale.
+    if push:
+        for repo_path, local_path in (("logs/trades.json", TRADES_JSON), ("logs/state.json", STATE_JSON)):
+            if not Path(local_path).exists():
+                continue
+            digest = file_sha256(local_path)
+            key = "lastTradesHash" if repo_path.endswith("trades.json") else "lastStateHash"
+            if old_state.get(key) == digest:
+                continue
+            sha = push_file(repo_path, local_path, f"Auto-sync agent logs: {len(trades)} runs, {len(journaled)} trades")
+            if sha is None:
+                summary["problems"].append(f"github push failed ({repo_path})")
+                continue
+            summary["logsPushed"].append(repo_path)
+            old_state[key] = digest
     SYNC_STATE.write_text(json.dumps({
         "lastTradeCount": len(journaled),
         "lastCommit": summary["commit_sha"],
+        "lastTradesHash": old_state.get("lastTradesHash"),
+        "lastStateHash": old_state.get("lastStateHash"),
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "problems": problems,
     }, indent=2), encoding="utf-8")
