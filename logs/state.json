@@ -7,9 +7,34 @@
       "amountXlm": 51.2820513,
       "txHash": "9784bbe7b980b22c838c1f37195cb8fc2104a4256a57d5481335c543b176326f",
       "openedAt": "2026-12-20T16:02:48.230Z"
+    },
+    {
+      "side": "BUY",
+      "entry": 0.1119,
+      "notionalUsd": 1.2,
+      "amountXlm": 10.7238606,
+      "txHash": "8be45e4183d342d5bf2128ac4f49049f1e4e8a4b19a40ced215bfd88b32c9568",
+      "openedAt": "2026-12-21T12:53:30.843Z"
+    },
+    {
+      "side": "BUY",
+      "entry": 0.1109,
+      "notionalUsd": 1.2,
+      "amountXlm": 10.8205591,
+      "txHash": "cac64f669ff5d678297e7c95c7f97dfc15a482b3772564ec943ca0f9c02dd69c",
+      "openedAt": "2026-12-21T14:53:29.190Z"
+    },
+    {
+      "side": "BUY",
+      "entry": 0.1113,
+      "notionalUsd": 1.2,
+      "amountXlm": 10.7816712,
+      "txHash": "58805e1b312d36023cee7c6f39638db8bc2d2b232038f27cccfa05540872db92",
+      "openedAt": "2026-12-21T15:54:03.253Z"
     }
   ],
   "dailyPnl": {
-    "2026-12-20": 0
+    "2026-12-20": 0,
+    "2026-12-21": 0
   }
 }
