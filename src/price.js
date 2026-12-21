@@ -4,16 +4,30 @@
 const BINANCE_VISION = "https://data-api.binance.vision/api/v3";
 const COINGECKO = "https://api.coingecko.com/api/v3";
 
-async function fetchJson(url, timeoutMs = 8000) {
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), timeoutMs);
-  try {
-    const res = await fetch(url, { signal: ctrl.signal });
-    if (!res.ok) throw new Error(`HTTP ${res.status} from ${url}`);
-    return await res.json();
-  } finally {
-    clearTimeout(t);
+async function fetchJson(url, timeoutMs = 8000, attempts = 3) {
+  // Egress proxy drops the reused keep-alive connection after ~2 requests
+  // ("other side closed" on the 3rd sequential fetch), so every request
+  // opens a fresh connection (Connection: close) and retries on failure.
+  // Network layer only — no signal or trade logic is touched here.
+  let lastErr;
+  for (let i = 0; i < attempts; i++) {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      const res = await fetch(url, {
+        signal: ctrl.signal,
+        headers: { Connection: "close" },
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status} from ${url}`);
+      return await res.json();
+    } catch (e) {
+      lastErr = e;
+      if (i < attempts - 1) await new Promise((r) => setTimeout(r, 1000 * (i + 1)));
+    } finally {
+      clearTimeout(t);
+    }
   }
+  throw lastErr;
 }
 
 /** Harga spot XLM/USDT saat ini. @returns {{price:number, source:string}} */
