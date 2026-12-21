@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 TRADES_JSON = ROOT / "logs" / "trades.json"
 STATE_JSON = ROOT / "logs" / "state.json"
+SENTIMENT_JSON = ROOT / "logs" / "sentiment.json"
 README = ROOT / "README.md"
 DORA_DESC = ROOT / "dorahacks-description-en.md"
 SYNC_STATE = ROOT / "logs" / "sync-state.json"
@@ -346,11 +347,11 @@ def main(argv):
     # push it (and state.json) whenever their content changed since the last
     # sync — otherwise the dashboard's run history stays stale.
     if push:
-        for repo_path, local_path in (("logs/trades.json", TRADES_JSON), ("logs/state.json", STATE_JSON)):
+        for repo_path, local_path in (("logs/trades.json", TRADES_JSON), ("logs/state.json", STATE_JSON), ("logs/sentiment.json", SENTIMENT_JSON)):
             if not Path(local_path).exists():
                 continue
             digest = file_sha256(local_path)
-            key = "lastTradesHash" if repo_path.endswith("trades.json") else "lastStateHash"
+            key = {"logs/trades.json": "lastTradesHash", "logs/state.json": "lastStateHash", "logs/sentiment.json": "lastSentimentHash"}[repo_path]
             if old_state.get(key) == digest:
                 continue
             sha = push_file(repo_path, local_path, f"Auto-sync agent logs: {len(trades)} runs, {len(journaled)} trades")
@@ -364,6 +365,7 @@ def main(argv):
         "lastCommit": summary["commit_sha"],
         "lastTradesHash": old_state.get("lastTradesHash"),
         "lastStateHash": old_state.get("lastStateHash"),
+        "lastSentimentHash": old_state.get("lastSentimentHash"),
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "problems": problems,
     }, indent=2), encoding="utf-8")
