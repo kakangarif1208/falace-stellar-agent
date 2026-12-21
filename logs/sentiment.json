@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-22 04:20 WIB",
-  "asOfUtc": "2026-12-21T21:20:43.686827+00:00",
+  "asOf": "2026-12-22 05:20 WIB",
+  "asOfUtc": "2026-12-21T22:20:40.439817+00:00",
   "sentiment": "bearish",
-  "score": -45,
-  "summary": "Stellar (XLM) dropped 5.38% to $0.1109, indicating bearish sentiment as the broader crypto market shows weakness.",
+  "score": -30,
+  "summary": "Stellar (XLM) is down 4.5% over the past 24 hours, reflecting a bearish short\u2011term outlook despite the lack of specific negative news.",
   "drivers": [
-    "XLM price down 5.38% in the last 24 hours",
-    "General crypto market downturn affecting altcoins",
-    "Limited positive news flow in the recent headlines"
+    "4.5% price decline in 24h",
+    "Overall crypto market weakness",
+    "No positive catalysts evident"
   ],
   "headlines": [
     {
@@ -41,19 +41,19 @@
       "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "CoinMeta: 24/7 Crypto Breaking News & Market Updates",
+      "url": "https://www.coinmeta.com/en",
+      "snippet": "CoinMeta delivers 24/7 real-time crypto flash news. Track breaking market trends, Bitcoin updates, and Web3 insights instantly to stay ahead."
     }
   ],
   "price": {
-    "xlm": 0.1109,
-    "change24hPct": -5.375
+    "xlm": 0.1113,
+    "change24hPct": -4.545
   },
   "model": "openrouter/free",
   "advisory": true,
