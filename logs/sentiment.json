@@ -1,39 +1,39 @@
 {
-  "asOf": "2026-12-22 02:20 WIB",
-  "asOfUtc": "2026-12-21T19:20:51.867565+00:00",
+  "asOf": "2026-12-22 03:21 WIB",
+  "asOfUtc": "2026-12-21T20:21:33.544495+00:00",
   "sentiment": "bearish",
-  "score": -45,
-  "summary": "XLM is down 5.75% in 24h, and the recent headlines are generic crypto news sources without specific bullish catalysts, indicating weak short-term sentiment.",
+  "score": -30,
+  "summary": "XLM declined 5.68% in 24h, while the recent headlines are generic and do not reveal a specific bullish catalyst, suggesting bearish short-term sentiment.",
   "drivers": [
-    "XLM price down 5.75% in 24h",
-    "Generic crypto news headlines provide no specific positive catalyst",
-    "Overall crypto market sentiment appears cautious"
+    "XLM down 5.68% in 24h",
+    "Generic news aggregation headlines",
+    "No clear bullish catalyst"
   ],
   "headlines": [
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
-      "url": "https://coinpedia.org/",
-      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Cryptocurrency News - Investing.com",
-      "url": "https://www.investing.com/news/cryptocurrency-news",
-      "snippet": "The latest cryptocurrency news - stay up-to-date with breaking news on major cryptocurrencies, including Bitcoin, Ethereum, Litecoin, Ripple and ICOs."
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Markets - CoinDesk",
-      "url": "https://www.coindesk.com/markets",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     }
   ],
   "price": {
-    "xlm": 0.1114,
-    "change24hPct": -5.753
+    "xlm": 0.1112,
+    "change24hPct": -5.683
   },
   "model": "openrouter/free",
   "advisory": true,
