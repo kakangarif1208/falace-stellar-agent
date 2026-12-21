@@ -26,6 +26,7 @@ tx hash in the explorer. The team's risk rules are enforced off-chain by the age
 | 3 | x402 payments via the official OpenZeppelin testnet facilitator (`@x402/express` + `@x402/stellar` v2.34.0) — paid endpoint, $0.01 testnet USDC | ✅ Working end-to-end — settlement tx `9eecbd17…` verified, see § x402 |
 | 4 | **Realtime dashboard** — price refreshes every 5 seconds, agent status every 10 seconds, no page reload | ✅ Working, proof below |
 | 5 | Soroban contract "TradeJournal" v2 — on-chain trade journal with access control (testnet) | ✅ Deployed on testnet — contract `CCQHRBZFMFIBYHIQQKC52PVPBSZQ6DKNETA2EPCFWVWA6ZSDGRTDWI7A`, see § Soroban |
+| 6 | LLM market sentiment (advisory, read-only) — hourly news + price read by a free OpenRouter LLM, shown on the dashboards; never affects a signal or a trade | ✅ Working, see § LLM sentiment |
 
 ## How to run
 
@@ -323,6 +324,23 @@ logs/trades.json + logs/state.json  →  realtime dashboard (tools/serve.js)
 The paper position (entry, SL, TP, P/L in USD) is tracked off-chain in
 `logs/state.json`; SL/TP settlement is evaluated on every agent run against the
 live price. Testnet transactions move no economic value whatsoever.
+
+## LLM market sentiment (advisory, read-only)
+
+Once an hour, `tools/sentiment.py` reads recent XLM/crypto market news
+(DuckDuckGo Lite, free, no key) plus the live XLM price, and asks **one free
+OpenRouter LLM call** for a market-sentiment score (bullish/bearish/neutral,
+-100 to +100, with a short summary and drivers). The result is written to
+`logs/sentiment.json` and shown on the dashboards.
+
+**It never touches trading.** The agent never reads `sentiment.json`: no signal,
+no trade, no journal entry and no risk rule is ever changed by the LLM. The
+sentiment is context for the human (and the judges), not an input to execution —
+the trade stays deterministic and re-computable from price data alone. If the
+news fetch or the LLM call fails, the script writes an "unavailable" entry and
+keeps going. Budget guard: max 20 LLM calls/day for this layer, combined with
+the Metaculus bot's usage kept under 45/day against OpenRouter's 50/day free
+tier; a rate limit just skips that hour.
 
 ## Repository structure
 
