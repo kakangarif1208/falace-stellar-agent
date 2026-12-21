@@ -14,10 +14,14 @@
 //   kalau tidak op_no_destination); setTimeout(180); memo teks maks 28 byte.
 //
 // ATURAN RISIKO TIM (paper, modal $60):
-// - Notional per trade $6 (10% modal), stop loss 10% dari notional
-//   => risiko maks $0,60 = 1% modal per trade. TP 20%.
+// - Notional per trade $1,20 (2% modal), stop loss 10% dari notional
+//   => risiko maks $0,12 = 0,2% modal per trade. TP 20%.
 // - Brake harian 2% ($1,20): kalau rugi terealisasi hari ini sudah >= $1,20,
 //   agent berhenti buka trade baru hari itu (tetap mencatat analisa).
+// - Maks 10 posisi terbuka per sisi: risiko harian terburuk
+//   10 x $0,12 = $1,20 = tepat brake 2%, jadi aturan 1%/2% tetap utuh.
+//   Ukuran trade dikecilkan supaya banyak posisi (banyak TX on-chain) tetap
+//   muat di dalam brake — modal paper tetap $60, ini testnet, bukan uang asli.
 import * as StellarSdk from "@stellar/stellar-sdk";
 import { promises as fs } from "node:fs";
 import path from "node:path";
@@ -36,13 +40,13 @@ const STATE_FILE = path.join(LOG_DIR, "state.json");
 const HORIZON = "https://horizon-testnet.stellar.org";
 const FRIENDBOT = "https://friendbot.stellar.org";
 const PAPER_CAPITAL_USD = 60;
-const TRADE_NOTIONAL_USD = 6; // 10% modal
-const MAX_RISK_USD = 0.6; // 1% modal
+const TRADE_NOTIONAL_USD = 1.2; // 2% modal
+const MAX_RISK_USD = 0.12; // 0,2% modal
 const DAILY_BRAKE_USD = 1.2; // 2% modal
 const STOP_PCT = 0.1; // SL 10% dari harga entry
 const TP_PCT = 0.2; // TP 20%
-const MAX_OPEN_PER_SIDE = 2; // maks 2 posisi terbuka per sisi — risiko harian
-// terburuk 2 x $0,60 = $1,20 = tepat brake 2%, jadi aturan 1%/2% tetap utuh.
+const MAX_OPEN_PER_SIDE = 10; // maks 10 posisi terbuka per sisi — risiko harian
+// terburuk 10 x $0,12 = $1,20 = tepat brake 2%, jadi aturan 1%/2% tetap utuh.
 
 const DRY_RUN = process.argv.includes("--dry-run");
 
