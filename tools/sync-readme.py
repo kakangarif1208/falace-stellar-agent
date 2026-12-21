@@ -21,7 +21,7 @@ import json
 import re
 import subprocess
 import sys
-import urllib.request
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -48,13 +48,31 @@ CONTRACT_ID = "CCQHRBZFMFIBYHIQQKC52PVPBSZQ6DKNETA2EPCFWVWA6ZSDGRTDWI7A"
 
 
 def horizon_tx(tx_hash):
+    # Horizon via this server's egress proxy intermittently drops urllib
+    # connections ("Remote end closed connection without response") even
+    # after retries with Connection: close — curl gets through reliably
+    # (proven 2026-12-22 05:05 WIB: curl verified all 12 txs while
+    # urllib failed 3 of them). Retry on a fresh connection each time
+    # with a 2s gap; a transient network error must never make a real
+    # trade look unverified.
     url = f"{HORIZON}/transactions/{tx_hash}"
-    req = urllib.request.Request(url, headers={"Accept": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            return json.load(resp)
-    except Exception as exc:
-        return {"_error": str(exc)}
+    last_err = "no attempt"
+    for attempt in range(3):
+        try:
+            proc = subprocess.run(
+                ["curl", "-s", "-m", "25", url],
+                capture_output=True, text=True, timeout=30,
+            )
+            data = json.loads(proc.stdout)
+            if "successful" not in data:
+                last_err = data.get("detail") or data.get("title") or "bad response"
+            else:
+                return data
+        except Exception as exc:
+            last_err = str(exc)
+        if attempt < 2:
+            time.sleep(2)
+    return {"_error": last_err}
 
 
 def verify_tx(tx_hash, expect_ledger=None):
@@ -309,6 +327,29 @@ def main(argv):
             continue
         j["ledger"] = jledger
         journaled.append((tr, j))
+    # Fail closed: trade_count only ever grows. If fewer trades verify
+    # than the last published count, the shortfall is a verification
+    # failure (e.g. Horizon dropping connections), never a real shrink —
+    # publishing the smaller set once briefly showed trade_count 5→2→1
+    # on the judging surfaces (2026-12-22 05:05 WIB). Refuse to write
+    # or push anything and leave the last good README in place.
+    last_count = old_state.get("lastTradeCount") or 0
+    if len(journaled) < last_count:
+        problems.append(
+            f"refusing to publish: verified trades shrank "
+            f"{last_count} -> {len(journaled)} "
+            f"(transient Horizon failure); README/DoraHacks left unchanged"
+        )
+        print(json.dumps({
+            "trades": len(trades),
+            "journaled": len(journaled),
+            "problems": problems,
+            "changed": [],
+            "push": False,
+            "commit_sha": None,
+            "logsPushed": [],
+        }, indent=2))
+        return 1
     new_readme = update_readme(trades, journaled)
     new_desc = update_dora_desc(trades, journaled)
     old_readme = README.read_text(encoding="utf-8")
