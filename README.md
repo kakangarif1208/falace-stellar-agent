@@ -170,13 +170,13 @@ continues — recording never fails a run.
 
 ```json
 get_trade(0) → {"entry_price":"1170000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797782576}
-get_trade(1) → {"entry_price":"1109000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797864809}
-trade_count  → 2
-get_stats    → {"losses":0,"total_pnl":"0","total_trades":2,"wins":0}
+get_trade(3) → {"entry_price":"1113000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797868443}
+trade_count  → 4
+get_stats    → {"losses":0,"total_pnl":"0","total_trades":4,"wins":0}
 get_admin    → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 get_recorder → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 ```
-(Read-back as of Dec 22, 2026 01:00 WIB; the first block above was verified
+(Read-back as of Dec 22, 2026 03:05 WIB; the first block above was verified
 at deploy time, when `trade_count` was 1.)
 
 **Security fix in v2 (access control):** v1 let *anyone* call `record_trade`,
@@ -269,7 +269,9 @@ Explorer: https://stellar.expert/explorer/testnet
 | **Soroban TradeJournal v2 — contract deploy** (ledger 6353368, successful) | `6658e4bd3741e653eb7ab509242045f35a305430c87e0f0624caabc36a36a779` |
 | **Soroban TradeJournal v2 — `init(admin)`** (ledger 6353371, successful) | `1317a6b41b66199034ae083ee04104b765365c1e7282dbdc8aaef17b1a6a79bc` |
 | **Soroban TradeJournal v2 — `record_trade` of the first paper trade** (BUY XLM @ $0.1170, ledger 6353376, successful) | `6a52147d7d1b0de9b357496c33b4e461bec0f7656c9c67ffdf0203814c037e61` |
+| **Soroban TradeJournal v2 — `record_trade` index 1** (BUY XLM @ $0.1119, ledger 6366818, successful) | `f92b05244e854b5e72f4ae9ffa879c2cd22571cec5a9d5f0d97d0f3a1ad311fa` |
 | **Soroban TradeJournal v2 — `record_trade` index 2** (BUY XLM @ $0.1109, ledger 6368233, successful) | `cd76f1006182d7a0b8a25a0e8b4149d1ea3a424ab509f3f5d1f22cd397192129` |
+| **Soroban TradeJournal v2 — `record_trade` index 3** (BUY XLM @ $0.1113, ledger 6368960, successful) | `f0d74074927cf267bce137ffb1f69020ed05be4745dea5816f130a3f8734788e` |
 
 - Agent address (first run, ephemeral — secret discarded):
   `GDJ437GOF4KYLIAWHYDUCUQP45ZJAVQLUZQKP6KFV52BYRUAUC4KQMUH`
