@@ -170,9 +170,9 @@ continues — recording never fails a run.
 
 ```json
 get_trade(0) → {"entry_price":"1170000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797782576}
-get_trade(4) → {"entry_price":"1108000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797886404}
-trade_count  → 5
-get_stats    → {"losses":0,"total_pnl":"0","total_trades":5,"wins":0}
+get_trade(1) → {"entry_price":"1108000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797886404}
+trade_count  → 2
+get_stats    → {"losses":0,"total_pnl":"0","total_trades":2,"wins":0}
 get_admin    → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 get_recorder → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 ```
@@ -263,16 +263,14 @@ Explorer: https://stellar.expert/explorer/testnet
 | **Agent paper trade — BUY 10.8205591 XLM, memo `BUY RSI16 S0.1106`** (ledger 6368232, successful) | `cac64f669ff5d678297e7c95c7f97dfc15a482b3772564ec943ca0f9c02dd69c` |
 | **Agent paper trade — BUY 10.7816712 XLM, memo `BUY RSI21 S0.1106`** (ledger 6368959, successful) | `58805e1b312d36023cee7c6f39638db8bc2d2b232038f27cccfa05540872db92` |
 | **Agent paper trade — BUY 10.8303249 XLM, memo `BUY RSI25 S0.1106`** (ledger 6372551, successful) | `298afb76014507531de1631360e4d1b511a8d570d141f6c63a7cca90a874f8dc` |
+| **Agent paper trade — BUY 10.8108108 XLM, memo `BUY RSI28 S0.1106`** (ledger 6373271, successful) | `ab054104a71bb35952ab7d54d9858f7716e9693e46329f98faf9d148a6ae348f` |
 | Friendbot funding of the agent account | `19d8528fa0302fb5ee5f7564509ad07f233fb4df8dddef2d96ec82b8a50db52c` |
 | Friendbot USDC attempt (result: 10,000 XLM, 0 USDC — parameter ignored) | `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9` |
 | **Soroban TradeJournal — contract deploy** (ledger 6352749, successful) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
 | **Soroban TradeJournal — `record_trade` of the first paper trade** (BUY XLM @ $0.1170, ledger 6352752, successful) | `544a41004c3f09f8248ad3a2b52373232cb1ca370c887d4740b1341f393d286f` |
 | **Soroban TradeJournal v2 — contract deploy** (ledger 6353368, successful) | `6658e4bd3741e653eb7ab509242045f35a305430c87e0f0624caabc36a36a779` |
 | **Soroban TradeJournal v2 — `init(admin)`** (ledger 6353371, successful) | `1317a6b41b66199034ae083ee04104b765365c1e7282dbdc8aaef17b1a6a79bc` |
-| **Soroban TradeJournal v2 — `record_trade` of the first paper trade** (BUY XLM @ $0.1170, ledger 6353376, successful) | `6a52147d7d1b0de9b357496c33b4e461bec0f7656c9c67ffdf0203814c037e61` |
-| **Soroban TradeJournal v2 — `record_trade` index 1** (BUY XLM @ $0.1119, ledger 6366818, successful) | `f92b05244e854b5e72f4ae9ffa879c2cd22571cec5a9d5f0d97d0f3a1ad311fa` |
-| **Soroban TradeJournal v2 — `record_trade` index 2** (BUY XLM @ $0.1109, ledger 6368233, successful) | `cd76f1006182d7a0b8a25a0e8b4149d1ea3a424ab509f3f5d1f22cd397192129` |
-| **Soroban TradeJournal v2 — `record_trade` index 3** (BUY XLM @ $0.1113, ledger 6368960, successful) | `f0d74074927cf267bce137ffb1f69020ed05be4745dea5816f130a3f8734788e` |
+| **Soroban TradeJournal v2 — `record_trade` of the first paper trade** (BUY XLM @ $0.1109, ledger 6368233, successful) | `cd76f1006182d7a0b8a25a0e8b4149d1ea3a424ab509f3f5d1f22cd397192129` |
 | **Soroban TradeJournal v2 — `record_trade` index 4** (BUY XLM @ $0.1108, ledger 6372552, successful) | `51046b866476389564d8ba8ceb9b62ef567aeada7f4c7cb8e217a606d6fff40e` |
 
 - Agent address (first run, ephemeral — secret discarded):
