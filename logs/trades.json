@@ -1293,5 +1293,55 @@
       "journalTxHash": "51046b866476389564d8ba8ceb9b62ef567aeada7f4c7cb8e217a606d6fff40e",
       "journalIndex": 4
     }
+  },
+  {
+    "timestamp": "2026-12-21T21:53:23.886Z",
+    "price": 0.111,
+    "priceSource": "binance-vision",
+    "signal": {
+      "action": "BUY",
+      "rsi1h": 28.3,
+      "rsi15m": 44,
+      "support": 0.1106,
+      "resistance": 0.1169,
+      "trend": "down",
+      "reasons": [
+        "RSI(1h)=28.3",
+        "RSI(15m)=44.0",
+        "harga $0.1110 vs support $0.1106 (0.36% di atas) / resistance $0.1169",
+        "trend SMA20 0.1123 vs SMA50 0.1157 = down",
+        "Kondisi BUY: RSI oversold di kedua timeframe + harga menempel support."
+      ]
+    },
+    "forecast": {
+      "direction": "turun",
+      "confidence": 28,
+      "score": -20,
+      "reasons": [
+        "RSI 28.3 sangat oversold (<30) -> pantulan naik mungkin",
+        "SMA20 ($0.1123) di bawah SMA50 ($0.1157) -> tren turun",
+        "Momentum 24j -4.80%"
+      ]
+    },
+    "settledPositions": [],
+    "dailyPnlUsd": 0,
+    "brakeActive": false,
+    "trade": {
+      "side": "BUY",
+      "amountXlm": 10.8108108,
+      "notionalUsd": 1.2,
+      "maxRiskUsd": 0.12,
+      "entryPrice": 0.111,
+      "stopPrice": 0.0999,
+      "takeProfitPrice": 0.1332,
+      "memo": "BUY RSI28 S0.1106",
+      "agentAddress": "GC7U2QU6KCIQW3FIWYGTZTTI6VPDCFV7USILKNRYH7AXSWCFIWF76GMW",
+      "counterpartyAddress": "GDCD2C3YVYNBWDD3XAEENSLD64EIS75BBQC2ZU664VYQW6UK2CTHGXUH",
+      "txHash": "ab054104a71bb35952ab7d54d9858f7716e9693e46329f98faf9d148a6ae348f",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/ab054104a71bb35952ab7d54d9858f7716e9693e46329f98faf9d148a6ae348f",
+      "ledger": 6373271,
+      "journalTxHash": "3470daadbdde398e1e8ebfe629d3413abb888ffc1923db2117308912a84e548a",
+      "journalIndex": 5
+    }
   }
 ]
