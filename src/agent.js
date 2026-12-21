@@ -41,6 +41,8 @@ const MAX_RISK_USD = 0.6; // 1% modal
 const DAILY_BRAKE_USD = 1.2; // 2% modal
 const STOP_PCT = 0.1; // SL 10% dari harga entry
 const TP_PCT = 0.2; // TP 20%
+const MAX_OPEN_PER_SIDE = 2; // maks 2 posisi terbuka per sisi — risiko harian
+// terburuk 2 x $0,60 = $1,20 = tepat brake 2%, jadi aturan 1%/2% tetap utuh.
 
 const DRY_RUN = process.argv.includes("--dry-run");
 
@@ -132,8 +134,8 @@ async function main() {
   } else if (brakeActive) {
     console.log("Brake harian aktif — sinyal diabaikan, tidak ada trade.");
     run.trade = { skipped: true, reason: "daily-brake-2pct" };
-  } else if (state.openPositions.some((p) => p.side === signal.action)) {
-    console.log(`Posisi ${signal.action} sudah terbuka — tidak menambah posisi searah.`);
+  } else if (state.openPositions.filter((p) => p.side === signal.action).length >= MAX_OPEN_PER_SIDE) {
+    console.log(`Posisi ${signal.action} sudah ${MAX_OPEN_PER_SIDE} terbuka (maks) — tidak menambah posisi searah.`);
     run.trade = { skipped: true, reason: "position-already-open" };
   } else {
     // 4. Eksekusi paper trade di Stellar testnet (keypair ephemeral, di memori saja)
