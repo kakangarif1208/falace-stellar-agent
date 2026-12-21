@@ -298,8 +298,9 @@ Signal: RSI(14) 1h + 15m, 24h support/resistance, SMA20 vs SMA50   src/signals.j
 Forecast combined score (RSI 40 + trend 30 + 24h momentum 30)      src/forecast.js
         │
         ▼
-Risk engine: $60 paper capital, $6 notional/trade, SL 10% → $0.60 risk (1%),
-TP 20%, 2% daily brake ($1.20)                                     src/agent.js
+Risk engine: $60 paper capital, $1.20 notional/trade, SL 10% → $0.12 risk (0.2%),
+TP 20%, 2% daily brake ($1.20), max 10 open positions per side — small trades so
+many on-chain transactions still fit inside the brake  src/agent.js
         │
         ▼
 Stellar testnet: Friendbot → createAccount (new account) + signal memo
