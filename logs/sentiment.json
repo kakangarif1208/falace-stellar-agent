@@ -1,16 +1,61 @@
 {
-  "asOf": "2026-12-23 04:20 WIB",
-  "asOfUtc": "2026-12-22T21:20:46.695095+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-23 05:21 WIB",
+  "asOfUtc": "2026-12-22T22:21:16.260994+00:00",
+  "sentiment": "bullish",
+  "score": 60,
+  "summary": "XLM is up 5.67% in 24h and recent coverage highlights future outlook and market insights, indicating a mildly positive sentiment.",
+  "drivers": [
+    "XLM price up 5.67% in 24h",
+    "Positive outlook and trend coverage in Stellar news",
+    "Broader crypto market news and analysis"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar News | XLM News - NewsNow",
+      "url": "https://www.newsnow.co.uk/h/Business+&+Finance/Cryptocurrencies/Stellar+%28XLM%29",
+      "snippet": "My Local News About our Stellar (XLM) news Latest news on Stellar, also known as Stellar Lumen, a blockchain network developed by the Stellar Development Foundation. Stellar's native cryptocurrency, called the lumen, is traded under the symbol XLM on various cryptocurrency exchanges."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    }
+  ],
   "price": {
-    "xlm": 0.1143,
-    "change24hPct": 2.973
+    "xlm": 0.1175,
+    "change24hPct": 5.665
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -10.93,
@@ -198,11 +243,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 7.14,
-    "inferenceSeconds": 2.95,
-    "peakRssMB": 667.6,
+    "loadSeconds": 7.35,
+    "inferenceSeconds": 6.55,
+    "peakRssMB": 649.8,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
