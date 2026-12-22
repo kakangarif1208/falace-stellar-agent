@@ -1,64 +1,19 @@
 {
-  "asOf": "2026-12-23 03:20 WIB",
-  "asOfUtc": "2026-12-22T20:20:55.435873+00:00",
-  "sentiment": "neutral",
-  "score": 5,
-  "summary": "Stellar (XLM) is trading at $0.1117, up 0.45% over the past 24 hours. With no concrete news catalysts provided in the headlines, market sentiment remains balanced.",
-  "drivers": [
-    "Slight 24-hour price gain",
-    "No specific news catalysts",
-    "General market stability"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
-    }
-  ],
+  "asOf": "2026-12-23 04:20 WIB",
+  "asOfUtc": "2026-12-22T21:20:46.695095+00:00",
+  "sentiment": "unavailable",
+  "score": 0,
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1117,
-    "change24hPct": 0.45
+    "xlm": 0.1143,
+    "change24hPct": 2.973
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -13.99,
+    "score": -10.93,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Gemini expands prediction market business as crypto trading slows",
+        "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 22 Dec 2026 20:29:20 +0000",
+        "positive": 0.0861,
+        "negative": 0.3623,
+        "neutral": 0.5516,
+        "score": -27.62,
+        "label": "neutral"
+      },
       {
         "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
         "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +108,6 @@
         "neutral": 0.8804,
         "score": 7.69,
         "label": "neutral"
-      },
-      {
-        "title": "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says",
-        "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 13:00:00 +0000",
-        "positive": 0.029,
-        "negative": 0.7942,
-        "neutral": 0.1768,
-        "score": -76.51,
-        "label": "negative"
       },
       {
         "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -243,11 +198,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.79,
-    "inferenceSeconds": 2.4,
-    "peakRssMB": 712.6,
+    "loadSeconds": 7.14,
+    "inferenceSeconds": 2.95,
+    "peakRssMB": 667.6,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
