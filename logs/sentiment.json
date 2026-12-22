@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23 01:07 WIB",
-  "asOfUtc": "2026-12-22T18:07:30.994309+00:00",
-  "sentiment": "bearish",
-  "score": -20,
-  "summary": "XLM is down 1.25% over the past 24 hours, reflecting a mildly bearish sentiment despite generic news coverage.",
+  "asOf": "2026-12-23 01:21 WIB",
+  "asOfUtc": "2026-12-22T18:21:18.865964+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "XLM trades at $0.1105 with a minor 0.63% 24h decline, indicating flat sentiment. No strong bullish or bearish catalysts emerged from recent news.",
   "drivers": [
-    "1.25% price decline in the last 24 hours",
-    "Limited concrete positive news in the headlines",
-    "General market caution and slight risk-off mood"
+    "0.63% 24h price dip",
+    "Market-wide consolidation",
+    "Mixed news flow from major crypto outlets"
   ],
   "headlines": [
     {
@@ -21,14 +21,14 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -36,9 +36,9 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
+      "url": "https://coinpedia.org/",
+      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
     },
     {
       "title": "Crypto News",
@@ -46,14 +46,14 @@
       "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
     }
   ],
   "price": {
-    "xlm": 0.1102,
-    "change24hPct": -1.254
+    "xlm": 0.1105,
+    "change24hPct": -0.629
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.63,
-    "inferenceSeconds": 5.97,
-    "peakRssMB": 667.3,
+    "loadSeconds": 6.87,
+    "inferenceSeconds": 2.79,
+    "peakRssMB": 657.2,
     "status": "ok"
   },
   "advisory": true,
