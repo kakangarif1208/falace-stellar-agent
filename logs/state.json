@@ -79,6 +79,14 @@
       "amountXlm": 10.8499096,
       "txHash": "b79ec4013b6b740eafbdd765173bf18860b8a68433c6e84788483fbecf0ff564",
       "openedAt": "2026-12-22T17:53:24.282Z"
+    },
+    {
+      "side": "SELL",
+      "entry": 0.1138,
+      "notionalUsd": 1.2,
+      "amountXlm": 10.5448155,
+      "txHash": "b4e95e1259c9fee4767ab01a6b4f6d94425ad83935b4571f2ae756c2cb521c98",
+      "openedAt": "2026-12-22T20:53:28.698Z"
     }
   ],
   "dailyPnl": {
