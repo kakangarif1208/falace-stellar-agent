@@ -1,34 +1,19 @@
 {
-  "asOf": "2026-12-22 12:20 WIB",
-  "asOfUtc": "2026-12-22T05:20:26.465069+00:00",
+  "asOf": "2026-12-22 13:20 WIB",
+  "asOfUtc": "2026-12-22T06:20:56.629042+00:00",
   "sentiment": "bearish",
-  "score": -15,
-  "summary": "XLM trades modestly lower with no major positive catalysts evident in the latest news feeds; sentiment leans slightly negative.",
+  "score": -40,
+  "summary": "XLM is down 2.64% in 24h, while the recent headlines are generic crypto news aggregators with no specific bullish catalysts.",
   "drivers": [
-    "24h price decline of 1.84%",
-    "absence of bullish headlines in major aggregators",
-    "general crypto market uncertainty"
+    "XLM price down 2.64% in 24h",
+    "No specific bullish XLM news in headlines",
+    "Generic crypto news coverage"
   ],
   "headlines": [
     {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
       "title": "CoinMeta: 24/7 Crypto Breaking News & Market Updates",
@@ -36,24 +21,19 @@
       "snippet": "CoinMeta delivers 24/7 real-time crypto flash news. Track breaking market trends, Bitcoin updates, and Web3 insights instantly to stay ahead."
     },
     {
-      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
-      "url": "https://coinpedia.org/",
-      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
-    },
-    {
       "title": "Crypto News",
       "url": "https://crypto.news/",
       "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1122,
-    "change24hPct": -1.837
+    "xlm": 0.1108,
+    "change24hPct": -2.636
   },
   "model": "openrouter/free",
   "advisory": true,
