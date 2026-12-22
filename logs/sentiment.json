@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23 05:21 WIB",
-  "asOfUtc": "2026-12-22T22:21:16.260994+00:00",
+  "asOf": "2026-12-23 06:21 WIB",
+  "asOfUtc": "2026-12-22T23:21:22.655638+00:00",
   "sentiment": "bullish",
-  "score": 60,
-  "summary": "XLM is up 5.67% in 24h and recent coverage highlights future outlook and market insights, indicating a mildly positive sentiment.",
+  "score": 25,
+  "summary": "XLM is up 4.21% in 24h to $0.1162, showing positive short-term momentum, but the available headlines are largely generic news feeds with no strong specific catalysts. Sentiment is mildly bullish, driven mainly by price action rather than fundamental news.",
   "drivers": [
-    "XLM price up 5.67% in 24h",
-    "Positive outlook and trend coverage in Stellar news",
-    "Broader crypto market news and analysis"
+    "+4.21% 24h price gain showing positive momentum",
+    "No negative regulatory or market shocks in the news flow",
+    "Lack of concrete Stellar-specific catalysts limits bullish conviction"
   ],
   "headlines": [
     {
@@ -26,9 +26,9 @@
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
-      "title": "Stellar News | XLM News - NewsNow",
-      "url": "https://www.newsnow.co.uk/h/Business+&+Finance/Cryptocurrencies/Stellar+%28XLM%29",
-      "snippet": "My Local News About our Stellar (XLM) news Latest news on Stellar, also known as Stellar Lumen, a blockchain network developed by the Stellar Development Foundation. Stellar's native cryptocurrency, called the lumen, is traded under the symbol XLM on various cryptocurrency exchanges."
+      "title": "Stellar News Today (XLM) - Latest Updates & Trends",
+      "url": "https://www.coinbird.com/cryptocurrencies/stellar/news",
+      "snippet": "Latest Stellar news today with live updates, summaries, market sentiment, recent price moves, trends, and more from trusted sources."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -41,31 +41,53 @@
       "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Crypto News: Latest Cryptocurrency News and Analysis",
+      "url": "https://cryptonews.com/",
+      "snippet": "We deliver up-to-date, breaking crypto news about the latest Bitcoin, Ethereum, Blockchain, NFTs, and Altcoin trends and happenings."
     }
   ],
   "price": {
-    "xlm": 0.1175,
-    "change24hPct": 5.665
+    "xlm": 0.1162,
+    "change24hPct": 4.215
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -10.93,
-    "label": "neutral",
+    "score": -15.38,
+    "label": "bearish",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+        "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 22 Dec 2026 23:02:28 +0000",
+        "positive": 0.0153,
+        "negative": 0.6505,
+        "neutral": 0.3342,
+        "score": -63.52,
+        "label": "negative"
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 22 Dec 2026 22:41:22 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Gemini expands prediction market business as crypto trading slows",
         "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -130,28 +152,6 @@
         "negative": 0.0111,
         "neutral": 0.7992,
         "score": 17.87,
-        "label": "neutral"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 13:37:09 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
-      },
-      {
-        "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-        "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 13:32:19 +0000",
-        "positive": 0.0983,
-        "negative": 0.0213,
-        "neutral": 0.8804,
-        "score": 7.69,
         "label": "neutral"
       },
       {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 7.35,
-    "inferenceSeconds": 6.55,
-    "peakRssMB": 649.8,
+    "loadSeconds": 6.89,
+    "inferenceSeconds": 9.33,
+    "peakRssMB": 641.9,
     "status": "ok"
   },
   "advisory": true,
