@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-22 18:20 WIB",
-  "asOfUtc": "2026-12-22T11:20:43.967338+00:00",
-  "sentiment": "bullish",
-  "score": 6,
-  "summary": "Stellar (XLM) posted a modest 0.27% gain in the last day, and recent press releases and market outlooks highlight its role as a fast, low-cost cross-border ledger. Analysts see continued adoption and price support.",
+  "asOf": "2026-12-22 19:20 WIB",
+  "asOfUtc": "2026-12-22T12:20:33.419796+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "Stellar (XLM) is trading at $0.1110, down 0.80% in the last 24 hours, with mixed news coverage and no clear positive catalysts driving the move.",
   "drivers": [
-    "A 0.27% price increase over the past 24 hours",
-    "Official Stellar press releases and the company's news site outlining future outlook and network development",
-    "Positive coverage on CoinMarketCap, Crypto.com and NewsNow indicating growing interest"
+    "XLM price fell 0.80% over the past 24 hours",
+    "Diverse yet inconclusive headlines from multiple crypto news sources",
+    "Lack of major announcements or favorable developments in recent press releases"
   ],
   "headlines": [
     {
@@ -26,14 +26,34 @@
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
-      "title": "Stellar News | XLM News - NewsNow",
-      "url": "https://www.newsnow.com/us/Business/Cryptocurrencies/Stellar+%28XLM%29",
-      "snippet": "About our Stellar (XLM) news Latest news on Stellar, also known as Stellar Lumen, a blockchain network developed by the Stellar Development Foundation. Stellar's native cryptocurrency, called the lumen, is traded under the symbol XLM on various cryptocurrency exchanges."
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Top Crypto News for Today | The Motley Fool",
+      "url": "https://www.fool.com/crypto-news/",
+      "snippet": "Crypto news on the top cryptocurrencies and blockchain stocks in the market today. Read more to find out!"
+    },
+    {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.112,
-    "change24hPct": 0.269
+    "xlm": 0.111,
+    "change24hPct": -0.804
   },
   "model": "openrouter/free",
   "advisory": true,
