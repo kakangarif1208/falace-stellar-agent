@@ -1,71 +1,37 @@
 {
-  "asOf": "2026-12-23 01:21 WIB",
-  "asOfUtc": "2026-12-22T18:21:18.865964+00:00",
-  "sentiment": "neutral",
+  "asOf": "2026-12-23 02:20 WIB",
+  "asOfUtc": "2026-12-22T19:20:58.056213+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "XLM trades at $0.1105 with a minor 0.63% 24h decline, indicating flat sentiment. No strong bullish or bearish catalysts emerged from recent news.",
-  "drivers": [
-    "0.63% 24h price dip",
-    "Market-wide consolidation",
-    "Mixed news flow from major crypto outlets"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
-      "url": "https://coinpedia.org/",
-      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
-    },
-    {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
-    },
-    {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1105,
-    "change24hPct": -0.629
+    "xlm": 0.1109,
+    "change24hPct": -0.449
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -18.27,
-    "label": "bearish",
+    "score": -14.21,
+    "label": "neutral",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+        "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 22 Dec 2026 19:09:44 +0000",
+        "positive": 0.0864,
+        "negative": 0.0252,
+        "neutral": 0.8884,
+        "score": 6.12,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -144,15 +110,15 @@
         "label": "neutral"
       },
       {
-        "title": "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin",
-        "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 11:40:44 +0000",
-        "positive": 0.0696,
-        "negative": 0.0129,
-        "neutral": 0.9175,
-        "score": 5.68,
-        "label": "neutral"
+        "title": "Five of the Best-Performing Crypto Stocks of 2026",
+        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+        "source": "Decrypt",
+        "pubDate": "Tue, 22 Dec 2026 19:01:02 +0000",
+        "positive": 0.7235,
+        "negative": 0.0352,
+        "neutral": 0.2413,
+        "score": 68.83,
+        "label": "positive"
       },
       {
         "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
@@ -230,24 +196,13 @@
         "neutral": 0.788,
         "score": 15.54,
         "label": "neutral"
-      },
-      {
-        "title": "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
-        "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-        "source": "Decrypt",
-        "pubDate": "Mon, 21 Dec 2026 17:01:03 +0000",
-        "positive": 0.0645,
-        "negative": 0.0208,
-        "neutral": 0.9147,
-        "score": 4.37,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.87,
-    "inferenceSeconds": 2.79,
-    "peakRssMB": 657.2,
+    "loadSeconds": 6.57,
+    "inferenceSeconds": 2.82,
+    "peakRssMB": 679.9,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
