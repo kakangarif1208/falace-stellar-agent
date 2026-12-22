@@ -1,39 +1,59 @@
 {
-  "asOf": "2026-12-22 09:20 WIB",
-  "asOfUtc": "2026-12-22T02:20:42.735081+00:00",
-  "sentiment": "neutral",
-  "score": 0,
-  "summary": "XLM slipped 3.13% to $0.1115 in 24h, reflecting cautious sentiment across the crypto market amid lack of decisive catalysts.",
+  "asOf": "2026-12-22 10:20 WIB",
+  "asOfUtc": "2026-12-22T03:20:26.147593+00:00",
+  "sentiment": "bearish",
+  "score": -25,
+  "summary": "XLM declined 2.86% in the last 24 hours to $0.1120, reflecting weak momentum amid a lack of positive catalysts.",
   "drivers": [
-    "24-hour price decline",
-    "Cautious broader market tone",
-    "Short-term profit-taking"
+    "24h price decline of 2.86%",
+    "Absence of major positive news",
+    "Broader crypto market weakness"
   ],
   "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "Cryptocurrency News - Investing.com",
-      "url": "https://www.investing.com/news/cryptocurrency-news",
-      "snippet": "The latest cryptocurrency news - stay up-to-date with breaking news on major cryptocurrencies, including Bitcoin, Ethereum, Litecoin, Ripple and ICOs."
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
-    "xlm": 0.1115,
-    "change24hPct": -3.128
+    "xlm": 0.112,
+    "change24hPct": -2.862
   },
   "model": "openrouter/free",
   "advisory": true,
