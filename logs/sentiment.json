@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-22 14:22 WIB",
-  "asOfUtc": "2026-12-22T07:22:20.410704+00:00",
-  "sentiment": "bearish",
+  "asOf": "2026-12-22 15:20 WIB",
+  "asOfUtc": "2026-12-22T08:20:36.783116+00:00",
+  "sentiment": "neutral",
   "score": -10,
-  "summary": "XLM is down 2.56% in 24h, while the recent headlines are generic and provide no clear bullish catalysts.",
+  "summary": "XLM is trading at $0.1104, down 2.13% over the past 24 hours, showing mild downward pressure without any major news-driven catalyst.",
   "drivers": [
-    "Price down 2.56% in 24h",
-    "Generic news aggregation links",
-    "No specific bullish or bearish news"
+    "24-hour price decline of 2.13%",
+    "No significant Stellar-specific headlines",
+    "Broader crypto market conditions"
   ],
   "headlines": [
     {
@@ -21,14 +21,14 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -41,19 +41,19 @@
       "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
-    },
-    {
       "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/crypto/",
       "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
-    "xlm": 0.1105,
-    "change24hPct": -2.557
+    "xlm": 0.1104,
+    "change24hPct": -2.128
   },
   "model": "openrouter/free",
   "advisory": true,
