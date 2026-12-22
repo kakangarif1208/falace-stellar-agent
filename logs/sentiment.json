@@ -1,41 +1,16 @@
 {
-  "asOf": "2026-12-22 21:20 WIB",
-  "asOfUtc": "2026-12-22T14:20:26.608259+00:00",
-  "sentiment": "neutral",
+  "asOf": "2026-12-22 22:20 WIB",
+  "asOfUtc": "2026-12-22T15:20:21.526118+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "Stellar (XLM) is trading flat at $0.1114 with no notable price change, and the headlines provide no clear bullish or bearish information, resulting in a neutral outlook.",
-  "drivers": [
-    "Price unchanged (+0.00% 24h)",
-    "Generic headlines with no specific news",
-    "Stable broader crypto market conditions"
-  ],
-  "headlines": [
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1114,
-    "change24hPct": 0.0
+    "xlm": 0.1106,
+    "change24hPct": -0.45
   },
-  "model": "openrouter/free",
+  "model": null,
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
