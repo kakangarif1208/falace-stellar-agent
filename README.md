@@ -26,7 +26,7 @@ tx hash in the explorer. The team's risk rules are enforced off-chain by the age
 | 3 | x402 payments via the official OpenZeppelin testnet facilitator (`@x402/express` + `@x402/stellar` v2.34.0) — paid endpoint, $0.01 testnet USDC | ✅ Working end-to-end — settlement tx `9eecbd17…` verified, see § x402 |
 | 4 | **Realtime dashboard** — price refreshes every 5 seconds, agent status every 10 seconds, no page reload | ✅ Working, proof below |
 | 5 | Soroban contract "TradeJournal" v2 — on-chain trade journal with access control (testnet) | ✅ Deployed on testnet — contract `CCQHRBZFMFIBYHIQQKC52PVPBSZQ6DKNETA2EPCFWVWA6ZSDGRTDWI7A`, see § Soroban |
-| 6 | LLM market sentiment (advisory, read-only) — hourly news + price read by a free OpenRouter LLM, shown on the dashboards; never affects a signal or a trade | ✅ Working, see § LLM sentiment |
+| 6 | LLM market sentiment + FinBERT companion (advisory, read-only) — hourly news + price read by a free OpenRouter LLM, plus a deterministic local FinBERT score on real-article RSS headlines; shown on the dashboards; never affects a signal or a trade | ✅ Working, see § LLM sentiment |
 
 ## How to run
 
@@ -345,12 +345,33 @@ OpenRouter LLM call** for a market-sentiment score (bullish/bearish/neutral,
 -100 to +100, with a short summary and drivers). The result is written to
 `logs/sentiment.json` and shown on the dashboards.
 
+**FinBERT companion (since 23 Dec 2026).** The same run also scores
+real-article RSS headlines (Cointelegraph + Decrypt, up to 8 each) with
+**ProsusAI/finbert running locally on CPU** (`tools/finbert_score.py`, model
+weights cached — no API call, no quota used) and writes the deterministic
+score beside the LLM score as the `"finbert"` field in `logs/sentiment.json`
+(same −100 to +100 scale, mean of (P(positive) − P(negative)) × 100).
+FinBERT never replaces the LLM: the LLM still writes the summary and
+drivers. In the 23 Dec test FinBERT proved deterministic (two passes,
+identical scores) and agreed with the LLM on the same input (FinBERT +1.33
+vs LLM 0, both neutral); on 12 real-article RSS headlines it scored −27.7
+bearish while the LLM said neutral. Both scores are shown so the reader can
+see where they agree and where they disagree.
+
+**Known FinBERT limits (honest).** It was trained on English stock-market
+text, not crypto: in the test it scored a Korean treasury firm "planning to
+sell all its Bitcoin" as neutral (+5.68), and "Bitcoin holds near $45K" as
+strongly negative (−88) because the headline also mentioned falling chip
+stocks. Peak RAM is ~736 MB, so it is tight on a 1 GB VPS — load-test there
+before moving this layer to one.
+
 **It never touches trading.** The agent never reads `sentiment.json`: no signal,
-no trade, no journal entry and no risk rule is ever changed by the LLM. The
-sentiment is context for the human (and the judges), not an input to execution —
-the trade stays deterministic and re-computable from price data alone. If the
-news fetch or the LLM call fails, the script writes an "unavailable" entry and
-keeps going. Budget guard: max 20 LLM calls/day for this layer, combined with
+no trade, no journal entry and no risk rule is ever changed by the LLM or by
+FinBERT. The sentiment is context for the human (and the judges), not an input
+to execution — the trade stays deterministic and re-computable from price data
+alone. If the news fetch, the LLM call, the RSS fetch or FinBERT fails, the
+script writes an "unavailable" entry for the failed part and keeps going.
+Budget guard: max 20 LLM calls/day for this layer, combined with
 the Metaculus bot's usage kept under 45/day against OpenRouter's 50/day free
 tier; a rate limit just skips that hour.
 
