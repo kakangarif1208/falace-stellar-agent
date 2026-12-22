@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-22 08:20 WIB",
-  "asOfUtc": "2026-12-22T01:20:26.600112+00:00",
-  "sentiment": "bearish",
-  "score": -15,
-  "summary": "XLM declined 2.79% in the last 24 hours to $0.1114 with no specific positive catalysts evident from major news outlets.",
+  "asOf": "2026-12-22 09:20 WIB",
+  "asOfUtc": "2026-12-22T02:20:42.735081+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "XLM slipped 3.13% to $0.1115 in 24h, reflecting cautious sentiment across the crypto market amid lack of decisive catalysts.",
   "drivers": [
-    "24h price decline of 2.79%",
-    "Absence of positive XLM-specific headlines",
-    "General crypto market consolidation"
+    "24-hour price decline",
+    "Cautious broader market tone",
+    "Short-term profit-taking"
   ],
   "headlines": [
     {
@@ -16,24 +16,24 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
-    },
-    {
       "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/crypto/",
       "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Cryptocurrency News - Investing.com",
+      "url": "https://www.investing.com/news/cryptocurrency-news",
+      "snippet": "The latest cryptocurrency news - stay up-to-date with breaking news on major cryptocurrencies, including Bitcoin, Ethereum, Litecoin, Ripple and ICOs."
     }
   ],
   "price": {
-    "xlm": 0.1114,
-    "change24hPct": -2.792
+    "xlm": 0.1115,
+    "change24hPct": -3.128
   },
   "model": "openrouter/free",
   "advisory": true,
