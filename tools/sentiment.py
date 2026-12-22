@@ -4,12 +4,19 @@ Reads recent XLM/crypto market news (DuckDuckGo Lite, free, no key) plus the
 live XLM price, asks one free OpenRouter LLM call to score market sentiment,
 and writes logs/sentiment.json for the dashboards to display.
 
+FinBERT companion (added 23 Dec 2026, Kakang approved): the same run also
+scores real-article RSS headlines (Cointelegraph + Decrypt) with
+ProsusAI/finbert running locally on CPU, and writes the deterministic
+score beside the LLM score as the "finbert" field. FinBERT never replaces
+the LLM — the LLM still writes the summary and drivers — and the FinBERT
+score is advisory only, exactly like the LLM score.
+
 SAFETY — this is the "safe version" Kakang approved:
 - It ONLY writes logs/sentiment.json (+ its own usage counter).
 - The trading agent NEVER reads sentiment.json. No signal, no trade, no
   journal entry, no risk limit is ever changed by this script.
-- On any failure (no news, LLM error, rate limit) it writes an
-  "unavailable" entry and exits 0 — it never breaks anything else.
+- On any failure (no news, LLM error, rate limit, RSS or FinBERT failure)
+  it writes an "unavailable" entry and exits 0 — it never breaks anything else.
 
 Budget: OpenRouter free tier is 50 req/day shared with the Metaculus bot.
 This script caps itself at 20 req/day and checks the Metaculus bot's own
@@ -23,11 +30,13 @@ Usage:
 import html as html_mod
 import json
 import re
+import subprocess
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -55,6 +64,23 @@ MODEL_CHAIN = [
 DAILY_CAP = 20
 COMBINED_CAP = 45
 QUERIES = ["Stellar XLM news", "cryptocurrency market news"]
+
+# --- FinBERT companion (deterministic score beside the LLM) -----------------
+# Real-article RSS headlines only: the 23 Dec 2026 FinBERT test proved the
+# model is honest on article headlines (score -27.7 bearish on 12 RSS
+# headlines that day) but adds nothing on index-page titles (score +1.33,
+# same neutral as the LLM). RSS feeds verified reachable 23 Dec 2026.
+RSS_FEEDS = [
+    ("Cointelegraph", "https://cointelegraph.com/rss"),
+    ("Decrypt", "https://decrypt.co/feed"),
+]
+RSS_PER_FEED = 8
+FINBERT_SCRIPT = ROOT / "tools" / "finbert_score.py"
+FINBERT_VENV_PY = ROOT / "tools" / "finbert-test" / "venv" / "bin" / "python"
+FINBERT_TIMEOUT_S = 240
+# RAM NOTE (measured in the FinBERT test, 23 Dec 2026): the scorer peaks at
+# ~736 MB RSS. That is tight on the planned 1 GB VPS (Rp 25rb) — load-test
+# there before moving this layer to the VPS. On this server it is fine.
 
 
 def now_wib():
@@ -95,6 +121,73 @@ def search_news(query, max_snippets=4):
         if title and snippet:
             results.append({"title": title, "url": html_mod.unescape(href), "snippet": snippet})
     return results
+
+
+def fetch_rss_headlines(per_feed=RSS_PER_FEED):
+    """Real-article headlines from Cointelegraph + Decrypt RSS feeds.
+
+    Returns a deduped list of {"title", "url", "source", "pubDate"}.
+    Fail-soft: a dead feed just contributes nothing.
+    """
+    items, seen = [], set()
+    for source, url in RSS_FEEDS:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                raw = resp.read()
+            root = ET.fromstring(raw)
+            for item in root.iter("item"):
+                title_el = item.find("title")
+                if title_el is None or not (title_el.text or "").strip():
+                    continue
+                title = html_mod.unescape(title_el.text).strip()
+                key = title.lower()
+                if key in seen:
+                    continue
+                seen.add(key)
+                link_el = item.find("link")
+                date_el = item.find("pubDate")
+                items.append({
+                    "title": title,
+                    "url": (link_el.text or "").strip() if link_el is not None else "",
+                    "source": source,
+                    "pubDate": (date_el.text or "").strip() if date_el is not None else "",
+                })
+                if len([i for i in items if i["source"] == source]) >= per_feed:
+                    break
+        except Exception as exc:
+            print(f"RSS feed {source} failed: {exc}", file=sys.stderr)
+    return items
+
+
+def run_finbert(headlines):
+    """Score RSS headlines with local FinBERT via the test venv.
+
+    Returns the scorer's JSON dict on success, or
+    {"status": "unavailable", "reason": ...} on any failure.
+    Never raises — a FinBERT failure must never break the sentiment run.
+    """
+    if not headlines:
+        return {"status": "unavailable", "reason": "no RSS headlines"}
+    if not FINBERT_SCRIPT.exists() or not FINBERT_VENV_PY.exists():
+        return {"status": "unavailable", "reason": "finbert scorer not installed"}
+    try:
+        proc = subprocess.run(
+            [str(FINBERT_VENV_PY), str(FINBERT_SCRIPT)],
+            input=json.dumps(headlines).encode(),
+            capture_output=True, timeout=FINBERT_TIMEOUT_S,
+        )
+    except Exception as exc:
+        return {"status": "unavailable", "reason": f"finbert subprocess failed: {exc}"[:200]}
+    if proc.returncode != 0:
+        err = (proc.stderr or b"").decode("utf-8", errors="ignore").strip()
+        return {"status": "unavailable", "reason": f"finbert scorer error: {err[:150]}"}
+    try:
+        result = json.loads(proc.stdout.decode("utf-8"))
+        result["status"] = "ok"
+        return result
+    except Exception as exc:
+        return {"status": "unavailable", "reason": f"finbert output unparsable: {exc}"[:200]}
 
 
 def fetch_price():
@@ -177,7 +270,7 @@ def record_call():
     save_json(STATE, state)
 
 
-def write_unavailable(reason, price=None, headlines=None):
+def write_unavailable(reason, price=None, headlines=None, finbert=None):
     save_json(OUT, {
         "asOf": now_wib().strftime("%Y-%m-%d %H:%M WIB"),
         "asOfUtc": datetime.now(timezone.utc).isoformat(),
@@ -188,6 +281,7 @@ def write_unavailable(reason, price=None, headlines=None):
         "headlines": headlines or [],
         "price": price,
         "model": None,
+        "finbert": finbert or {"status": "unavailable", "reason": "not attempted"},
         "advisory": True,
         "note": f"LLM sentiment is read-only and never affects trades. Reason unavailable: {reason}",
     })
@@ -199,10 +293,21 @@ def main():
         price = fetch_price()
     except Exception as exc:
         print(f"price fetch failed (continuing without it): {exc}", file=sys.stderr)
+    # FinBERT companion first, independent of the LLM path: it is free, uses
+    # no OpenRouter quota, and its score still lands even when the LLM is
+    # skipped (budget cap) or fails. Any failure here just marks it
+    # unavailable — it never stops the run.
+    try:
+        rss_headlines = fetch_rss_headlines()
+    except Exception as exc:
+        print(f"RSS fetch failed: {exc}", file=sys.stderr)
+        rss_headlines = []
+    finbert = run_finbert(rss_headlines)
+    print(json.dumps({"finbert": {k: v for k, v in finbert.items() if k != "perHeadline"}}, indent=2))
     news = []
     ok, reason = budget_ok()
     if not ok:
-        write_unavailable(reason, price, news)
+        write_unavailable(reason, price, news, finbert)
         print(json.dumps({"status": "skipped", "reason": reason}, indent=2))
         return 0
     for q in QUERIES:
@@ -211,7 +316,7 @@ def main():
         except Exception as exc:
             print(f"news search failed for {q!r}: {exc}", file=sys.stderr)
     if not news:
-        write_unavailable("no news results", price, news)
+        write_unavailable("no news results", price, news, finbert)
         print(json.dumps({"status": "unavailable", "reason": "no news results"}, indent=2))
         return 0
     lines = []
@@ -236,7 +341,7 @@ def main():
         if not api_key.startswith("hsurr:"):
             raise RuntimeError("invalid OpenRouter surrogate")
     except Exception as exc:
-        write_unavailable(str(exc)[:200], price, news)
+        write_unavailable(str(exc)[:200], price, news, finbert)
         print(json.dumps({"status": "unavailable", "reason": str(exc)[:200]}, indent=2))
         return 0
     # Try the model chain in order: a free model can be rate-limited upstream
@@ -256,7 +361,7 @@ def main():
             print(f"model {candidate} failed: {exc}", file=sys.stderr)
             time.sleep(2)
     if raw is None:
-        write_unavailable(f"all models failed: {str(last_error)[:200]}", price, news)
+        write_unavailable(f"all models failed: {str(last_error)[:200]}", price, news, finbert)
         print(json.dumps({"status": "unavailable", "reason": "all models failed"}, indent=2))
         return 0
     try:
@@ -268,7 +373,7 @@ def main():
         summary = str(parsed["summary"]).strip()
         drivers = [str(d).strip() for d in (parsed.get("drivers") or [])[:3] if str(d).strip()]
     except Exception as exc:
-        write_unavailable(f"could not parse LLM answer: {exc}", price, news)
+        write_unavailable(f"could not parse LLM answer: {exc}", price, news, finbert)
         print(json.dumps({"status": "unavailable", "reason": "unparsable LLM answer"}, indent=2))
         return 0
     save_json(OUT, {
@@ -281,10 +386,12 @@ def main():
         "headlines": news,
         "price": price,
         "model": model,
+        "finbert": finbert,
         "advisory": True,
         "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule.",
     })
-    print(json.dumps({"status": "ok", "sentiment": sentiment, "score": score, "model": model}, indent=2))
+    print(json.dumps({"status": "ok", "sentiment": sentiment, "score": score, "model": model,
+                      "finbert_score": finbert.get("score") if isinstance(finbert, dict) else None}, indent=2))
     return 0
 
 
