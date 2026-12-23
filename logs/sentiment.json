@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-24 01:21 WIB",
-  "asOfUtc": "2026-12-23T18:21:26.008627+00:00",
+  "asOf": "2026-12-24 02:22 WIB",
+  "asOfUtc": "2026-12-23T19:22:26.570434+00:00",
   "sentiment": "bullish",
-  "score": 73,
-  "summary": "Stellar (XLM) rose 3.26% in the last 24 hours, and recent news highlights its future outlook, market trends, and positive investor sentiment across multiple platforms.",
+  "score": 25,
+  "summary": "XLM gained 3.52% in 24h to $0.1147, supported by steady news flow from major crypto outlets and the Stellar Foundation, though no single catalyst stands out.",
   "drivers": [
-    "24\u2011hour price gain of +3.26%",
-    "Headlines and press releases emphasizing Stellar\u2019s future outlook and growth trends",
-    "Widespread coverage and positive predictions on crypto news sites"
+    "Positive price momentum (+3.5%)",
+    "Broad media coverage on CoinMarketCap, Crypto.com, Cointelegraph",
+    "Ongoing Stellar ecosystem press releases"
   ],
   "headlines": [
     {
@@ -29,36 +29,16 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     }
   ],
   "price": {
-    "xlm": 0.114,
-    "change24hPct": 3.261
+    "xlm": 0.1147,
+    "change24hPct": 3.52
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 10.7,
+    "score": 2.45,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+        "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 19:00:13 +0000",
+        "positive": 0.0107,
+        "negative": 0.8925,
+        "neutral": 0.0967,
+        "score": -88.18,
+        "label": "negative"
+      },
       {
         "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
         "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +132,6 @@
         "negative": 0.0343,
         "neutral": 0.9134,
         "score": 1.8,
-        "label": "neutral"
-      },
-      {
-        "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-        "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 10:44:56 +0000",
-        "positive": 0.4462,
-        "negative": 0.0084,
-        "neutral": 0.5454,
-        "score": 43.78,
         "label": "neutral"
       },
       {
@@ -243,9 +223,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.74,
-    "inferenceSeconds": 4.67,
-    "peakRssMB": 645.3,
+    "loadSeconds": 6.83,
+    "inferenceSeconds": 11.25,
+    "peakRssMB": 633.3,
     "status": "ok"
   },
   "advisory": true,
