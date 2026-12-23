@@ -1,19 +1,64 @@
 {
-  "asOf": "2026-12-23 19:20 WIB",
-  "asOfUtc": "2026-12-23T12:20:53.848949+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-23 20:20 WIB",
+  "asOfUtc": "2026-12-23T13:20:48.587926+00:00",
+  "sentiment": "bullish",
+  "score": 65,
+  "summary": "Stellar (XLM) is showing upward momentum with a 3.07% price gain over the past 24 hours, fueled by positive news and upcoming developments that attract investor interest.",
+  "drivers": [
+    "24-hour price increase of +3.07%",
+    "Recent Stellar press releases and official announcements",
+    "Positive coverage and sentiment across major crypto news platforms"
+  ],
+  "headlines": [
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar - XLM - Stock Price & News | The Motley Fool",
+      "url": "https://www.fool.com/quote/crypto/xlm/",
+      "snippet": "Real time Stellar (XLM) stock price quote, stock graph, news & analysis."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    },
+    {
+      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
+      "url": "https://coinpedia.org/",
+      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
+    },
+    {
+      "title": "Top Crypto News for Today | The Motley Fool",
+      "url": "https://www.fool.com/crypto-news/",
+      "snippet": "Crypto news on the top cryptocurrencies and blockchain stocks in the market today. Read more to find out!"
+    }
+  ],
   "price": {
     "xlm": 0.1142,
-    "change24hPct": 2.883
+    "change24hPct": 3.069
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -0.16,
+    "score": 9.53,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +66,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+        "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 12:54:54 +0000",
+        "positive": 0.0364,
+        "negative": 0.0976,
+        "neutral": 0.866,
+        "score": -6.13,
+        "label": "neutral"
+      },
+      {
+        "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+        "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 12:30:44 +0000",
+        "positive": 0.0772,
+        "negative": 0.0293,
+        "neutral": 0.8935,
+        "score": 4.79,
+        "label": "neutral"
+      },
       {
         "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
         "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -88,25 +155,25 @@
         "label": "neutral"
       },
       {
-        "title": "Governments take services offline as AI hackers threaten Christmas",
-        "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 04:07:23 +0000",
-        "positive": 0.0095,
-        "negative": 0.9348,
-        "neutral": 0.0557,
-        "score": -92.53,
-        "label": "negative"
+        "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+        "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+        "source": "Decrypt",
+        "pubDate": "Wed, 23 Dec 2026 13:16:26 +0000",
+        "positive": 0.2853,
+        "negative": 0.0121,
+        "neutral": 0.7026,
+        "score": 27.32,
+        "label": "neutral"
       },
       {
-        "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
-        "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 00:55:18 +0000",
-        "positive": 0.196,
-        "negative": 0.0231,
-        "neutral": 0.7808,
-        "score": 17.29,
+        "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+        "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+        "source": "Decrypt",
+        "pubDate": "Wed, 23 Dec 2026 12:40:51 +0000",
+        "positive": 0.0544,
+        "negative": 0.0177,
+        "neutral": 0.9278,
+        "score": 3.67,
         "label": "neutral"
       },
       {
@@ -174,35 +241,13 @@
         "neutral": 0.188,
         "score": 11.1,
         "label": "positive"
-      },
-      {
-        "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
-        "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 13:06:49 +0000",
-        "positive": 0.0632,
-        "negative": 0.0226,
-        "neutral": 0.9142,
-        "score": 4.06,
-        "label": "neutral"
-      },
-      {
-        "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-        "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 12:56:57 +0000",
-        "positive": 0.0269,
-        "negative": 0.5686,
-        "neutral": 0.4046,
-        "score": -54.17,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 6.79,
-    "inferenceSeconds": 2.46,
-    "peakRssMB": 694.9,
+    "loadSeconds": 6.23,
+    "inferenceSeconds": 2.38,
+    "peakRssMB": 709.5,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
