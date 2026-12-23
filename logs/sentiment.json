@@ -1,19 +1,24 @@
 {
-  "asOf": "2026-12-24 02:22 WIB",
-  "asOfUtc": "2026-12-23T19:22:26.570434+00:00",
+  "asOf": "2026-12-24 03:21 WIB",
+  "asOfUtc": "2026-12-23T20:21:33.308568+00:00",
   "sentiment": "bullish",
-  "score": 25,
-  "summary": "XLM gained 3.52% in 24h to $0.1147, supported by steady news flow from major crypto outlets and the Stellar Foundation, though no single catalyst stands out.",
+  "score": 55,
+  "summary": "XLM is up 2.69% in 24h, and recent coverage focuses on market trends and future outlook without negative developments, suggesting a mildly bullish short-term sentiment.",
   "drivers": [
-    "Positive price momentum (+3.5%)",
-    "Broad media coverage on CoinMarketCap, Crypto.com, Cointelegraph",
-    "Ongoing Stellar ecosystem press releases"
+    "XLM price up 2.69% in 24h",
+    "Recent headlines emphasize market trends and future outlook",
+    "No bearish news or clear downside catalysts identified"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -26,19 +31,34 @@
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    },
+    {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
     "xlm": 0.1147,
-    "change24hPct": 3.52
+    "change24hPct": 2.686
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 2.45,
+    "score": 2.81,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -135,6 +155,17 @@
         "label": "neutral"
       },
       {
+        "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+        "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+        "source": "Decrypt",
+        "pubDate": "Wed, 23 Dec 2026 20:01:02 +0000",
+        "positive": 0.0194,
+        "negative": 0.7691,
+        "neutral": 0.2116,
+        "score": -74.97,
+        "label": "negative"
+      },
+      {
         "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
         "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
         "source": "Decrypt",
@@ -210,22 +241,11 @@
         "neutral": 0.9141,
         "score": 5.56,
         "label": "neutral"
-      },
-      {
-        "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-        "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 16:01:02 +0000",
-        "positive": 0.0173,
-        "negative": 0.8239,
-        "neutral": 0.1587,
-        "score": -80.66,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 6.83,
-    "inferenceSeconds": 11.25,
-    "peakRssMB": 633.3,
+    "loadSeconds": 6.5,
+    "inferenceSeconds": 3.02,
+    "peakRssMB": 704.2,
     "status": "ok"
   },
   "advisory": true,
