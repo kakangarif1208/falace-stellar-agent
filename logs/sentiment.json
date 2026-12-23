@@ -1,19 +1,44 @@
 {
-  "asOf": "2026-12-23 21:21 WIB",
-  "asOfUtc": "2026-12-23T14:21:05.425190+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-23 22:20 WIB",
+  "asOfUtc": "2026-12-23T15:20:58.518895+00:00",
+  "sentiment": "neutral",
+  "score": 10,
+  "summary": "Stellar (XLM) is trading at $0.1124, up 1.63% over 24 hours, but the provided headlines are generic news links without specific bullish or bearish catalysts.",
+  "drivers": [
+    "Modest 24-hour price increase",
+    "No concrete news catalysts provided",
+    "General crypto market sources listed"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    }
+  ],
   "price": {
-    "xlm": 0.1133,
-    "change24hPct": 1.706
+    "xlm": 0.1124,
+    "change24hPct": 1.627
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 9.53,
+    "score": 8.88,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -110,6 +135,17 @@
         "label": "neutral"
       },
       {
+        "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+        "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+        "source": "Decrypt",
+        "pubDate": "Wed, 23 Dec 2026 14:34:13 +0000",
+        "positive": 0.0342,
+        "negative": 0.0276,
+        "neutral": 0.9382,
+        "score": 0.65,
+        "label": "neutral"
+      },
+      {
         "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
         "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
         "source": "Decrypt",
@@ -185,24 +221,13 @@
         "neutral": 0.1587,
         "score": -80.66,
         "label": "negative"
-      },
-      {
-        "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-        "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 15:18:13 +0000",
-        "positive": 0.4615,
-        "negative": 0.3505,
-        "neutral": 0.188,
-        "score": 11.1,
-        "label": "positive"
       }
     ],
-    "loadSeconds": 6.34,
-    "inferenceSeconds": 2.54,
-    "peakRssMB": 709.5,
+    "loadSeconds": 6.85,
+    "inferenceSeconds": 2.31,
+    "peakRssMB": 709.7,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
