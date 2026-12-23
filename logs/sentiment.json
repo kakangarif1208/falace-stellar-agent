@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23 07:20 WIB",
-  "asOfUtc": "2026-12-23T00:20:49.297098+00:00",
+  "asOf": "2026-12-23 08:21 WIB",
+  "asOfUtc": "2026-12-23T01:21:15.617900+00:00",
   "sentiment": "bullish",
-  "score": 30,
-  "summary": "XLM rose 3.6% in 24h, suggesting a modestly bullish short\u2011term sentiment amid generic news coverage.",
+  "score": 35,
+  "summary": "XLM gained 2.51% to $0.1142 in 24 hours, indicating modest bullish momentum supported by recent crypto market news.",
   "drivers": [
-    "3.6% price gain in 24h",
-    "Positive short\u2011term momentum",
-    "Broad crypto market stability"
+    "24h price increase",
+    "positive news flow",
+    "stable market sentiment"
   ],
   "headlines": [
     {
@@ -36,29 +36,29 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
-    },
-    {
       "title": "Crypto Market News Today - CoinMarketCap",
       "url": "https://coinmarketcap.com/top-stories/",
       "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
+      "url": "https://coinpedia.org/",
+      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
     }
   ],
   "price": {
-    "xlm": 0.115,
-    "change24hPct": 3.604
+    "xlm": 0.1142,
+    "change24hPct": 2.513
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -15.38,
+    "score": -15.42,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
+        "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 00:55:18 +0000",
+        "positive": 0.196,
+        "negative": 0.0231,
+        "neutral": 0.7808,
+        "score": 17.29,
+        "label": "neutral"
+      },
       {
         "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
         "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +153,6 @@
         "neutral": 0.0767,
         "score": -88.02,
         "label": "negative"
-      },
-      {
-        "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-        "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 14:04:58 +0000",
-        "positive": 0.1898,
-        "negative": 0.0111,
-        "neutral": 0.7992,
-        "score": 17.87,
-        "label": "neutral"
       },
       {
         "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.68,
-    "inferenceSeconds": 2.3,
-    "peakRssMB": 712.3,
+    "loadSeconds": 7.29,
+    "inferenceSeconds": 3.2,
+    "peakRssMB": 706.7,
     "status": "ok"
   },
   "advisory": true,
