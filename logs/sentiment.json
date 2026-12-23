@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23 06:21 WIB",
-  "asOfUtc": "2026-12-22T23:21:22.655638+00:00",
+  "asOf": "2026-12-23 07:20 WIB",
+  "asOfUtc": "2026-12-23T00:20:49.297098+00:00",
   "sentiment": "bullish",
-  "score": 25,
-  "summary": "XLM is up 4.21% in 24h to $0.1162, showing positive short-term momentum, but the available headlines are largely generic news feeds with no strong specific catalysts. Sentiment is mildly bullish, driven mainly by price action rather than fundamental news.",
+  "score": 30,
+  "summary": "XLM rose 3.6% in 24h, suggesting a modestly bullish short\u2011term sentiment amid generic news coverage.",
   "drivers": [
-    "+4.21% 24h price gain showing positive momentum",
-    "No negative regulatory or market shocks in the news flow",
-    "Lack of concrete Stellar-specific catalysts limits bullish conviction"
+    "3.6% price gain in 24h",
+    "Positive short\u2011term momentum",
+    "Broad crypto market stability"
   ],
   "headlines": [
     {
@@ -26,9 +26,9 @@
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
-      "title": "Stellar News Today (XLM) - Latest Updates & Trends",
-      "url": "https://www.coinbird.com/cryptocurrencies/stellar/news",
-      "snippet": "Latest Stellar news today with live updates, summaries, market sentiment, recent price moves, trends, and more from trusted sources."
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -36,24 +36,24 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
       "title": "Crypto News",
       "url": "https://crypto.news/",
       "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "Crypto News: Latest Cryptocurrency News and Analysis",
-      "url": "https://cryptonews.com/",
-      "snippet": "We deliver up-to-date, breaking crypto news about the latest Bitcoin, Ethereum, Blockchain, NFTs, and Altcoin trends and happenings."
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
-    "xlm": 0.1162,
-    "change24hPct": 4.215
+    "xlm": 0.115,
+    "change24hPct": 3.604
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.89,
-    "inferenceSeconds": 9.33,
-    "peakRssMB": 641.9,
+    "loadSeconds": 6.68,
+    "inferenceSeconds": 2.3,
+    "peakRssMB": 712.3,
     "status": "ok"
   },
   "advisory": true,
