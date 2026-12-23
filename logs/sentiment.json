@@ -1,23 +1,69 @@
 {
-  "asOf": "2026-12-23 11:21 WIB",
-  "asOfUtc": "2026-12-23T04:21:34.697409+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-23 12:20 WIB",
+  "asOfUtc": "2026-12-23T05:20:59.154807+00:00",
+  "sentiment": "bullish",
+  "score": 12,
+  "summary": "Stellar (XLM) has risen 0.45% in the last 24 hours, and recent press releases and trend analyses point to a favorable future outlook for the token. Investors appear cautiously optimistic about its growth prospects.",
+  "drivers": [
+    "Short-term price appreciation of +0.45% over the past 24 hours",
+    "Recent Stellar press releases detailing upcoming developments and roadmap",
+    "Media and analyst coverage emphasizing future trends and market insights"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    }
+  ],
   "price": {
-    "xlm": 0.1133,
-    "change24hPct": 0.711
+    "xlm": 0.1126,
+    "change24hPct": 0.446
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -21.63,
+    "score": -15.7,
     "label": "bearish",
-    "headlines": 8,
+    "headlines": 16,
     "sources": [
-      "Cointelegraph"
+      "Cointelegraph",
+      "Decrypt"
     ],
     "perHeadline": [
       {
@@ -107,13 +153,101 @@
         "neutral": 0.8884,
         "score": 6.12,
         "label": "neutral"
+      },
+      {
+        "title": "Five of the Best-Performing Crypto Stocks of 2026",
+        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+        "source": "Decrypt",
+        "pubDate": "Tue, 22 Dec 2026 19:01:02 +0000",
+        "positive": 0.7235,
+        "negative": 0.0352,
+        "neutral": 0.2413,
+        "score": 68.83,
+        "label": "positive"
+      },
+      {
+        "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
+        "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+        "source": "Decrypt",
+        "pubDate": "Tue, 22 Dec 2026 17:01:03 +0000",
+        "positive": 0.0707,
+        "negative": 0.0151,
+        "neutral": 0.9141,
+        "score": 5.56,
+        "label": "neutral"
+      },
+      {
+        "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+        "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+        "source": "Decrypt",
+        "pubDate": "Tue, 22 Dec 2026 16:01:02 +0000",
+        "positive": 0.0173,
+        "negative": 0.8239,
+        "neutral": 0.1587,
+        "score": -80.66,
+        "label": "negative"
+      },
+      {
+        "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+        "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+        "source": "Decrypt",
+        "pubDate": "Tue, 22 Dec 2026 15:18:13 +0000",
+        "positive": 0.4615,
+        "negative": 0.3505,
+        "neutral": 0.188,
+        "score": 11.1,
+        "label": "positive"
+      },
+      {
+        "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
+        "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+        "source": "Decrypt",
+        "pubDate": "Tue, 22 Dec 2026 13:06:49 +0000",
+        "positive": 0.0632,
+        "negative": 0.0226,
+        "neutral": 0.9142,
+        "score": 4.06,
+        "label": "neutral"
+      },
+      {
+        "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+        "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+        "source": "Decrypt",
+        "pubDate": "Tue, 22 Dec 2026 12:56:57 +0000",
+        "positive": 0.0269,
+        "negative": 0.5686,
+        "neutral": 0.4046,
+        "score": -54.17,
+        "label": "negative"
+      },
+      {
+        "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+        "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+        "source": "Decrypt",
+        "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
+        "positive": 0.0219,
+        "negative": 0.5067,
+        "neutral": 0.4715,
+        "score": -48.48,
+        "label": "negative"
+      },
+      {
+        "title": "Top 10 Best-Performing Crypto Assets of 2026",
+        "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+        "source": "Decrypt",
+        "pubDate": "Mon, 21 Dec 2026 19:01:03 +0000",
+        "positive": 0.1837,
+        "negative": 0.0283,
+        "neutral": 0.788,
+        "score": 15.54,
+        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.6,
-    "inferenceSeconds": 4.71,
-    "peakRssMB": 641.7,
+    "loadSeconds": 6.65,
+    "inferenceSeconds": 2.51,
+    "peakRssMB": 712.3,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
