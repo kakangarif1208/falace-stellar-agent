@@ -1,19 +1,44 @@
 {
-  "asOf": "2026-12-23 17:21 WIB",
-  "asOfUtc": "2026-12-23T10:21:06.573602+00:00",
-  "sentiment": "unavailable",
+  "asOf": "2026-12-23 18:21 WIB",
+  "asOfUtc": "2026-12-23T11:21:17.446617+00:00",
+  "sentiment": "neutral",
   "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "summary": "XLM is up 1.79% in 24h, but the recent headlines are generic source links without specific bullish or bearish catalysts.",
+  "drivers": [
+    "24h price increase of 1.79%",
+    "Generic Stellar news coverage",
+    "No clear fundamental or sentiment-specific headlines"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    }
+  ],
   "price": {
-    "xlm": 0.1142,
-    "change24hPct": 2.79
+    "xlm": 0.1139,
+    "change24hPct": 1.787
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -7.24,
+    "score": 4.09,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +46,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "How to survive a merry little crypto interrogation this Christmas",
+        "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
+        "positive": 0.0523,
+        "negative": 0.0343,
+        "neutral": 0.9134,
+        "score": 1.8,
+        "label": "neutral"
+      },
+      {
+        "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+        "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 10:44:56 +0000",
+        "positive": 0.4462,
+        "negative": 0.0084,
+        "neutral": 0.5454,
+        "score": 43.78,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
         "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -88,26 +135,15 @@
         "label": "neutral"
       },
       {
-        "title": "Gemini expands prediction market business as crypto trading slows",
-        "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 20:29:20 +0000",
-        "positive": 0.0861,
-        "negative": 0.3623,
-        "neutral": 0.5516,
-        "score": -27.62,
-        "label": "neutral"
-      },
-      {
-        "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
-        "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 19:45:13 +0000",
-        "positive": 0.029,
-        "negative": 0.5837,
-        "neutral": 0.3873,
-        "score": -55.47,
-        "label": "negative"
+        "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+        "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+        "source": "Decrypt",
+        "pubDate": "Wed, 23 Dec 2026 10:43:50 +0000",
+        "positive": 0.7331,
+        "negative": 0.0506,
+        "neutral": 0.2162,
+        "score": 68.25,
+        "label": "positive"
       },
       {
         "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -185,24 +221,13 @@
         "neutral": 0.4715,
         "score": -48.48,
         "label": "negative"
-      },
-      {
-        "title": "Top 10 Best-Performing Crypto Assets of 2026",
-        "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-        "source": "Decrypt",
-        "pubDate": "Mon, 21 Dec 2026 19:01:03 +0000",
-        "positive": 0.1837,
-        "negative": 0.0283,
-        "neutral": 0.788,
-        "score": 15.54,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 7.11,
-    "inferenceSeconds": 11.05,
-    "peakRssMB": 634.5,
+    "loadSeconds": 6.28,
+    "inferenceSeconds": 2.35,
+    "peakRssMB": 712.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
