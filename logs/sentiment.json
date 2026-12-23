@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23 10:20 WIB",
-  "asOfUtc": "2026-12-23T03:20:57.742320+00:00",
+  "asOf": "2026-12-23 11:21 WIB",
+  "asOfUtc": "2026-12-23T04:21:34.697409+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -8,19 +8,29 @@
   "headlines": [],
   "price": {
     "xlm": 0.1133,
-    "change24hPct": 1.161
+    "change24hPct": 0.711
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -15.42,
+    "score": -21.63,
     "label": "bearish",
-    "headlines": 16,
+    "headlines": 8,
     "sources": [
-      "Cointelegraph",
-      "Decrypt"
+      "Cointelegraph"
     ],
     "perHeadline": [
+      {
+        "title": "Governments take services offline as AI hackers threaten Christmas",
+        "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 04:07:23 +0000",
+        "positive": 0.0095,
+        "negative": 0.9348,
+        "neutral": 0.0557,
+        "score": -92.53,
+        "label": "negative"
+      },
       {
         "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
         "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -97,110 +107,11 @@
         "neutral": 0.8884,
         "score": 6.12,
         "label": "neutral"
-      },
-      {
-        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 17:15:35 +0000",
-        "positive": 0.0216,
-        "negative": 0.9018,
-        "neutral": 0.0767,
-        "score": -88.02,
-        "label": "negative"
-      },
-      {
-        "title": "Five of the Best-Performing Crypto Stocks of 2026",
-        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 19:01:02 +0000",
-        "positive": 0.7235,
-        "negative": 0.0352,
-        "neutral": 0.2413,
-        "score": 68.83,
-        "label": "positive"
-      },
-      {
-        "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
-        "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 17:01:03 +0000",
-        "positive": 0.0707,
-        "negative": 0.0151,
-        "neutral": 0.9141,
-        "score": 5.56,
-        "label": "neutral"
-      },
-      {
-        "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-        "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 16:01:02 +0000",
-        "positive": 0.0173,
-        "negative": 0.8239,
-        "neutral": 0.1587,
-        "score": -80.66,
-        "label": "negative"
-      },
-      {
-        "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-        "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 15:18:13 +0000",
-        "positive": 0.4615,
-        "negative": 0.3505,
-        "neutral": 0.188,
-        "score": 11.1,
-        "label": "positive"
-      },
-      {
-        "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
-        "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 13:06:49 +0000",
-        "positive": 0.0632,
-        "negative": 0.0226,
-        "neutral": 0.9142,
-        "score": 4.06,
-        "label": "neutral"
-      },
-      {
-        "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-        "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 12:56:57 +0000",
-        "positive": 0.0269,
-        "negative": 0.5686,
-        "neutral": 0.4046,
-        "score": -54.17,
-        "label": "negative"
-      },
-      {
-        "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-        "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
-        "positive": 0.0219,
-        "negative": 0.5067,
-        "neutral": 0.4715,
-        "score": -48.48,
-        "label": "negative"
-      },
-      {
-        "title": "Top 10 Best-Performing Crypto Assets of 2026",
-        "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-        "source": "Decrypt",
-        "pubDate": "Mon, 21 Dec 2026 19:01:03 +0000",
-        "positive": 0.1837,
-        "negative": 0.0283,
-        "neutral": 0.788,
-        "score": 15.54,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.54,
-    "inferenceSeconds": 2.37,
-    "peakRssMB": 707.7,
+    "loadSeconds": 6.6,
+    "inferenceSeconds": 4.71,
+    "peakRssMB": 641.7,
     "status": "ok"
   },
   "advisory": true,
