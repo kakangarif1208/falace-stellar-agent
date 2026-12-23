@@ -1,44 +1,19 @@
 {
-  "asOf": "2026-12-23 16:21 WIB",
-  "asOfUtc": "2026-12-23T09:21:55.300944+00:00",
-  "sentiment": "bullish",
-  "score": 45,
-  "summary": "XLM gained 1.96% to $0.1142, mirroring a mildly positive tone across the crypto market.",
-  "drivers": [
-    "24h price uptick to $0.1142",
-    "broader crypto market stability",
-    "steady on-chain activity"
-  ],
-  "headlines": [
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
-      "title": "Crypto News: Latest Cryptocurrency News and Analysis",
-      "url": "https://cryptonews.com/",
-      "snippet": "We deliver up-to-date, breaking crypto news about the latest Bitcoin, Ethereum, Blockchain, NFTs, and Altcoin trends and happenings."
-    },
-    {
-      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
-      "url": "https://coinpedia.org/",
-      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
-    }
-  ],
+  "asOf": "2026-12-23 17:21 WIB",
+  "asOfUtc": "2026-12-23T10:21:06.573602+00:00",
+  "sentiment": "unavailable",
+  "score": 0,
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
     "xlm": 0.1142,
-    "change24hPct": 1.964
+    "change24hPct": 2.79
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -10.03,
+    "score": -7.24,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+        "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 09:38:14 +0000",
+        "positive": 0.9307,
+        "negative": 0.0345,
+        "neutral": 0.0347,
+        "score": 89.62,
+        "label": "positive"
+      },
       {
         "title": "China takes another swing at Bitcoin mining, this time targets rig production",
         "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +108,6 @@
         "neutral": 0.3873,
         "score": -55.47,
         "label": "negative"
-      },
-      {
-        "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-        "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 19:22:24 +0000",
-        "positive": 0.4912,
-        "negative": 0.0406,
-        "neutral": 0.4682,
-        "score": 45.05,
-        "label": "positive"
       },
       {
         "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -223,11 +198,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.27,
-    "inferenceSeconds": 2.35,
-    "peakRssMB": 709.9,
+    "loadSeconds": 7.11,
+    "inferenceSeconds": 11.05,
+    "peakRssMB": 634.5,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
