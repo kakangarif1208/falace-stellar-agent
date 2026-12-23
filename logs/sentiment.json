@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23 12:20 WIB",
-  "asOfUtc": "2026-12-23T05:20:59.154807+00:00",
-  "sentiment": "bullish",
-  "score": 12,
-  "summary": "Stellar (XLM) has risen 0.45% in the last 24 hours, and recent press releases and trend analyses point to a favorable future outlook for the token. Investors appear cautiously optimistic about its growth prospects.",
+  "asOf": "2026-12-23 13:20 WIB",
+  "asOfUtc": "2026-12-23T06:20:48.162970+00:00",
+  "sentiment": "neutral",
+  "score": 18,
+  "summary": "XLM is up about 2% in 24h, but the available headlines are generic aggregator and press-release pages rather than substantive catalysts, so sentiment is mildly positive without conviction. No clear fundamental driver stands out beyond routine market coverage.",
   "drivers": [
-    "Short-term price appreciation of +0.45% over the past 24 hours",
-    "Recent Stellar press releases detailing upcoming developments and roadmap",
-    "Media and analyst coverage emphasizing future trends and market insights"
+    "Modest 24h gain (+1.99%) in XLM",
+    "Headlines are generic news hubs, no hard catalyst",
+    "Broad crypto market coverage dominates the feed"
   ],
   "headlines": [
     {
@@ -36,14 +36,14 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
+      "url": "https://coinpedia.org/",
+      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Markets - CoinDesk",
+      "url": "https://www.coindesk.com/markets",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
@@ -52,20 +52,31 @@
     }
   ],
   "price": {
-    "xlm": 0.1126,
-    "change24hPct": 0.446
+    "xlm": 0.1129,
+    "change24hPct": 1.987
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -15.7,
-    "label": "bearish",
+    "score": -10.41,
+    "label": "neutral",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 05:57:22 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Governments take services offline as AI hackers threaten Christmas",
         "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -89,25 +100,14 @@
         "label": "neutral"
       },
       {
-        "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+        "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
         "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "pubDate": "Tue, 22 Dec 2026 23:02:28 +0000",
-        "positive": 0.0153,
-        "negative": 0.6505,
-        "neutral": 0.3342,
-        "score": -63.52,
-        "label": "negative"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 22:41:22 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
+        "positive": 0.241,
+        "negative": 0.0289,
+        "neutral": 0.7301,
+        "score": 21.21,
         "label": "neutral"
       },
       {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.65,
-    "inferenceSeconds": 2.51,
-    "peakRssMB": 712.3,
+    "loadSeconds": 6.35,
+    "inferenceSeconds": 2.5,
+    "peakRssMB": 694.0,
     "status": "ok"
   },
   "advisory": true,
