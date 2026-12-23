@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23 15:20 WIB",
-  "asOfUtc": "2026-12-23T08:20:56.521367+00:00",
+  "asOf": "2026-12-23 16:21 WIB",
+  "asOfUtc": "2026-12-23T09:21:55.300944+00:00",
   "sentiment": "bullish",
-  "score": 20,
-  "summary": "Stellar (XLM) is trading at $0.1132, up 2.54% over the past 24 hours, indicating modest upward momentum. The provided headlines offer no specific XLM catalysts, so the outlook remains cautiously positive.",
+  "score": 45,
+  "summary": "XLM gained 1.96% to $0.1142, mirroring a mildly positive tone across the crypto market.",
   "drivers": [
-    "XLM price up 2.54% in 24 hours",
-    "No negative headlines provided",
-    "Limited specific news catalysts"
+    "24h price uptick to $0.1142",
+    "broader crypto market stability",
+    "steady on-chain activity"
   ],
   "headlines": [
     {
@@ -21,24 +21,24 @@
       "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
-      "title": "Top Crypto News for Today | The Motley Fool",
-      "url": "https://www.fool.com/crypto-news/",
-      "snippet": "Crypto news on the top cryptocurrencies and blockchain stocks in the market today. Read more to find out!"
+      "title": "Crypto News: Latest Cryptocurrency News and Analysis",
+      "url": "https://cryptonews.com/",
+      "snippet": "We deliver up-to-date, breaking crypto news about the latest Bitcoin, Ethereum, Blockchain, NFTs, and Altcoin trends and happenings."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
+      "url": "https://coinpedia.org/",
+      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
     }
   ],
   "price": {
-    "xlm": 0.1132,
-    "change24hPct": 2.536
+    "xlm": 0.1142,
+    "change24hPct": 1.964
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -10.41,
+    "score": -10.03,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+        "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 09:00:17 +0000",
+        "positive": 0.1479,
+        "negative": 0.0265,
+        "neutral": 0.8256,
+        "score": 12.14,
+        "label": "neutral"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +133,6 @@
         "neutral": 0.4682,
         "score": 45.05,
         "label": "positive"
-      },
-      {
-        "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-        "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 19:09:44 +0000",
-        "positive": 0.0864,
-        "negative": 0.0252,
-        "neutral": 0.8884,
-        "score": 6.12,
-        "label": "neutral"
       },
       {
         "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -223,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.81,
-    "inferenceSeconds": 2.75,
-    "peakRssMB": 654.5,
+    "loadSeconds": 6.27,
+    "inferenceSeconds": 2.35,
+    "peakRssMB": 709.9,
     "status": "ok"
   },
   "advisory": true,
