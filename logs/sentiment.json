@@ -1,44 +1,19 @@
 {
-  "asOf": "2026-12-23 18:21 WIB",
-  "asOfUtc": "2026-12-23T11:21:17.446617+00:00",
-  "sentiment": "neutral",
+  "asOf": "2026-12-23 19:20 WIB",
+  "asOfUtc": "2026-12-23T12:20:53.848949+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "XLM is up 1.79% in 24h, but the recent headlines are generic source links without specific bullish or bearish catalysts.",
-  "drivers": [
-    "24h price increase of 1.79%",
-    "Generic Stellar news coverage",
-    "No clear fundamental or sentiment-specific headlines"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1139,
-    "change24hPct": 1.787
+    "xlm": 0.1142,
+    "change24hPct": 2.883
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 4.09,
+    "score": -0.16,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+        "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 11:46:08 +0000",
+        "positive": 0.0126,
+        "negative": 0.9103,
+        "neutral": 0.0771,
+        "score": -89.78,
+        "label": "negative"
+      },
       {
         "title": "How to survive a merry little crypto interrogation this Christmas",
         "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -124,14 +110,14 @@
         "label": "neutral"
       },
       {
-        "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-        "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 22 Dec 2026 23:02:28 +0000",
-        "positive": 0.241,
-        "negative": 0.0289,
-        "neutral": 0.7301,
-        "score": 21.21,
+        "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+        "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+        "source": "Decrypt",
+        "pubDate": "Wed, 23 Dec 2026 11:38:12 +0000",
+        "positive": 0.0256,
+        "negative": 0.0805,
+        "neutral": 0.8939,
+        "score": -5.48,
         "label": "neutral"
       },
       {
@@ -210,24 +196,13 @@
         "neutral": 0.4046,
         "score": -54.17,
         "label": "negative"
-      },
-      {
-        "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-        "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
-        "positive": 0.0219,
-        "negative": 0.5067,
-        "neutral": 0.4715,
-        "score": -48.48,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 6.28,
-    "inferenceSeconds": 2.35,
-    "peakRssMB": 712.0,
+    "loadSeconds": 6.79,
+    "inferenceSeconds": 2.46,
+    "peakRssMB": 694.9,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
