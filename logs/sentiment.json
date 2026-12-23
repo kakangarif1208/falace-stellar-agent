@@ -1,24 +1,19 @@
 {
-  "asOf": "2026-12-24 03:21 WIB",
-  "asOfUtc": "2026-12-23T20:21:33.308568+00:00",
-  "sentiment": "bullish",
-  "score": 55,
-  "summary": "XLM is up 2.69% in 24h, and recent coverage focuses on market trends and future outlook without negative developments, suggesting a mildly bullish short-term sentiment.",
+  "asOf": "2026-12-24 04:21 WIB",
+  "asOfUtc": "2026-12-23T21:21:06.117085+00:00",
+  "sentiment": "neutral",
+  "score": -5,
+  "summary": "XLM is trading modestly lower at $0.1140 with no substantive fresh news, as the available headlines are generic aggregator and press-page listings rather than market-moving developments. Sentiment is balanced and range-bound, with no clear catalyst in either direction.",
   "drivers": [
-    "XLM price up 2.69% in 24h",
-    "Recent headlines emphasize market trends and future outlook",
-    "No bearish news or clear downside catalysts identified"
+    "No specific XLM news catalysts, only generic aggregator pages",
+    "Mild 24h price decline of 0.35%",
+    "Broad crypto market headlines offering no directional signal"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -31,14 +26,19 @@
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
       "title": "Crypto News",
@@ -46,19 +46,19 @@
       "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     }
   ],
   "price": {
-    "xlm": 0.1147,
-    "change24hPct": 2.686
+    "xlm": 0.114,
+    "change24hPct": -0.35
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 2.81,
+    "score": 2.45,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 21:19:00 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
         "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -144,14 +155,14 @@
         "label": "negative"
       },
       {
-        "title": "How to survive a merry little crypto interrogation this Christmas",
-        "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
-        "positive": 0.0523,
-        "negative": 0.0343,
-        "neutral": 0.9134,
-        "score": 1.8,
+        "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+        "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+        "source": "Decrypt",
+        "pubDate": "Wed, 23 Dec 2026 21:01:03 +0000",
+        "positive": 0.0582,
+        "negative": 0.0185,
+        "neutral": 0.9233,
+        "score": 3.97,
         "label": "neutral"
       },
       {
@@ -230,22 +241,11 @@
         "neutral": 0.2413,
         "score": 68.83,
         "label": "positive"
-      },
-      {
-        "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
-        "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 17:01:03 +0000",
-        "positive": 0.0707,
-        "negative": 0.0151,
-        "neutral": 0.9141,
-        "score": 5.56,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.5,
-    "inferenceSeconds": 3.02,
-    "peakRssMB": 704.2,
+    "loadSeconds": 7.03,
+    "inferenceSeconds": 3.55,
+    "peakRssMB": 654.6,
     "status": "ok"
   },
   "advisory": true,
