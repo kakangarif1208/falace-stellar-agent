@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23 22:20 WIB",
-  "asOfUtc": "2026-12-23T15:20:58.518895+00:00",
-  "sentiment": "neutral",
-  "score": 10,
-  "summary": "Stellar (XLM) is trading at $0.1124, up 1.63% over 24 hours, but the provided headlines are generic news links without specific bullish or bearish catalysts.",
+  "asOf": "2026-12-23 23:21 WIB",
+  "asOfUtc": "2026-12-23T16:21:12.070112+00:00",
+  "sentiment": "bullish",
+  "score": 30,
+  "summary": "Stellar (XLM) is up 2.53% to $0.1134, indicating a bullish short\u2011term outlook amid generally positive crypto market news.",
   "drivers": [
-    "Modest 24-hour price increase",
-    "No concrete news catalysts provided",
-    "General crypto market sources listed"
+    "24\u2011hour price gain of 2.53%",
+    "Positive coverage from recent Stellar news sources",
+    "Overall crypto market momentum supporting altcoins"
   ],
   "headlines": [
     {
@@ -29,11 +29,31 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    },
+    {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
     }
   ],
   "price": {
-    "xlm": 0.1124,
-    "change24hPct": 1.627
+    "xlm": 0.1134,
+    "change24hPct": 2.532
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.85,
-    "inferenceSeconds": 2.31,
-    "peakRssMB": 709.7,
+    "loadSeconds": 6.17,
+    "inferenceSeconds": 2.39,
+    "peakRssMB": 681.7,
     "status": "ok"
   },
   "advisory": true,
