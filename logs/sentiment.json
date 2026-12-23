@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23 23:21 WIB",
-  "asOfUtc": "2026-12-23T16:21:12.070112+00:00",
+  "asOf": "2026-12-24 00:21 WIB",
+  "asOfUtc": "2026-12-23T17:21:19.648572+00:00",
   "sentiment": "bullish",
-  "score": 30,
-  "summary": "Stellar (XLM) is up 2.53% to $0.1134, indicating a bullish short\u2011term outlook amid generally positive crypto market news.",
+  "score": 40,
+  "summary": "XLM gained 3.07% in 24h to $0.1140, signaling short-term bullish momentum amid positive network developments and a recovering crypto market.",
   "drivers": [
-    "24\u2011hour price gain of 2.53%",
-    "Positive coverage from recent Stellar news sources",
-    "Overall crypto market momentum supporting altcoins"
+    "24h price momentum (+3.07%)",
+    "positive Stellar ecosystem updates",
+    "broad crypto market recovery"
   ],
   "headlines": [
     {
@@ -21,14 +21,14 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -52,13 +52,13 @@
     }
   ],
   "price": {
-    "xlm": 0.1134,
-    "change24hPct": 2.532
+    "xlm": 0.114,
+    "change24hPct": 3.074
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 8.88,
+    "score": 13.26,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+        "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 17:14:51 +0000",
+        "positive": 0.7542,
+        "negative": 0.0765,
+        "neutral": 0.1694,
+        "score": 67.77,
+        "label": "positive"
+      },
       {
         "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
         "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +152,6 @@
         "negative": 0.0265,
         "neutral": 0.8256,
         "score": 12.14,
-        "label": "neutral"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 05:57:22 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
         "label": "neutral"
       },
       {
@@ -243,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.17,
-    "inferenceSeconds": 2.39,
-    "peakRssMB": 681.7,
+    "loadSeconds": 6.93,
+    "inferenceSeconds": 3.05,
+    "peakRssMB": 652.9,
     "status": "ok"
   },
   "advisory": true,
