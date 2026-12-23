@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-24 00:21 WIB",
-  "asOfUtc": "2026-12-23T17:21:19.648572+00:00",
+  "asOf": "2026-12-24 01:21 WIB",
+  "asOfUtc": "2026-12-23T18:21:26.008627+00:00",
   "sentiment": "bullish",
-  "score": 40,
-  "summary": "XLM gained 3.07% in 24h to $0.1140, signaling short-term bullish momentum amid positive network developments and a recovering crypto market.",
+  "score": 73,
+  "summary": "Stellar (XLM) rose 3.26% in the last 24 hours, and recent news highlights its future outlook, market trends, and positive investor sentiment across multiple platforms.",
   "drivers": [
-    "24h price momentum (+3.07%)",
-    "positive Stellar ecosystem updates",
-    "broad crypto market recovery"
+    "24\u2011hour price gain of +3.26%",
+    "Headlines and press releases emphasizing Stellar\u2019s future outlook and growth trends",
+    "Widespread coverage and positive predictions on crypto news sites"
   ],
   "headlines": [
     {
@@ -21,14 +21,14 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -36,29 +36,29 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
       "title": "Crypto News",
       "url": "https://crypto.news/",
       "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     }
   ],
   "price": {
     "xlm": 0.114,
-    "change24hPct": 3.074
+    "change24hPct": 3.261
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 13.26,
+    "score": 10.7,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+        "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 18:08:28 +0000",
+        "positive": 0.1449,
+        "negative": 0.0167,
+        "neutral": 0.8384,
+        "score": 12.82,
+        "label": "neutral"
+      },
+      {
+        "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 23 Dec 2026 17:40:18 +0000",
+        "positive": 0.6505,
+        "negative": 0.1702,
+        "neutral": 0.1793,
+        "score": 48.04,
+        "label": "positive"
+      },
       {
         "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
         "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -130,28 +152,6 @@
         "negative": 0.0084,
         "neutral": 0.5454,
         "score": 43.78,
-        "label": "neutral"
-      },
-      {
-        "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-        "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 09:38:14 +0000",
-        "positive": 0.9307,
-        "negative": 0.0345,
-        "neutral": 0.0347,
-        "score": 89.62,
-        "label": "positive"
-      },
-      {
-        "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-        "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 09:00:17 +0000",
-        "positive": 0.1479,
-        "negative": 0.0265,
-        "neutral": 0.8256,
-        "score": 12.14,
         "label": "neutral"
       },
       {
@@ -243,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.93,
-    "inferenceSeconds": 3.05,
-    "peakRssMB": 652.9,
+    "loadSeconds": 6.74,
+    "inferenceSeconds": 4.67,
+    "peakRssMB": 645.3,
     "status": "ok"
   },
   "advisory": true,
