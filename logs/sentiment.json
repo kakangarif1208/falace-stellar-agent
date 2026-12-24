@@ -1,24 +1,19 @@
 {
-  "asOf": "2026-12-24 12:21 WIB",
-  "asOfUtc": "2026-12-24T05:21:05.394069+00:00",
+  "asOf": "2026-12-24 13:20 WIB",
+  "asOfUtc": "2026-12-24T06:20:50.362317+00:00",
   "sentiment": "bullish",
-  "score": 15,
-  "summary": "Stellar (XLM) is up 2.04% at $0.1149, reflecting modest bullish momentum over the past day. Without major news catalysts, the upside remains limited but sentiment is tilted positive.",
+  "score": 85,
+  "summary": "Stellar (XLM) is experiencing upward momentum, with a 2.66% gain over the past 24 hours and analysts highlighting its future outlook and upcoming developments.",
   "drivers": [
-    "+2.04% 24-hour price gain",
-    "Stellar ecosystem press releases",
-    "General crypto market stability"
+    "Positive price performance (+2.66% in 24h)",
+    "Recent press releases announcing new features and ecosystem growth",
+    "Favorable coverage across major crypto news platforms (Cointelegraph, Crypto.com, CoinMarketCap)"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -29,16 +24,41 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Top Crypto News for Today | The Motley Fool",
+      "url": "https://www.fool.com/crypto-news/",
+      "snippet": "Crypto news on the top cryptocurrencies and blockchain stocks in the market today. Read more to find out!"
+    },
+    {
+      "title": "CoinMeta: 24/7 Crypto Breaking News & Market Updates",
+      "url": "https://www.coinmeta.com/en",
+      "snippet": "CoinMeta delivers 24/7 real-time crypto flash news. Track breaking market trends, Bitcoin updates, and Web3 insights instantly to stay ahead."
     }
   ],
   "price": {
-    "xlm": 0.1149,
-    "change24hPct": 2.043
+    "xlm": 0.1159,
+    "change24hPct": 2.657
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 5.13,
+    "score": 0.75,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 06:00:00 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
         "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -121,17 +152,6 @@
         "negative": 0.1702,
         "neutral": 0.1793,
         "score": 48.04,
-        "label": "positive"
-      },
-      {
-        "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-        "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 17:14:51 +0000",
-        "positive": 0.7542,
-        "negative": 0.0765,
-        "neutral": 0.1694,
-        "score": 67.77,
         "label": "positive"
       },
       {
@@ -223,9 +243,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.36,
-    "inferenceSeconds": 2.59,
-    "peakRssMB": 679.6,
+    "loadSeconds": 6.4,
+    "inferenceSeconds": 2.77,
+    "peakRssMB": 657.7,
     "status": "ok"
   },
   "advisory": true,
