@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-24 15:21 WIB",
-  "asOfUtc": "2026-12-24T08:21:23.614038+00:00",
-  "sentiment": "bullish",
-  "score": 35,
-  "summary": "Stellar is showing positive short-term momentum with a price increase and steady ecosystem updates, though overall sentiment remains cautious due to broader market volatility.",
+  "asOf": "2026-12-24 16:20 WIB",
+  "asOfUtc": "2026-12-24T09:20:59.020585+00:00",
+  "sentiment": "neutral",
+  "score": 10,
+  "summary": "XLM is trading at $0.1168 with a modest 2.28% 24h gain, but the provided headlines are generic source links without specific bullish or bearish catalysts, so sentiment remains cautiously balanced.",
   "drivers": [
-    "Positive 24h price action",
-    "Steady network development",
-    "Increased market interest"
+    "Modest 24h price increase",
+    "No specific major news catalysts provided",
+    "Broad crypto market sources listed"
   ],
   "headlines": [
     {
@@ -29,16 +29,36 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    },
+    {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
     }
   ],
   "price": {
-    "xlm": 0.1169,
-    "change24hPct": 3.177
+    "xlm": 0.1168,
+    "change24hPct": 2.277
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 0.75,
+    "score": 2.21,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+        "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 09:08:08 +0000",
+        "positive": 0.7691,
+        "negative": 0.0553,
+        "neutral": 0.1757,
+        "score": 71.38,
+        "label": "positive"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +153,6 @@
         "neutral": 0.8384,
         "score": 12.82,
         "label": "neutral"
-      },
-      {
-        "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 17:40:18 +0000",
-        "positive": 0.6505,
-        "negative": 0.1702,
-        "neutral": 0.1793,
-        "score": 48.04,
-        "label": "positive"
       },
       {
         "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -223,9 +243,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.73,
-    "inferenceSeconds": 5.64,
-    "peakRssMB": 639.0,
+    "loadSeconds": 6.3,
+    "inferenceSeconds": 3.96,
+    "peakRssMB": 705.7,
     "status": "ok"
   },
   "advisory": true,
