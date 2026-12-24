@@ -1,19 +1,64 @@
 {
-  "asOf": "2026-12-24 08:20 WIB",
-  "asOfUtc": "2026-12-24T01:20:56.347041+00:00",
-  "sentiment": "unavailable",
+  "asOf": "2026-12-24 09:21 WIB",
+  "asOfUtc": "2026-12-24T02:21:26.584456+00:00",
+  "sentiment": "neutral",
   "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "summary": "XLM trades at $0.1147, up 0.97% in 24 hours, indicating mild positive momentum within a largely stable crypto market environment.",
+  "drivers": [
+    "Modest 24h price gain",
+    "Stable overall crypto market sentiment",
+    "Ongoing Stellar network activity and press releases"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    }
+  ],
   "price": {
-    "xlm": 0.1148,
-    "change24hPct": 0.437
+    "xlm": 0.1147,
+    "change24hPct": 0.968
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 5.69,
+    "score": 5.09,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+        "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 01:28:26 +0000",
+        "positive": 0.0262,
+        "negative": 0.0747,
+        "neutral": 0.8992,
+        "score": -4.85,
+        "label": "neutral"
+      },
       {
         "title": "5 unsettling ways AI could change privacy forever",
         "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,17 +152,6 @@
         "negative": 0.0976,
         "neutral": 0.866,
         "score": -6.13,
-        "label": "neutral"
-      },
-      {
-        "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-        "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 12:30:44 +0000",
-        "positive": 0.0772,
-        "negative": 0.0293,
-        "neutral": 0.8935,
-        "score": 4.79,
         "label": "neutral"
       },
       {
@@ -198,11 +243,11 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.47,
-    "inferenceSeconds": 2.59,
-    "peakRssMB": 716.6,
+    "loadSeconds": 6.41,
+    "inferenceSeconds": 5.17,
+    "peakRssMB": 698.5,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
