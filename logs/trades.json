@@ -3607,5 +3607,42 @@
       "journalTxHash": "9928dee0a4a40bcb0f0c26eeb62203e36eef04072904d82aad1538269829b038",
       "journalIndex": 19
     }
+  },
+  {
+    "timestamp": "2026-12-24T10:53:27.471Z",
+    "price": 0.1168,
+    "priceSource": "binance-vision",
+    "signal": {
+      "action": "SELL",
+      "rsi1h": 70.91,
+      "rsi15m": 58.33,
+      "support": 0.1124,
+      "resistance": 0.1174,
+      "trend": "up",
+      "reasons": [
+        "RSI(1h)=70.9",
+        "RSI(15m)=58.3",
+        "harga $0.1168 vs support $0.1124 (3.91% di atas) / resistance $0.1174",
+        "trend SMA20 0.1150 vs SMA50 0.1138 = up",
+        "Kondisi SELL: RSI overbought + harga menempel resistance."
+      ]
+    },
+    "forecast": {
+      "direction": "naik",
+      "confidence": 28,
+      "score": 20,
+      "reasons": [
+        "RSI 70.9 sangat overbought (>70) -> koreksi mungkin",
+        "SMA20 ($0.1150) di atas SMA50 ($0.1138) -> tren naik",
+        "Momentum 24j +2.55%"
+      ]
+    },
+    "settledPositions": [],
+    "dailyPnlUsd": 0,
+    "brakeActive": false,
+    "trade": {
+      "skipped": true,
+      "reason": "position-already-open"
+    }
   }
 ]
