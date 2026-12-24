@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-25 01:20 WIB",
-  "asOfUtc": "2026-12-24T18:20:59.612253+00:00",
+  "asOf": "2026-12-25 02:21 WIB",
+  "asOfUtc": "2026-12-24T19:21:16.523829+00:00",
   "sentiment": "bullish",
-  "score": 30,
-  "summary": "Stellar (XLM) is trading at $0.1192, up 4.47% over the past 24 hours, indicating short-term buying pressure. The provided news sources show no overtly negative developments, keeping sentiment cautiously positive.",
+  "score": 55,
+  "summary": "XLM is up 2.53% in 24h, and the cited sources show neutral-to-positive coverage focused on market trends and future outlook, indicating slight bullish momentum.",
   "drivers": [
-    "+4.47% 24-hour price increase",
-    "No bearish headlines in monitored sources",
-    "Broad coverage from major crypto news outlets"
+    "24h price increase of 2.53%",
+    "availability of Stellar market news and future outlook coverage",
+    "no negative headlines or explicit bearish drivers"
   ],
   "headlines": [
     {
@@ -16,14 +16,14 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
       "title": "Latest news on Stellar | Cointelegraph",
@@ -36,24 +36,24 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
-    "xlm": 0.1192,
-    "change24hPct": 4.47
+    "xlm": 0.1176,
+    "change24hPct": 2.528
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.67,
-    "inferenceSeconds": 2.51,
-    "peakRssMB": 710.0,
+    "loadSeconds": 6.6,
+    "inferenceSeconds": 2.39,
+    "peakRssMB": 709.7,
     "status": "ok"
   },
   "advisory": true,
