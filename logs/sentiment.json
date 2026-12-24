@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-24 09:21 WIB",
-  "asOfUtc": "2026-12-24T02:21:26.584456+00:00",
+  "asOf": "2026-12-24 10:20 WIB",
+  "asOfUtc": "2026-12-24T03:20:48.597541+00:00",
   "sentiment": "neutral",
-  "score": 0,
-  "summary": "XLM trades at $0.1147, up 0.97% in 24 hours, indicating mild positive momentum within a largely stable crypto market environment.",
+  "score": 6,
+  "summary": "XLM is trading modestly higher at $0.1143 (+0.88% in 24h), but the available headlines are only generic news-aggregator and press-page listings with no substantive catalysts. Sentiment is therefore balanced and lacking conviction.",
   "drivers": [
-    "Modest 24h price gain",
-    "Stable overall crypto market sentiment",
-    "Ongoing Stellar network activity and press releases"
+    "Modest 24h price gain of +0.88%",
+    "No substantive news, only aggregator/press index pages",
+    "Low-conviction, range-bound sentiment"
   ],
   "headlines": [
     {
@@ -29,36 +29,16 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
-    "xlm": 0.1147,
-    "change24hPct": 0.968
+    "xlm": 0.1143,
+    "change24hPct": 0.883
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 5.09,
+    "score": 3.72,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+        "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 02:53:07 +0000",
+        "positive": 0.061,
+        "negative": 0.3411,
+        "neutral": 0.5979,
+        "score": -28.01,
+        "label": "neutral"
+      },
       {
         "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
         "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +133,6 @@
         "neutral": 0.1694,
         "score": 67.77,
         "label": "positive"
-      },
-      {
-        "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-        "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 12:54:54 +0000",
-        "positive": 0.0364,
-        "negative": 0.0976,
-        "neutral": 0.866,
-        "score": -6.13,
-        "label": "neutral"
       },
       {
         "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -243,9 +223,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.41,
-    "inferenceSeconds": 5.17,
-    "peakRssMB": 698.5,
+    "loadSeconds": 6.46,
+    "inferenceSeconds": 2.83,
+    "peakRssMB": 699.3,
     "status": "ok"
   },
   "advisory": true,
