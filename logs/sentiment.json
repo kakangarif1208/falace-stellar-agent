@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-24 20:21 WIB",
-  "asOfUtc": "2026-12-24T13:21:36.307955+00:00",
+  "asOf": "2026-12-24 21:21 WIB",
+  "asOfUtc": "2026-12-24T14:21:00.161351+00:00",
   "sentiment": "bullish",
-  "score": 62,
-  "summary": "XLM rose 2.71% in the past 24 hours, indicating short-term bullish momentum. This uptick aligns with positive sentiment across the broader crypto market.",
+  "score": 65,
+  "summary": "Stellar (XLM) is up 4.33% in the last 24 hours, indicating a bullish short\u2011term outlook.",
   "drivers": [
-    "24h price momentum",
-    "positive crypto market sentiment",
-    "increased trading volume"
+    "4.33% price gain in 24h",
+    "Positive market momentum",
+    "Recent news coverage suggesting favorable outlook"
   ],
   "headlines": [
     {
@@ -36,14 +36,14 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     },
     {
       "title": "Crypto Market News Today - CoinMarketCap",
@@ -52,13 +52,13 @@
     }
   ],
   "price": {
-    "xlm": 0.1173,
-    "change24hPct": 2.715
+    "xlm": 0.1182,
+    "change24hPct": 4.325
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 6.93,
+    "score": 8.29,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 13:25:01 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
         "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -98,17 +109,6 @@
         "neutral": 0.1757,
         "score": 71.38,
         "label": "positive"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 06:00:00 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
       },
       {
         "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
@@ -153,6 +153,17 @@
         "neutral": 0.5552,
         "score": -37.96,
         "label": "neutral"
+      },
+      {
+        "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+        "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+        "source": "Decrypt",
+        "pubDate": "Thu, 24 Dec 2026 14:01:03 +0000",
+        "positive": 0.9257,
+        "negative": 0.02,
+        "neutral": 0.0543,
+        "score": 90.58,
+        "label": "positive"
       },
       {
         "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -230,22 +241,11 @@
         "neutral": 0.2162,
         "score": 68.25,
         "label": "positive"
-      },
-      {
-        "title": "Five of the Best-Performing Crypto Stocks of 2026",
-        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-        "source": "Decrypt",
-        "pubDate": "Tue, 22 Dec 2026 19:01:02 +0000",
-        "positive": 0.7235,
-        "negative": 0.0352,
-        "neutral": 0.2413,
-        "score": 68.83,
-        "label": "positive"
       }
     ],
-    "loadSeconds": 7.3,
-    "inferenceSeconds": 8.29,
-    "peakRssMB": 638.7,
+    "loadSeconds": 7.48,
+    "inferenceSeconds": 2.85,
+    "peakRssMB": 711.9,
     "status": "ok"
   },
   "advisory": true,
