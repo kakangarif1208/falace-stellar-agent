@@ -1,44 +1,19 @@
 {
-  "asOf": "2026-12-24 16:20 WIB",
-  "asOfUtc": "2026-12-24T09:20:59.020585+00:00",
-  "sentiment": "neutral",
-  "score": 10,
-  "summary": "XLM is trading at $0.1168 with a modest 2.28% 24h gain, but the provided headlines are generic source links without specific bullish or bearish catalysts, so sentiment remains cautiously balanced.",
+  "asOf": "2026-12-24 17:21 WIB",
+  "asOfUtc": "2026-12-24T10:21:40.105961+00:00",
+  "sentiment": "bullish",
+  "score": 55,
+  "summary": "XLM is up 2.28% in 24h while broad crypto market news coverage is neutral-to-positive, with no bearish XLM-specific headlines.",
   "drivers": [
-    "Modest 24h price increase",
-    "No specific major news catalysts provided",
-    "Broad crypto market sources listed"
+    "XLM price up 2.28% in 24h",
+    "Broad crypto market news coverage",
+    "No negative XLM-specific headlines"
   ],
   "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
       "title": "Crypto News",
@@ -46,9 +21,14 @@
       "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
+      "url": "https://coinpedia.org/",
+      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
@@ -243,9 +223,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.3,
-    "inferenceSeconds": 3.96,
-    "peakRssMB": 705.7,
+    "loadSeconds": 6.67,
+    "inferenceSeconds": 8.81,
+    "peakRssMB": 637.1,
     "status": "ok"
   },
   "advisory": true,
