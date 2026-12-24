@@ -170,13 +170,13 @@ continues — recording never fails a run.
 
 ```json
 get_trade(0) → {"entry_price":"1170000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1797782576}
-get_trade(14) → {"entry_price":"1146000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1798088004}
-trade_count  → 15
-get_stats    → {"losses":0,"total_pnl":"0","total_trades":15,"wins":0}
+get_trade(15) → {"entry_price":"1156000","exit_price":"0","pnl":"0","side":"buy","symbol":"XLM","timestamp":1798091606}
+trade_count  → 16
+get_stats    → {"losses":0,"total_pnl":"0","total_trades":16,"wins":0}
 get_admin    → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 get_recorder → "GACW2NJPEAO7S3PAZEECBUKNYA3L7PL2UMFSAPPCDX6WVP5ERQPIMTL7"
 ```
-(Read-back as of Dec 24, 2026 12:05 WIB; the first block above was verified
+(Read-back as of Dec 24, 2026 13:06 WIB; the first block above was verified
 at deploy time, when `trade_count` was 1.)
 
 **Security fix in v2 (access control):** v1 let *anyone* call `record_trade`,
@@ -273,6 +273,7 @@ Explorer: https://stellar.expert/explorer/testnet
 | **Agent paper trade — BUY 10.4076323 XLM, memo `SELL RSI62 S0.1123`** (ledger 6409271, successful) | `33457651f301aeefa70745a493f7f5ca9fecb5d58b3b9c627188f6bbcfdbfedc` |
 | **Agent paper trade — BUY 10.4895105 XLM, memo `SELL RSI65 S0.1123`** (ledger 6412151, successful) | `6eef6c6c6f4297c1eb86a70f98726c6b554e4fbea02f3479966d4624b8afeef3` |
 | **Agent paper trade — BUY 10.4712042 XLM, memo `SELL RSI66 S0.1123`** (ledger 6412871, successful) | `25d3104834e5d5eae470f1d0143ec7791a03e5428bbeb50ba4a0ae8c7dd91667` |
+| **Agent paper trade — BUY 10.3806228 XLM, memo `SELL RSI72 S0.1124`** (ledger 6413591, successful) | `a91f9a263b1e978df90f3bb44766dbbe7df174aad3729e957ac4b528438f68eb` |
 | Friendbot funding of the agent account | `19d8528fa0302fb5ee5f7564509ad07f233fb4df8dddef2d96ec82b8a50db52c` |
 | Friendbot USDC attempt (result: 10,000 XLM, 0 USDC — parameter ignored) | `dd67dfcbbf70a0be15d01f41c75d3ed69f905a08c854dab50a5a86e0a40050d9` |
 | **Soroban TradeJournal — contract deploy** (ledger 6352749, successful) | `ee8290dda36ce6e47cfeb2f92ce952d48ddceb18135bb2e1e1bc1e0735ee6f1b` |
@@ -294,6 +295,7 @@ Explorer: https://stellar.expert/explorer/testnet
 | **Soroban TradeJournal v2 — `record_trade` index 12** (BUY XLM @ $0.1153, ledger 6409272, successful) | `febcbe146d92df14a340a3cccae1c3c64b99f9ce904d7d6c2ee9cce57416eb98` |
 | **Soroban TradeJournal v2 — `record_trade` index 13** (BUY XLM @ $0.1144, ledger 6412152, successful) | `5fdc9bb7fff43c6ba796511dc2c2d218a2c368f498a91605051bfbf3788f5e79` |
 | **Soroban TradeJournal v2 — `record_trade` index 14** (BUY XLM @ $0.1146, ledger 6412872, successful) | `38638cf7ad8b095706d1f419ea41bc68bfa110e24a6ef631ad136c1cfc3c7c54` |
+| **Soroban TradeJournal v2 — `record_trade` index 15** (BUY XLM @ $0.1156, ledger 6413592, successful) | `3b878e4a3474b45d70d314e9795e11d15bae2d2a2b093a12b590b3f38e9021cf` |
 
 - Agent address (first run, ephemeral — secret discarded):
   `GDJ437GOF4KYLIAWHYDUCUQP45ZJAVQLUZQKP6KFV52BYRUAUC4KQMUH`
