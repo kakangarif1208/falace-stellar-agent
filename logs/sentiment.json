@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-25 00:21 WIB",
-  "asOfUtc": "2026-12-24T17:21:24.580962+00:00",
+  "asOf": "2026-12-25 01:20 WIB",
+  "asOfUtc": "2026-12-24T18:20:59.612253+00:00",
   "sentiment": "bullish",
-  "score": 68,
-  "summary": "Stellar (XLM) is up 5.09% in 24h to $0.1198, reflecting renewed bullish momentum supported by positive news coverage from major crypto platforms and increased market activity.",
+  "score": 30,
+  "summary": "Stellar (XLM) is trading at $0.1192, up 4.47% over the past 24 hours, indicating short-term buying pressure. The provided news sources show no overtly negative developments, keeping sentiment cautiously positive.",
   "drivers": [
-    "24h price surge to $0.1198",
-    "Positive aggregator sentiment from CoinMarketCap and Crypto.com",
-    "Ecosystem activity and volume increase"
+    "+4.47% 24-hour price increase",
+    "No bearish headlines in monitored sources",
+    "Broad coverage from major crypto news outlets"
   ],
   "headlines": [
     {
@@ -29,16 +29,36 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1198,
-    "change24hPct": 5.088
+    "xlm": 0.1192,
+    "change24hPct": 4.47
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 3.39,
+    "score": 2.3,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +66,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
+        "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 18:00:00 +0000",
+        "positive": 0.1971,
+        "negative": 0.0128,
+        "neutral": 0.7901,
+        "score": 18.43,
+        "label": "neutral"
+      },
+      {
+        "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+        "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 17:31:54 +0000",
+        "positive": 0.0218,
+        "negative": 0.8927,
+        "neutral": 0.0855,
+        "score": -87.09,
+        "label": "negative"
+      },
       {
         "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
         "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -113,25 +155,14 @@
         "label": "neutral"
       },
       {
-        "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-        "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 02:53:07 +0000",
-        "positive": 0.061,
-        "negative": 0.3411,
-        "neutral": 0.5979,
-        "score": -28.01,
-        "label": "neutral"
-      },
-      {
-        "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-        "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 01:28:26 +0000",
-        "positive": 0.0262,
-        "negative": 0.0747,
-        "neutral": 0.8992,
-        "score": -4.85,
+        "title": "The Best AI Large Language Models of 2026",
+        "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+        "source": "Decrypt",
+        "pubDate": "Thu, 24 Dec 2026 18:01:03 +0000",
+        "positive": 0.1405,
+        "negative": 0.0118,
+        "neutral": 0.8477,
+        "score": 12.87,
         "label": "neutral"
       },
       {
@@ -210,22 +241,11 @@
         "neutral": 0.9278,
         "score": 3.67,
         "label": "neutral"
-      },
-      {
-        "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-        "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-        "source": "Decrypt",
-        "pubDate": "Wed, 23 Dec 2026 11:38:12 +0000",
-        "positive": 0.0256,
-        "negative": 0.0805,
-        "neutral": 0.8939,
-        "score": -5.48,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.48,
-    "inferenceSeconds": 2.38,
-    "peakRssMB": 707.1,
+    "loadSeconds": 6.67,
+    "inferenceSeconds": 2.51,
+    "peakRssMB": 710.0,
     "status": "ok"
   },
   "advisory": true,
