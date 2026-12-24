@@ -1,64 +1,19 @@
 {
-  "asOf": "2026-12-24 07:21 WIB",
-  "asOfUtc": "2026-12-24T00:21:22.944925+00:00",
-  "sentiment": "neutral",
+  "asOf": "2026-12-24 08:20 WIB",
+  "asOfUtc": "2026-12-24T01:20:56.347041+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "XLM trades near $0.1150 with a minimal 24h decline of -0.09%, and recent coverage from major crypto outlets reflects a neutral sentiment focused on market insights and outlook rather than strong price catalysts.",
-  "drivers": [
-    "Minor 24h price dip of -0.09%",
-    "Neutral news flow from major crypto media",
-    "Overall crypto market consolidation"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Crypto Market News - DailyCoin",
-      "url": "https://dailycoin.com/crypto-markets/",
-      "snippet": "What's happening with the popular cryptocurrencies? Crypto market news will give answers to this and other important questions."
-    },
-    {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.115,
-    "change24hPct": -0.087
+    "xlm": 0.1148,
+    "change24hPct": 0.437
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 2.45,
+    "score": 5.69,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "5 unsettling ways AI could change privacy forever",
+        "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 00:20:48 +0000",
+        "positive": 0.0326,
+        "negative": 0.4122,
+        "neutral": 0.5552,
+        "score": -37.96,
+        "label": "neutral"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +108,6 @@
         "neutral": 0.8935,
         "score": 4.79,
         "label": "neutral"
-      },
-      {
-        "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-        "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 11:46:08 +0000",
-        "positive": 0.0126,
-        "negative": 0.9103,
-        "neutral": 0.0771,
-        "score": -89.78,
-        "label": "negative"
       },
       {
         "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -243,11 +198,11 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.71,
-    "inferenceSeconds": 2.66,
-    "peakRssMB": 687.8,
+    "loadSeconds": 6.47,
+    "inferenceSeconds": 2.59,
+    "peakRssMB": 716.6,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
