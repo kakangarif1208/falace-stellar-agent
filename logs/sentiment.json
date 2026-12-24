@@ -1,44 +1,44 @@
 {
-  "asOf": "2026-12-24 23:20 WIB",
-  "asOfUtc": "2026-12-24T16:20:49.990965+00:00",
+  "asOf": "2026-12-25 00:21 WIB",
+  "asOfUtc": "2026-12-24T17:21:24.580962+00:00",
   "sentiment": "bullish",
-  "score": 28,
-  "summary": "XLM is up 6.53% in 24 hours, showing solid short-term momentum, but the available headlines are only generic crypto news index pages with no XLM-specific catalysts. The move looks sentiment- and market-driven rather than news-driven.",
+  "score": 68,
+  "summary": "Stellar (XLM) is up 5.09% in 24h to $0.1198, reflecting renewed bullish momentum supported by positive news coverage from major crypto platforms and increased market activity.",
   "drivers": [
-    "Strong 24h price gain of +6.53%",
-    "Broad crypto market news flow, no XLM-specific catalyst",
-    "Limited fundamental confirmation behind the rally"
+    "24h price surge to $0.1198",
+    "Positive aggregator sentiment from CoinMarketCap and Crypto.com",
+    "Ecosystem activity and volume increase"
   ],
   "headlines": [
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     }
   ],
   "price": {
-    "xlm": 0.1207,
-    "change24hPct": 6.531
+    "xlm": 0.1198,
+    "change24hPct": 5.088
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 4.25,
+    "score": 3.39,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+        "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 16:26:00 +0000",
+        "positive": 0.226,
+        "negative": 0.7438,
+        "neutral": 0.0301,
+        "score": -51.78,
+        "label": "negative"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -121,17 +132,6 @@
         "negative": 0.0747,
         "neutral": 0.8992,
         "score": -4.85,
-        "label": "neutral"
-      },
-      {
-        "title": "5 unsettling ways AI could change privacy forever",
-        "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 00:20:48 +0000",
-        "positive": 0.0326,
-        "negative": 0.4122,
-        "neutral": 0.5552,
-        "score": -37.96,
         "label": "neutral"
       },
       {
@@ -223,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.66,
-    "inferenceSeconds": 2.75,
-    "peakRssMB": 671.4,
+    "loadSeconds": 6.48,
+    "inferenceSeconds": 2.38,
+    "peakRssMB": 707.1,
     "status": "ok"
   },
   "advisory": true,
