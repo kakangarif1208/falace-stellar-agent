@@ -1,19 +1,24 @@
 {
-  "asOf": "2026-12-24 11:20 WIB",
-  "asOfUtc": "2026-12-24T04:20:56.355169+00:00",
+  "asOf": "2026-12-24 12:21 WIB",
+  "asOfUtc": "2026-12-24T05:21:05.394069+00:00",
   "sentiment": "bullish",
-  "score": 3,
-  "summary": "Stellar (XLM) posted a modest 0.97% gain over the past day, and analysts and press releases point to an optimistic future with expanded use cases.",
+  "score": 15,
+  "summary": "Stellar (XLM) is up 2.04% at $0.1149, reflecting modest bullish momentum over the past day. Without major news catalysts, the upside remains limited but sentiment is tilted positive.",
   "drivers": [
-    "24-hour price rise of +0.97%",
-    "Press releases and trend articles highlighting Stellar\u2019s upcoming roadmap",
-    "Positive coverage on Cointelegraph, Crypto.com and market news platforms"
+    "+2.04% 24-hour price gain",
+    "Stellar ecosystem press releases",
+    "General crypto market stability"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -24,41 +29,16 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
-      "title": "Crypto News: Latest Cryptocurrency News and Analysis",
-      "url": "https://cryptonews.com/",
-      "snippet": "We deliver up-to-date, breaking crypto news about the latest Bitcoin, Ethereum, Blockchain, NFTs, and Altcoin trends and happenings."
     }
   ],
   "price": {
-    "xlm": 0.1144,
-    "change24hPct": 0.971
+    "xlm": 0.1149,
+    "change24hPct": 2.043
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 3.72,
+    "score": 5.13,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+        "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 04:27:05 +0000",
+        "positive": 0.2189,
+        "negative": 0.0165,
+        "neutral": 0.7646,
+        "score": 20.25,
+        "label": "neutral"
+      },
       {
         "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
         "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -97,17 +88,6 @@
         "negative": 0.4122,
         "neutral": 0.5552,
         "score": -37.96,
-        "label": "neutral"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 21:19:00 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
         "label": "neutral"
       },
       {
@@ -243,9 +223,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.16,
-    "inferenceSeconds": 2.42,
-    "peakRssMB": 708.0,
+    "loadSeconds": 6.36,
+    "inferenceSeconds": 2.59,
+    "peakRssMB": 679.6,
     "status": "ok"
   },
   "advisory": true,
