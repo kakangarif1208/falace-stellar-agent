@@ -3357,5 +3357,55 @@
       "journalTxHash": "38638cf7ad8b095706d1f419ea41bc68bfa110e24a6ef631ad136c1cfc3c7c54",
       "journalIndex": 14
     }
+  },
+  {
+    "timestamp": "2026-12-24T05:53:26.640Z",
+    "price": 0.1156,
+    "priceSource": "binance-vision",
+    "signal": {
+      "action": "SELL",
+      "rsi1h": 72.22,
+      "rsi15m": 82.35,
+      "support": 0.1124,
+      "resistance": 0.1158,
+      "trend": "up",
+      "reasons": [
+        "RSI(1h)=72.2",
+        "RSI(15m)=82.4",
+        "harga $0.1156 vs support $0.1124 (2.85% di atas) / resistance $0.1158",
+        "trend SMA20 0.1143 vs SMA50 0.1132 = up",
+        "Kondisi SELL: RSI overbought + harga menempel resistance."
+      ]
+    },
+    "forecast": {
+      "direction": "naik",
+      "confidence": 28,
+      "score": 20,
+      "reasons": [
+        "RSI 72.2 sangat overbought (>70) -> koreksi mungkin",
+        "SMA20 ($0.1143) di atas SMA50 ($0.1132) -> tren naik",
+        "Momentum 24j +2.66%"
+      ]
+    },
+    "settledPositions": [],
+    "dailyPnlUsd": 0,
+    "brakeActive": false,
+    "trade": {
+      "side": "SELL",
+      "amountXlm": 10.3806228,
+      "notionalUsd": 1.2,
+      "maxRiskUsd": 0.12,
+      "entryPrice": 0.1156,
+      "stopPrice": 0.12716,
+      "takeProfitPrice": 0.09248,
+      "memo": "SELL RSI72 S0.1124",
+      "agentAddress": "GAMUX7JMKXSB46PHN4KIFQLZ2FXMTQMHBJVA2ZUYPPP2GPQPRBPCQBQZ",
+      "counterpartyAddress": "GDPWSKB6OYCFIQPKQLNOI3UTBGJHCM2XLTYFLGR2FJYYK2Q5GWLYGTYE",
+      "txHash": "a91f9a263b1e978df90f3bb44766dbbe7df174aad3729e957ac4b528438f68eb",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/a91f9a263b1e978df90f3bb44766dbbe7df174aad3729e957ac4b528438f68eb",
+      "ledger": 6413591,
+      "journalTxHash": "3b878e4a3474b45d70d314e9795e11d15bae2d2a2b093a12b590b3f38e9021cf",
+      "journalIndex": 15
+    }
   }
 ]
