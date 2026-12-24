@@ -1,44 +1,19 @@
 {
-  "asOf": "2026-12-24 17:21 WIB",
-  "asOfUtc": "2026-12-24T10:21:40.105961+00:00",
-  "sentiment": "bullish",
-  "score": 55,
-  "summary": "XLM is up 2.28% in 24h while broad crypto market news coverage is neutral-to-positive, with no bearish XLM-specific headlines.",
-  "drivers": [
-    "XLM price up 2.28% in 24h",
-    "Broad crypto market news coverage",
-    "No negative XLM-specific headlines"
-  ],
-  "headlines": [
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
-    },
-    {
-      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
-      "url": "https://coinpedia.org/",
-      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    }
-  ],
+  "asOf": "2026-12-24 18:20 WIB",
+  "asOfUtc": "2026-12-24T11:20:52.636639+00:00",
+  "sentiment": "unavailable",
+  "score": 0,
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
     "xlm": 0.1168,
-    "change24hPct": 2.277
+    "change24hPct": 2.546
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 2.21,
+    "score": 1.46,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "US Treasury finalizes rules for state oversight of stablecoins",
+        "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 10:56:22 +0000",
+        "positive": 0.032,
+        "negative": 0.0233,
+        "neutral": 0.9447,
+        "score": 0.87,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
         "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +108,6 @@
         "neutral": 0.0967,
         "score": -88.18,
         "label": "negative"
-      },
-      {
-        "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
-        "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 18:08:28 +0000",
-        "positive": 0.1449,
-        "negative": 0.0167,
-        "neutral": 0.8384,
-        "score": 12.82,
-        "label": "neutral"
       },
       {
         "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -223,11 +198,11 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.67,
-    "inferenceSeconds": 8.81,
-    "peakRssMB": 637.1,
+    "loadSeconds": 6.77,
+    "inferenceSeconds": 2.74,
+    "peakRssMB": 668.4,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
