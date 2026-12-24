@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-25 04:20 WIB",
-  "asOfUtc": "2026-12-24T21:20:55.571127+00:00",
+  "asOf": "2026-12-25 05:21 WIB",
+  "asOfUtc": "2026-12-24T22:21:22.720922+00:00",
   "sentiment": "bullish",
-  "score": 20,
-  "summary": "Stellar (XLM) is trading at $0.1180, up 3.42% over the past 24 hours, reflecting modest upward momentum. Absent specific negative catalysts in the provided headlines, sentiment remains cautiously positive.",
+  "score": 65,
+  "summary": "XLM shows short-term bullish momentum with a 2.96% gain in the last 24 hours, supported by recent multi-platform news coverage, while broader crypto market sentiment remains cautiously mixed.",
   "drivers": [
-    "+3.42% 24-hour price increase",
-    "Stellar official press releases",
-    "Broad crypto market news coverage"
+    "24h price increase",
+    "Multi-source media coverage",
+    "Stellar network activity signals"
   ],
   "headlines": [
     {
@@ -31,9 +31,9 @@
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
       "title": "Cryptocurrency News - Coinspeaker",
@@ -41,19 +41,19 @@
       "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "Crypto Market Update: S&P Gives Ethereum Top Blockchain Risk Score",
-      "url": "https://investingnews.com/cryptocurrency-market-recap/",
-      "snippet": "Get the latest insights on Bitcoin, Ether and altcoins, along with a round-up of key cryptocurrency market news. Here's a quick recap of the crypto landscape for Friday (December 18) as of 10:00 a ..."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
-    "xlm": 0.118,
-    "change24hPct": 3.418
+    "xlm": 0.1184,
+    "change24hPct": 2.957
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.68,
-    "inferenceSeconds": 2.46,
-    "peakRssMB": 709.8,
+    "loadSeconds": 7.18,
+    "inferenceSeconds": 6.69,
+    "peakRssMB": 642.9,
     "status": "ok"
   },
   "advisory": true,
