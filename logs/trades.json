@@ -3557,5 +3557,55 @@
       "journalTxHash": "aa794f97cf5d7d0185e70572233f08ff3fddb321d16b8b8761c13212f4eebabc",
       "journalIndex": 18
     }
+  },
+  {
+    "timestamp": "2026-12-24T09:53:23.146Z",
+    "price": 0.1171,
+    "priceSource": "binance-vision",
+    "signal": {
+      "action": "SELL",
+      "rsi1h": 72.73,
+      "rsi15m": 68,
+      "support": 0.1124,
+      "resistance": 0.1174,
+      "trend": "up",
+      "reasons": [
+        "RSI(1h)=72.7",
+        "RSI(15m)=68.0",
+        "harga $0.1171 vs support $0.1124 (4.18% di atas) / resistance $0.1174",
+        "trend SMA20 0.1148 vs SMA50 0.1137 = up",
+        "Kondisi SELL: RSI overbought + harga menempel resistance."
+      ]
+    },
+    "forecast": {
+      "direction": "naik",
+      "confidence": 28,
+      "score": 20,
+      "reasons": [
+        "RSI 72.7 sangat overbought (>70) -> koreksi mungkin",
+        "SMA20 ($0.1148) di atas SMA50 ($0.1137) -> tren naik",
+        "Momentum 24j +2.63%"
+      ]
+    },
+    "settledPositions": [],
+    "dailyPnlUsd": 0,
+    "brakeActive": false,
+    "trade": {
+      "side": "SELL",
+      "amountXlm": 10.2476516,
+      "notionalUsd": 1.2,
+      "maxRiskUsd": 0.12,
+      "entryPrice": 0.1171,
+      "stopPrice": 0.12881,
+      "takeProfitPrice": 0.09368,
+      "memo": "SELL RSI73 S0.1124",
+      "agentAddress": "GCEBAS4YFA7UNDRYQTSVYV26HND3SUPB65MOAKMND4TGMUZQMLZYOL22",
+      "counterpartyAddress": "GDC3EEZ7TXN6HDMZOOGEJ6ZS7U4J74F457DZAUIA4AUZGHMR7JSCEY45",
+      "txHash": "ced856d269ad6b6dfc009e8d3bb530a794ee44c15c5f411bebdfec8a5e7aa09c",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/ced856d269ad6b6dfc009e8d3bb530a794ee44c15c5f411bebdfec8a5e7aa09c",
+      "ledger": 6416471,
+      "journalTxHash": "9928dee0a4a40bcb0f0c26eeb62203e36eef04072904d82aad1538269829b038",
+      "journalIndex": 19
+    }
   }
 ]
