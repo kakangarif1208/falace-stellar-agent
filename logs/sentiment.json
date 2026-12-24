@@ -1,35 +1,15 @@
 {
-  "asOf": "2026-12-24 22:20 WIB",
-  "asOfUtc": "2026-12-24T15:20:51.337321+00:00",
+  "asOf": "2026-12-24 23:20 WIB",
+  "asOfUtc": "2026-12-24T16:20:49.990965+00:00",
   "sentiment": "bullish",
-  "score": 60,
-  "summary": "Stellar (XLM) is showing strong bullish momentum with a 6.49% gain in the past 24 hours, suggesting a positive market outlook.",
+  "score": 28,
+  "summary": "XLM is up 6.53% in 24 hours, showing solid short-term momentum, but the available headlines are only generic crypto news index pages with no XLM-specific catalysts. The move looks sentiment- and market-driven rather than news-driven.",
   "drivers": [
-    "6.49% 24\u2011hour price increase",
-    "Positive coverage across major crypto news outlets",
-    "Growing market interest and trading activity"
+    "Strong 24h price gain of +6.53%",
+    "Broad crypto market news flow, no XLM-specific catalyst",
+    "Limited fundamental confirmation behind the rally"
   ],
   "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
@@ -46,19 +26,19 @@
       "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
-    "xlm": 0.1198,
-    "change24hPct": 6.489
+    "xlm": 0.1207,
+    "change24hPct": 6.531
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 8.29,
+    "score": 4.25,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -155,6 +135,17 @@
         "label": "neutral"
       },
       {
+        "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+        "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+        "source": "Decrypt",
+        "pubDate": "Thu, 24 Dec 2026 16:01:02 +0000",
+        "positive": 0.0553,
+        "negative": 0.0195,
+        "neutral": 0.9252,
+        "score": 3.57,
+        "label": "neutral"
+      },
+      {
         "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
         "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
         "source": "Decrypt",
@@ -230,22 +221,11 @@
         "neutral": 0.8939,
         "score": -5.48,
         "label": "neutral"
-      },
-      {
-        "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-        "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-        "source": "Decrypt",
-        "pubDate": "Wed, 23 Dec 2026 10:43:50 +0000",
-        "positive": 0.7331,
-        "negative": 0.0506,
-        "neutral": 0.2162,
-        "score": 68.25,
-        "label": "positive"
       }
     ],
-    "loadSeconds": 6.49,
-    "inferenceSeconds": 2.39,
-    "peakRssMB": 712.5,
+    "loadSeconds": 6.66,
+    "inferenceSeconds": 2.75,
+    "peakRssMB": 671.4,
     "status": "ok"
   },
   "advisory": true,
