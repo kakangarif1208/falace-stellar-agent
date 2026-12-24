@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-24 19:20 WIB",
-  "asOfUtc": "2026-12-24T12:20:56.543006+00:00",
-  "sentiment": "neutral",
-  "score": 0,
-  "summary": "The available headlines provide only generic news links without concrete price or sentiment indicators, resulting in a neutral outlook for Stellar and the broader crypto market.",
+  "asOf": "2026-12-24 20:21 WIB",
+  "asOfUtc": "2026-12-24T13:21:36.307955+00:00",
+  "sentiment": "bullish",
+  "score": 62,
+  "summary": "XLM rose 2.71% in the past 24 hours, indicating short-term bullish momentum. This uptick aligns with positive sentiment across the broader crypto market.",
   "drivers": [
-    "Generic news links lack specific price data",
-    "No clear bullish or bearish language in headlines",
-    "Market sentiment remains uncertain without detailed analysis"
+    "24h price momentum",
+    "positive crypto market sentiment",
+    "increased trading volume"
   ],
   "headlines": [
     {
@@ -41,21 +41,24 @@
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
       "title": "Crypto Market News Today - CoinMarketCap",
       "url": "https://coinmarketcap.com/top-stories/",
       "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     }
   ],
-  "price": null,
+  "price": {
+    "xlm": 0.1173,
+    "change24hPct": 2.715
+  },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 1.46,
+    "score": 6.93,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -63,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
+        "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 24 Dec 2026 12:24:16 +0000",
+        "positive": 0.0246,
+        "negative": 0.0311,
+        "neutral": 0.9443,
+        "score": -0.66,
+        "label": "neutral"
+      },
       {
         "title": "US Treasury finalizes rules for state oversight of stablecoins",
         "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -139,17 +153,6 @@
         "neutral": 0.5552,
         "score": -37.96,
         "label": "neutral"
-      },
-      {
-        "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-        "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 23 Dec 2026 19:00:13 +0000",
-        "positive": 0.0107,
-        "negative": 0.8925,
-        "neutral": 0.0967,
-        "score": -88.18,
-        "label": "negative"
       },
       {
         "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -240,9 +243,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.65,
-    "inferenceSeconds": 4.93,
-    "peakRssMB": 643.5,
+    "loadSeconds": 7.3,
+    "inferenceSeconds": 8.29,
+    "peakRssMB": 638.7,
     "status": "ok"
   },
   "advisory": true,
