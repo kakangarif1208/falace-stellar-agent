@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-25 11:20 WIB",
-  "asOfUtc": "2026-12-25T04:20:49.162539+00:00",
+  "asOf": "2026-12-25 12:21 WIB",
+  "asOfUtc": "2026-12-25T05:21:02.764412+00:00",
   "sentiment": "bullish",
-  "score": 30,
-  "summary": "XLM is up nearly 5% in 24 hours, but the available headlines are generic aggregator and press-page links rather than substantive news, so conviction is limited. The move looks driven by broad market momentum rather than a specific Stellar catalyst.",
+  "score": 35,
+  "summary": "XLM gained 4.52% in 24 hours, reflecting short-term bullish momentum amid continued network adoption and positive crypto market sentiment.",
   "drivers": [
-    "Strong 24h price gain (+4.98%)",
-    "Broad crypto market momentum",
-    "No specific fundamental catalyst in headlines"
+    "+4.52% 24h price gain",
+    "Stellar network adoption and partnerships",
+    "Positive broader crypto market sentiment"
   ],
   "headlines": [
     {
@@ -46,14 +46,14 @@
       "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
     "xlm": 0.1202,
-    "change24hPct": 4.978
+    "change24hPct": 4.522
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.62,
-    "inferenceSeconds": 2.54,
-    "peakRssMB": 701.7,
+    "loadSeconds": 6.29,
+    "inferenceSeconds": 2.67,
+    "peakRssMB": 705.8,
     "status": "ok"
   },
   "advisory": true,
