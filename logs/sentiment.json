@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-25 20:20 WIB",
-  "asOfUtc": "2026-12-25T13:20:55.377737+00:00",
+  "asOf": "2026-12-25 21:20 WIB",
+  "asOfUtc": "2026-12-25T14:20:44.426425+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1185,
-    "change24hPct": 1.109
+    "xlm": 0.119,
+    "change24hPct": 0.762
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 2.63,
+    "score": 3.61,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 25 Dec 2026 13:33:38 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
+      {
+        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 25 Dec 2026 13:31:41 +0000",
+        "positive": 0.0877,
+        "negative": 0.0208,
+        "neutral": 0.8915,
+        "score": 6.7,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
         "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -42,17 +64,6 @@
         "neutral": 0.026,
         "score": 57.19,
         "label": "positive"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 25 Dec 2026 06:00:00 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
       },
       {
         "title": "6 of the biggest crypto security questions this year",
@@ -99,14 +110,14 @@
         "label": "negative"
       },
       {
-        "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
-        "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 12:24:16 +0000",
-        "positive": 0.0246,
-        "negative": 0.0311,
-        "neutral": 0.9443,
-        "score": -0.66,
+        "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
+        "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+        "source": "Decrypt",
+        "pubDate": "Fri, 25 Dec 2026 14:01:03 +0000",
+        "positive": 0.1471,
+        "negative": 0.0272,
+        "neutral": 0.8258,
+        "score": 11.99,
         "label": "neutral"
       },
       {
@@ -185,22 +196,11 @@
         "neutral": 0.7026,
         "score": 27.32,
         "label": "neutral"
-      },
-      {
-        "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-        "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-        "source": "Decrypt",
-        "pubDate": "Wed, 23 Dec 2026 12:40:51 +0000",
-        "positive": 0.0544,
-        "negative": 0.0177,
-        "neutral": 0.9278,
-        "score": 3.67,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.32,
-    "inferenceSeconds": 2.54,
-    "peakRssMB": 709.4,
+    "loadSeconds": 6.54,
+    "inferenceSeconds": 3.28,
+    "peakRssMB": 680.6,
     "status": "ok"
   },
   "advisory": true,
