@@ -1,41 +1,16 @@
 {
-  "asOf": "2026-12-25 13:21 WIB",
-  "asOfUtc": "2026-12-25T06:21:05.036992+00:00",
-  "sentiment": "bullish",
-  "score": 68,
-  "summary": "XLM gained 4.23% over the past 24 hours, indicating short-term bullish momentum amid a positive crypto market backdrop.",
-  "drivers": [
-    "24h price appreciation",
-    "broader market risk-on sentiment",
-    "Stellar ecosystem growth indicators"
-  ],
-  "headlines": [
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
-    },
-    {
-      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
-      "url": "https://coinpedia.org/",
-      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
-    }
-  ],
+  "asOf": "2026-12-25 14:20 WIB",
+  "asOfUtc": "2026-12-25T07:20:45.654641+00:00",
+  "sentiment": "unavailable",
+  "score": 0,
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1208,
-    "change24hPct": 4.228
+    "xlm": 0.1209,
+    "change24hPct": 4.134
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -0.58,
@@ -223,11 +198,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.51,
-    "inferenceSeconds": 2.58,
-    "peakRssMB": 691.5,
+    "loadSeconds": 6.25,
+    "inferenceSeconds": 3.8,
+    "peakRssMB": 709.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
