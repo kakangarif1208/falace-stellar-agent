@@ -1,15 +1,35 @@
 {
-  "asOf": "2026-12-25 07:21 WIB",
-  "asOfUtc": "2026-12-25T00:21:05.270232+00:00",
+  "asOf": "2026-12-25 08:20 WIB",
+  "asOfUtc": "2026-12-25T01:20:49.482099+00:00",
   "sentiment": "bullish",
-  "score": 30,
-  "summary": "XLM rose 4.09% in the last 24 hours, indicating short-term bullish momentum supported by positive crypto market coverage from major outlets.",
+  "score": 65,
+  "summary": "Stellar (XLM) is showing a bullish trend with a 4.18% rise in the last 24 hours, supported by positive market news and overall crypto market optimism.",
   "drivers": [
-    "24h price momentum",
-    "positive crypto market news flow",
-    "broader market strength"
+    "XLM price up 4.18% in 24h",
+    "Recent news highlights positive outlook and market trends",
+    "Crypto market momentum is broadly bullish"
   ],
   "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
@@ -32,8 +52,8 @@
     }
   ],
   "price": {
-    "xlm": 0.1197,
-    "change24hPct": 4.087
+    "xlm": 0.1196,
+    "change24hPct": 4.181
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.49,
-    "inferenceSeconds": 2.54,
-    "peakRssMB": 700.3,
+    "loadSeconds": 6.57,
+    "inferenceSeconds": 2.36,
+    "peakRssMB": 704.3,
     "status": "ok"
   },
   "advisory": true,
