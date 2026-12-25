@@ -1,19 +1,24 @@
 {
-  "asOf": "2026-12-25 08:20 WIB",
-  "asOfUtc": "2026-12-25T01:20:49.482099+00:00",
+  "asOf": "2026-12-25 09:20 WIB",
+  "asOfUtc": "2026-12-25T02:20:54.209878+00:00",
   "sentiment": "bullish",
-  "score": 65,
-  "summary": "Stellar (XLM) is showing a bullish trend with a 4.18% rise in the last 24 hours, supported by positive market news and overall crypto market optimism.",
+  "score": 35,
+  "summary": "Stellar's price rose 4.97% in the last 24 hours, signaling bullish momentum amid generally positive crypto market sentiment.",
   "drivers": [
-    "XLM price up 4.18% in 24h",
-    "Recent news highlights positive outlook and market trends",
-    "Crypto market momentum is broadly bullish"
+    "4.97% price increase in 24h",
+    "Higher trading volume suggesting buying interest",
+    "Positive news coverage and market optimism"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -26,11 +31,6 @@
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
@@ -41,24 +41,24 @@
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
-    "xlm": 0.1196,
-    "change24hPct": 4.181
+    "xlm": 0.1204,
+    "change24hPct": 4.969
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 2.3,
+    "score": -0.58,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "6 of the biggest crypto security questions this year",
+        "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 25 Dec 2026 01:49:00 +0000",
+        "positive": 0.0603,
+        "negative": 0.3178,
+        "neutral": 0.6219,
+        "score": -25.75,
+        "label": "neutral"
+      },
       {
         "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
         "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +153,6 @@
         "neutral": 0.1757,
         "score": 71.38,
         "label": "positive"
-      },
-      {
-        "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-        "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 04:27:05 +0000",
-        "positive": 0.2189,
-        "negative": 0.0165,
-        "neutral": 0.7646,
-        "score": 20.25,
-        "label": "neutral"
       },
       {
         "title": "The Best AI Large Language Models of 2026",
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.57,
-    "inferenceSeconds": 2.36,
-    "peakRssMB": 704.3,
+    "loadSeconds": 7.09,
+    "inferenceSeconds": 2.93,
+    "peakRssMB": 704.7,
     "status": "ok"
   },
   "advisory": true,
