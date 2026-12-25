@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-26 02:20 WIB",
-  "asOfUtc": "2026-12-25T19:20:58.935276+00:00",
+  "asOf": "2026-12-26 03:20 WIB",
+  "asOfUtc": "2026-12-25T20:20:47.694335+00:00",
   "sentiment": "neutral",
-  "score": 5,
-  "summary": "Stellar is trading nearly flat at $0.1178 with only a 0.17% 24-hour gain, and the provided sources offer no specific market-moving news to shift sentiment. The outlook remains range-bound absent fresh catalysts.",
+  "score": 0,
+  "summary": "Stellar (XLM) is trading near $0.12 with a modest 0.43% gain, and the surrounding news headlines are generic, indicating a neutral market sentiment.",
   "drivers": [
-    "Minimal 24-hour price change (+0.17%)",
-    "No specific directional news in provided headlines",
-    "Awaiting fresh market catalysts"
+    "Modest 24h price rise",
+    "Absence of strong positive or negative news",
+    "General stability in the broader crypto market"
   ],
   "headlines": [
     {
@@ -16,14 +16,14 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
       "title": "Latest news on Stellar | Cointelegraph",
@@ -46,14 +46,14 @@
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "Crypto News | Barron's",
-      "url": "https://www.barrons.com/topics/cryptocurrencies",
-      "snippet": "Crypto News The latest cryptocurrency news and analysis from the Barron's newsroom. Nvidia, Anthropic, MP Materials, MSTR, Robinhood, and More Stocks That Explain Today's Market"
+      "title": "Markets - CoinDesk",
+      "url": "https://www.coindesk.com/markets",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     }
   ],
   "price": {
     "xlm": 0.1178,
-    "change24hPct": 0.17
+    "change24hPct": 0.426
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.65,
-    "inferenceSeconds": 2.36,
-    "peakRssMB": 711.2,
+    "loadSeconds": 6.47,
+    "inferenceSeconds": 2.25,
+    "peakRssMB": 711.0,
     "status": "ok"
   },
   "advisory": true,
