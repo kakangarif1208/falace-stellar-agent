@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-25 17:20 WIB",
-  "asOfUtc": "2026-12-25T10:20:49.819252+00:00",
+  "asOf": "2026-12-25 18:21 WIB",
+  "asOfUtc": "2026-12-25T11:21:05.367359+00:00",
   "sentiment": "bullish",
-  "score": 15,
-  "summary": "Stellar (XLM) has posted a 3.34% gain in the last 24 hours, and recent reports emphasize its future prospects and market trends, generating optimistic investor sentiment.",
+  "score": 65,
+  "summary": "Stellar is showing positive momentum with a 3% price increase in the last 24 hours, supported by consistent news coverage and market interest. The sentiment is bolstered by ongoing development updates and its position within the broader crypto market recovery.",
   "drivers": [
-    "+3.34% price increase over the past 24 hours",
-    "Coverage from Crypto.com, Cointelegraph and other outlets highlights Stellar\u2019s future outlook and market trends",
-    "Official press releases and news articles point to growing adoption and positive market direction"
+    "Positive 24h price action (+3.00%)",
+    "High visibility in major crypto news outlets",
+    "Continued ecosystem updates from the Stellar Development Foundation"
   ],
   "headlines": [
     {
@@ -26,9 +26,9 @@
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+      "title": "Stellar News | XLM News - NewsNow",
+      "url": "https://www.newsnow.com/us/Business/Cryptocurrencies/Stellar+%28XLM%29",
+      "snippet": "About our Stellar (XLM) news Latest news on Stellar, also known as Stellar Lumen, a blockchain network developed by the Stellar Development Foundation. Stellar's native cryptocurrency, called the lumen, is traded under the symbol XLM on various cryptocurrency exchanges."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -36,24 +36,24 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
       "title": "Cryptocurrency News - Coinspeaker",
       "url": "https://www.coinspeaker.com/news/crypto/",
       "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
+      "url": "https://coinpedia.org/",
+      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
     }
   ],
   "price": {
-    "xlm": 0.1207,
-    "change24hPct": 3.339
+    "xlm": 0.1203,
+    "change24hPct": 2.997
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.31,
-    "inferenceSeconds": 2.43,
-    "peakRssMB": 667.8,
+    "loadSeconds": 6.9,
+    "inferenceSeconds": 5.63,
+    "peakRssMB": 652.0,
     "status": "ok"
   },
   "advisory": true,
