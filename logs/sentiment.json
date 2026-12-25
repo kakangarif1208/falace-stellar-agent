@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-25 22:20 WIB",
-  "asOfUtc": "2026-12-25T15:20:56.156485+00:00",
-  "sentiment": "bullish",
-  "score": 8,
-  "summary": "Stellar (XLM) saw a minor 1.58% dip in the last 24 hours but continues to attract positive analyst views and market interest.",
+  "asOf": "2026-12-25 23:20 WIB",
+  "asOfUtc": "2026-12-25T16:20:57.209858+00:00",
+  "sentiment": "bearish",
+  "score": -20,
+  "summary": "Stellar (XLM) is trading at $0.1181, down 2.15% over the past 24 hours, reflecting mild downward pressure with no specific positive news catalysts.",
   "drivers": [
-    "Optimistic future outlook and trend insights from Stellar\u2019s official communications",
-    "Widespread coverage and rising discussion on platforms like Cointelegraph and Crypto.com",
-    "Steady trading volume and lack of major adverse news"
+    "24-hour price decline of 2.15%",
+    "No major positive headlines from tracked sources",
+    "General crypto market caution"
   ],
   "headlines": [
     {
@@ -21,19 +21,14 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Stellar (XLM) Price Today, News & Live Chart - Forbes",
+      "url": "https://www.forbes.com/digital-assets/assets/stellar-xlm/",
+      "snippet": "Stellar is a global digital currency exchange offering cryptocurrency trading, advanced tools, and staking options for beginners and experts alike. Read more about this exchange on Forbes."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -46,19 +41,24 @@
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "Crypto Market Update: S&P Gives Ethereum Top Blockchain Risk Score",
-      "url": "https://investingnews.com/cryptocurrency-market-recap/",
-      "snippet": "State oversight for stablecoin firms under the treasury's new rule could redefine the crypto market landscape. Companies with US$10 billion in stablecoins outstanding have key decisions to make ..."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     }
   ],
   "price": {
-    "xlm": 0.118,
-    "change24hPct": -1.585
+    "xlm": 0.1181,
+    "change24hPct": -2.154
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 3.61,
+    "score": -2.22,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 25 Dec 2026 16:04:58 +0000",
+        "positive": 0.0279,
+        "negative": 0.9344,
+        "neutral": 0.0377,
+        "score": -90.64,
+        "label": "negative"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -144,15 +155,15 @@
         "label": "negative"
       },
       {
-        "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-        "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 16:26:00 +0000",
-        "positive": 0.226,
-        "negative": 0.7438,
-        "neutral": 0.0301,
-        "score": -51.78,
-        "label": "negative"
+        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+        "source": "Decrypt",
+        "pubDate": "Fri, 25 Dec 2026 16:01:04 +0000",
+        "positive": 0.0201,
+        "negative": 0.2898,
+        "neutral": 0.6901,
+        "score": -26.97,
+        "label": "neutral"
       },
       {
         "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
@@ -230,22 +241,11 @@
         "neutral": 0.9382,
         "score": 0.65,
         "label": "neutral"
-      },
-      {
-        "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-        "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-        "source": "Decrypt",
-        "pubDate": "Wed, 23 Dec 2026 13:16:26 +0000",
-        "positive": 0.2853,
-        "negative": 0.0121,
-        "neutral": 0.7026,
-        "score": 27.32,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.61,
-    "inferenceSeconds": 2.44,
-    "peakRssMB": 714.4,
+    "loadSeconds": 6.7,
+    "inferenceSeconds": 2.7,
+    "peakRssMB": 686.8,
     "status": "ok"
   },
   "advisory": true,
