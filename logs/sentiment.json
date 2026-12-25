@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-25 16:21 WIB",
-  "asOfUtc": "2026-12-25T09:21:02.764967+00:00",
+  "asOf": "2026-12-25 17:20 WIB",
+  "asOfUtc": "2026-12-25T10:20:49.819252+00:00",
   "sentiment": "bullish",
-  "score": 68,
-  "summary": "XLM gained 2.91% in 24h to $0.1203, signaling short-term bullish momentum. The move aligns with renewed positive sentiment across the broader cryptocurrency market.",
+  "score": 15,
+  "summary": "Stellar (XLM) has posted a 3.34% gain in the last 24 hours, and recent reports emphasize its future prospects and market trends, generating optimistic investor sentiment.",
   "drivers": [
-    "24h price momentum",
-    "altcoin sector strength",
-    "positive crypto market sentiment"
+    "+3.34% price increase over the past 24 hours",
+    "Coverage from Crypto.com, Cointelegraph and other outlets highlights Stellar\u2019s future outlook and market trends",
+    "Official press releases and news articles point to growing adoption and positive market direction"
   ],
   "headlines": [
     {
@@ -52,13 +52,13 @@
     }
   ],
   "price": {
-    "xlm": 0.1203,
-    "change24hPct": 2.908
+    "xlm": 0.1207,
+    "change24hPct": 3.339
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -1.47,
+    "score": 2.63,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 25 Dec 2026 09:42:25 +0000",
+        "positive": 0.7508,
+        "negative": 0.0871,
+        "neutral": 0.1621,
+        "score": 66.36,
+        "label": "positive"
+      },
       {
         "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
         "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +152,6 @@
         "negative": 0.0311,
         "neutral": 0.9443,
         "score": -0.66,
-        "label": "neutral"
-      },
-      {
-        "title": "US Treasury finalizes rules for state oversight of stablecoins",
-        "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 10:56:22 +0000",
-        "positive": 0.032,
-        "negative": 0.0233,
-        "neutral": 0.9447,
-        "score": 0.87,
         "label": "neutral"
       },
       {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.71,
-    "inferenceSeconds": 2.6,
-    "peakRssMB": 668.7,
+    "loadSeconds": 6.31,
+    "inferenceSeconds": 2.43,
+    "peakRssMB": 667.8,
     "status": "ok"
   },
   "advisory": true,
