@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-26 00:21 WIB",
-  "asOfUtc": "2026-12-25T17:21:02.653512+00:00",
+  "asOf": "2026-12-26 01:20 WIB",
+  "asOfUtc": "2026-12-25T18:20:41.854507+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1181,
-    "change24hPct": -1.419
+    "xlm": 0.1177,
+    "change24hPct": -1.341
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -2.22,
+    "score": 4.16,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+        "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 25 Dec 2026 18:00:00 +0000",
+        "positive": 0.1282,
+        "negative": 0.0147,
+        "neutral": 0.8571,
+        "score": 11.35,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
         "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,15 +110,15 @@
         "label": "neutral"
       },
       {
-        "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-        "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 24 Dec 2026 17:31:54 +0000",
-        "positive": 0.0218,
-        "negative": 0.8927,
-        "neutral": 0.0855,
-        "score": -87.09,
-        "label": "negative"
+        "title": "The 10 Most-Hyped Crypto Projects of 2026",
+        "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+        "source": "Decrypt",
+        "pubDate": "Fri, 25 Dec 2026 18:01:02 +0000",
+        "positive": 0.0618,
+        "negative": 0.0204,
+        "neutral": 0.9178,
+        "score": 4.14,
+        "label": "neutral"
       },
       {
         "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
@@ -185,22 +196,11 @@
         "neutral": 0.2116,
         "score": -74.97,
         "label": "negative"
-      },
-      {
-        "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-        "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-        "source": "Decrypt",
-        "pubDate": "Wed, 23 Dec 2026 14:34:13 +0000",
-        "positive": 0.0342,
-        "negative": 0.0276,
-        "neutral": 0.9382,
-        "score": 0.65,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.53,
-    "inferenceSeconds": 2.31,
-    "peakRssMB": 707.2,
+    "loadSeconds": 6.7,
+    "inferenceSeconds": 2.44,
+    "peakRssMB": 711.3,
     "status": "ok"
   },
   "advisory": true,
