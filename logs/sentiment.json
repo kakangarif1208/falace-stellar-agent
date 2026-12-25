@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-25 09:20 WIB",
-  "asOfUtc": "2026-12-25T02:20:54.209878+00:00",
+  "asOf": "2026-12-25 10:20 WIB",
+  "asOfUtc": "2026-12-25T03:20:50.913434+00:00",
   "sentiment": "bullish",
-  "score": 35,
-  "summary": "Stellar's price rose 4.97% in the last 24 hours, signaling bullish momentum amid generally positive crypto market sentiment.",
+  "score": 30,
+  "summary": "XLM is up 4.81% over the past 24 hours at $0.1198, reflecting short-term buying pressure. With no specific negative headlines provided, the near-term sentiment leans cautiously positive.",
   "drivers": [
-    "4.97% price increase in 24h",
-    "Higher trading volume suggesting buying interest",
-    "Positive news coverage and market optimism"
+    "+4.81% 24-hour price increase",
+    "Short-term upward price momentum",
+    "No major negative news catalysts in provided sources"
   ],
   "headlines": [
     {
@@ -36,24 +36,24 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
     },
     {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1204,
-    "change24hPct": 4.969
+    "xlm": 0.1198,
+    "change24hPct": 4.812
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 7.09,
-    "inferenceSeconds": 2.93,
-    "peakRssMB": 704.7,
+    "loadSeconds": 6.4,
+    "inferenceSeconds": 2.65,
+    "peakRssMB": 676.8,
     "status": "ok"
   },
   "advisory": true,
