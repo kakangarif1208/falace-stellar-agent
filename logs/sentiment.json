@@ -1,15 +1,25 @@
 {
-  "asOf": "2026-12-26 22:21 WIB",
-  "asOfUtc": "2026-12-26T15:21:21.869022+00:00",
+  "asOf": "2026-12-26 23:20 WIB",
+  "asOfUtc": "2026-12-26T16:20:55.272150+00:00",
   "sentiment": "neutral",
   "score": -10,
-  "summary": "Stellar is down 1.44% to $0.1165, showing mild bearish pressure without major news catalysts. Major crypto outlets provide no specific XLM-driven stories to shift sentiment meaningfully.",
+  "summary": "XLM trades at $0.1158, down 1.86% over 24 hours, indicating slight bearish pressure but no strong directional bias. No specific market-moving headlines were provided to shift sentiment meaningfully.",
   "drivers": [
-    "XLM down 1.44% in 24 hours",
-    "No specific positive or negative XLM headlines",
-    "General crypto market monitoring via major financial news sources"
+    "Slight 24-hour price decline",
+    "Absence of specific news catalysts",
+    "General crypto market caution"
   ],
   "headlines": [
+    {
+      "title": "Latest Crypto News - CoinDesk",
+      "url": "https://www.coindesk.com/latest-crypto-news",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
     {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
       "url": "https://www.bloomberg.com/latest/crypto",
@@ -19,21 +29,11 @@
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
       "url": "https://www.reuters.com/markets/cryptocurrency/",
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Markets - CoinDesk",
-      "url": "https://www.coindesk.com/markets",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     }
   ],
   "price": {
-    "xlm": 0.1165,
-    "change24hPct": -1.438
+    "xlm": 0.1158,
+    "change24hPct": -1.864
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.86,
-    "inferenceSeconds": 7.65,
-    "peakRssMB": 640.0,
+    "loadSeconds": 6.55,
+    "inferenceSeconds": 2.44,
+    "peakRssMB": 711.0,
     "status": "ok"
   },
   "advisory": true,
