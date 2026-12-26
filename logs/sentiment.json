@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-26 07:21 WIB",
-  "asOfUtc": "2026-12-26T00:21:31.452369+00:00",
+  "asOf": "2026-12-26 08:21 WIB",
+  "asOfUtc": "2026-12-26T01:21:14.568549+00:00",
   "sentiment": "neutral",
   "score": 0,
-  "summary": "No concrete bullish or bearish news is present; XLM is down 1% in 24h, so sentiment is neutral with no strong directional signal.",
+  "summary": "No clear bullish or bearish catalyst; XLM is slightly lower in 24h but news coverage is generic.",
   "drivers": [
-    "Price down 1% in 24h",
-    "No specific bullish catalysts",
-    "Generic news source listings"
+    "Mild 24h price decline",
+    "Generic news aggregation links",
+    "No specific sentiment-shifting events"
   ],
   "headlines": [
     {
@@ -36,14 +36,14 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
       "url": "https://www.bloomberg.com/latest/crypto",
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
       "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
@@ -52,8 +52,8 @@
     }
   ],
   "price": {
-    "xlm": 0.1186,
-    "change24hPct": -1.002
+    "xlm": 0.1189,
+    "change24hPct": -0.585
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.63,
-    "inferenceSeconds": 5.39,
-    "peakRssMB": 702.9,
+    "loadSeconds": 6.46,
+    "inferenceSeconds": 2.77,
+    "peakRssMB": 704.8,
     "status": "ok"
   },
   "advisory": true,
