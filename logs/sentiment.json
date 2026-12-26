@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-26 20:21 WIB",
-  "asOfUtc": "2026-12-26T13:21:09.913352+00:00",
-  "sentiment": "bullish",
-  "score": 5,
-  "summary": "Stellar (XLM) sees cautious optimism with upcoming outlook pieces and press releases, though it slipped 1.9% intraday. Positive coverage on major crypto sites points to a favorable near\u2011term outlook.",
+  "asOf": "2026-12-26 21:21 WIB",
+  "asOfUtc": "2026-12-26T14:21:15.832629+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "Stellar (XLM) is down about 2.6% in the last 24 hours, and the recent headlines are generic news updates without clear bullish or bearish implications, leading to a neutral sentiment.",
   "drivers": [
-    "Future outlook and trends article emphasizing Stellar's role in cross\u2011border payments",
-    "Official press releases showcasing new features and partnerships",
-    "Favorable news and predictions on Cointelegraph and CoinDesk"
+    "Modest price decline of 2.6% over 24h",
+    "Neutral, undated news headlines with no strong sentiment",
+    "Absence of clear positive or negative catalysts in the latest updates"
   ],
   "headlines": [
     {
@@ -29,31 +29,11 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
-    "xlm": 0.1162,
-    "change24hPct": -1.941
+    "xlm": 0.116,
+    "change24hPct": -2.603
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +223,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.68,
-    "inferenceSeconds": 2.78,
-    "peakRssMB": 711.0,
+    "loadSeconds": 6.81,
+    "inferenceSeconds": 8.51,
+    "peakRssMB": 646.9,
     "status": "ok"
   },
   "advisory": true,
