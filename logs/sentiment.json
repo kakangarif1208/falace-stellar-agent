@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-26 12:20 WIB",
-  "asOfUtc": "2026-12-26T05:20:51.377088+00:00",
-  "sentiment": "neutral",
-  "score": 0,
-  "summary": "Stellar (XLM) is trading at $0.1154 and down about 4% in the past 24 hours, but analysts point to future prospects and recent announcements, leading to a cautious neutral stance.",
+  "asOf": "2026-12-26 13:20 WIB",
+  "asOfUtc": "2026-12-26T06:20:52.750128+00:00",
+  "sentiment": "bearish",
+  "score": -25,
+  "summary": "XLM is down 4.39% in 24 hours to $0.1154, indicating short-term selling pressure. The provided headlines offer no specific bullish catalysts to offset the negative price action.",
   "drivers": [
-    "24 hour price decline of -3.99%",
-    "Stellar press releases announcing new projects and partnerships",
-    "Analyst forecasts and trend reports highlighting growth potential"
+    "24-hour price decline of 4.39%",
+    "No specific positive news catalysts",
+    "Short-term downward momentum"
   ],
   "headlines": [
     {
@@ -36,11 +36,6 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
       "title": "Crypto News | Barron's",
       "url": "https://www.barrons.com/topics/cryptocurrencies",
       "snippet": "Crypto News The latest cryptocurrency news and analysis from the Barron's newsroom. Nvidia, Anthropic, MP Materials, MSTR, Robinhood, and More Stocks That Explain Today's Market"
@@ -49,11 +44,16 @@
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
       "url": "https://www.reuters.com/markets/cryptocurrency/",
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
     "xlm": 0.1154,
-    "change24hPct": -3.993
+    "change24hPct": -4.391
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.34,
-    "inferenceSeconds": 2.69,
-    "peakRssMB": 672.5,
+    "loadSeconds": 6.28,
+    "inferenceSeconds": 2.91,
+    "peakRssMB": 649.4,
     "status": "ok"
   },
   "advisory": true,
