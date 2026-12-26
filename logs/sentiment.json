@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-27 00:20 WIB",
-  "asOfUtc": "2026-12-26T17:20:51.378491+00:00",
-  "sentiment": "bearish",
-  "score": -30,
-  "summary": "Stellar (XLM) is down 2.03% to $0.1157, indicating bearish sentiment amid limited positive news.",
+  "asOf": "2026-12-27 01:20 WIB",
+  "asOfUtc": "2026-12-26T18:20:55.681599+00:00",
+  "sentiment": "neutral",
+  "score": -20,
+  "summary": "Stellar (XLM) is down 1.61% over the past 24 hours, indicating modest bearish pressure, but the lack of clear positive news keeps sentiment neutral.",
   "drivers": [
-    "Price drop of 2.03% in the last 24 hours",
-    "Absence of clear bullish catalysts in recent headlines",
-    "Overall cautious market conditions for crypto assets"
+    "XLM price fell 1.61% in the last 24h, showing short\u2011term weakness",
+    "Headlines are generic news links without specific bullish or bearish content",
+    "Overall crypto market appears mixed, limiting strong directional bias"
   ],
   "headlines": [
     {
@@ -21,14 +21,14 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -41,24 +41,24 @@
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
       "title": "Markets - CoinDesk",
       "url": "https://www.coindesk.com/markets",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
-    "xlm": 0.1157,
-    "change24hPct": -2.032
+    "xlm": 0.1158,
+    "change24hPct": -1.614
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 12.58,
+    "score": 8.8,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+        "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
+        "positive": 0.0228,
+        "negative": 0.0562,
+        "neutral": 0.9209,
+        "score": -3.34,
+        "label": "neutral"
+      },
       {
         "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
         "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +152,6 @@
         "negative": 0.0871,
         "neutral": 0.1621,
         "score": 66.36,
-        "label": "positive"
-      },
-      {
-        "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-        "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 25 Dec 2026 08:44:07 +0000",
-        "positive": 0.7729,
-        "negative": 0.2011,
-        "neutral": 0.026,
-        "score": 57.19,
         "label": "positive"
       },
       {
@@ -243,9 +243,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.66,
-    "inferenceSeconds": 2.54,
-    "peakRssMB": 711.0,
+    "loadSeconds": 6.88,
+    "inferenceSeconds": 2.33,
+    "peakRssMB": 708.7,
     "status": "ok"
   },
   "advisory": true,
