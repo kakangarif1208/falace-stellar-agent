@@ -5129,5 +5129,42 @@
       "skipped": true,
       "reason": "position-already-open"
     }
+  },
+  {
+    "timestamp": "2026-12-26T05:53:35.064Z",
+    "price": 0.1154,
+    "priceSource": "binance-vision",
+    "signal": {
+      "action": "BUY",
+      "rsi1h": 27.12,
+      "rsi15m": 10.64,
+      "support": 0.1149,
+      "resistance": 0.1221,
+      "trend": "down",
+      "reasons": [
+        "RSI(1h)=27.1",
+        "RSI(15m)=10.6",
+        "harga $0.1154 vs support $0.1149 (0.44% di atas) / resistance $0.1221",
+        "trend SMA20 0.1182 vs SMA50 0.1184 = down",
+        "Kondisi BUY: RSI oversold di kedua timeframe + harga menempel support."
+      ]
+    },
+    "forecast": {
+      "direction": "turun",
+      "confidence": 28,
+      "score": -20,
+      "reasons": [
+        "RSI 27.1 sangat oversold (<30) -> pantulan naik mungkin",
+        "SMA20 ($0.1182) di bawah SMA50 ($0.1184) -> tren turun",
+        "Momentum 24j -4.23%"
+      ]
+    },
+    "settledPositions": [],
+    "dailyPnlUsd": 0,
+    "brakeActive": false,
+    "trade": {
+      "skipped": true,
+      "reason": "position-already-open"
+    }
   }
 ]
