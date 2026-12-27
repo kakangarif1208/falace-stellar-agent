@@ -1,16 +1,44 @@
 {
-  "asOf": "2026-12-27 20:20 WIB",
-  "asOfUtc": "2026-12-27T13:20:43.134159+00:00",
-  "sentiment": "unavailable",
+  "asOf": "2026-12-27 21:21 WIB",
+  "asOfUtc": "2026-12-27T14:21:27.075805+00:00",
+  "sentiment": "neutral",
   "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
-  "price": null,
-  "model": null,
+  "summary": "XLM trades around $0.115 with a mild 24h decline, indicating neutral short-term market sentiment.",
+  "drivers": [
+    "Slight 24h price dip",
+    "Crypto market consolidation",
+    "Neutral network adoption updates"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    }
+  ],
+  "price": {
+    "xlm": 0.1152,
+    "change24hPct": -0.69
+  },
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 9.44,
+    "score": 9.37,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -18,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "The West is building walls. Build your plan B first",
+        "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Sun, 27 Dec 2026 14:00:00 +0000",
+        "positive": 0.0719,
+        "negative": 0.016,
+        "neutral": 0.912,
+        "score": 5.59,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
         "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -93,17 +132,6 @@
         "negative": 0.0565,
         "neutral": 0.9104,
         "score": -2.33,
-        "label": "neutral"
-      },
-      {
-        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 25 Dec 2026 13:31:41 +0000",
-        "positive": 0.0877,
-        "negative": 0.0208,
-        "neutral": 0.8915,
-        "score": 6.7,
         "label": "neutral"
       },
       {
@@ -195,11 +223,11 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.33,
-    "inferenceSeconds": 2.33,
-    "peakRssMB": 708.6,
+    "loadSeconds": 6.86,
+    "inferenceSeconds": 3.08,
+    "peakRssMB": 661.8,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
