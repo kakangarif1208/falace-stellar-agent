@@ -1,15 +1,12 @@
 {
-  "asOf": "2026-12-27 19:21 WIB",
-  "asOfUtc": "2026-12-27T12:21:05.510210+00:00",
+  "asOf": "2026-12-27 20:20 WIB",
+  "asOfUtc": "2026-12-27T13:20:43.134159+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
-  "price": {
-    "xlm": 0.1159,
-    "change24hPct": 0.346
-  },
+  "price": null,
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
@@ -198,9 +195,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.31,
-    "inferenceSeconds": 4.44,
-    "peakRssMB": 701.7,
+    "loadSeconds": 6.33,
+    "inferenceSeconds": 2.33,
+    "peakRssMB": 708.6,
     "status": "ok"
   },
   "advisory": true,
