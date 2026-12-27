@@ -1,64 +1,19 @@
 {
-  "asOf": "2026-12-27 18:20 WIB",
-  "asOfUtc": "2026-12-27T11:20:51.710748+00:00",
-  "sentiment": "neutral",
-  "score": 5,
-  "summary": "Stellar (XLM) shows modest upward momentum with a slight 0.35% gain, while broader crypto sentiment remains mixed.",
-  "drivers": [
-    "modest 0.35% price increase",
-    "limited newsworthy catalysts in the headlines",
-    "generally stable crypto market conditions"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
-      "url": "https://coinpedia.org/",
-      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    }
-  ],
+  "asOf": "2026-12-27 19:21 WIB",
+  "asOfUtc": "2026-12-27T12:21:05.510210+00:00",
+  "sentiment": "unavailable",
+  "score": 0,
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.116,
+    "xlm": 0.1159,
     "change24hPct": 0.346
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 8.8,
+    "score": 9.44,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+        "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
+        "positive": 0.7798,
+        "negative": 0.0132,
+        "neutral": 0.207,
+        "score": 76.66,
+        "label": "positive"
+      },
       {
         "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
         "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +108,6 @@
         "neutral": 0.8915,
         "score": 6.7,
         "label": "neutral"
-      },
-      {
-        "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 25 Dec 2026 09:42:25 +0000",
-        "positive": 0.7508,
-        "negative": 0.0871,
-        "neutral": 0.1621,
-        "score": 66.36,
-        "label": "positive"
       },
       {
         "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -243,11 +198,11 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.42,
-    "inferenceSeconds": 2.72,
-    "peakRssMB": 708.7,
+    "loadSeconds": 6.31,
+    "inferenceSeconds": 4.44,
+    "peakRssMB": 701.7,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
