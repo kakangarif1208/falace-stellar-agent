@@ -1,19 +1,34 @@
 {
-  "asOf": "2026-12-27 17:21 WIB",
-  "asOfUtc": "2026-12-27T10:21:00.327307+00:00",
-  "sentiment": "bullish",
-  "score": 6,
-  "summary": "Stellar (XLM) closed at $0.1162, up 1.13% in the last 24 hours amid widespread crypto market optimism.",
+  "asOf": "2026-12-27 18:20 WIB",
+  "asOfUtc": "2026-12-27T11:20:51.710748+00:00",
+  "sentiment": "neutral",
+  "score": 5,
+  "summary": "Stellar (XLM) shows modest upward momentum with a slight 0.35% gain, while broader crypto sentiment remains mixed.",
   "drivers": [
-    "XLM's 24-hour price rise of +1.13%",
-    "Headlines from CoinDesk, Bloomberg and Reuters highlighting active crypto news and trends",
-    "Broader bullish tone toward Bitcoin, Ethereum and other digital assets"
+    "modest 0.35% price increase",
+    "limited newsworthy catalysts in the headlines",
+    "generally stable crypto market conditions"
   ],
   "headlines": [
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
@@ -21,19 +36,24 @@
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Coinpedia - Fintech & Cryptocurrency News Media| Crypto Guide",
+      "url": "https://coinpedia.org/",
+      "snippet": "Coinpedia is Crypto Encyclopedia offering crypto-related comprehensive information, Cryptocurrency News, Events, PR and Bitcoin Event info."
+    },
+    {
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
       "url": "https://www.reuters.com/markets/cryptocurrency/",
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Markets - CoinDesk",
-      "url": "https://www.coindesk.com/markets",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     }
   ],
   "price": {
-    "xlm": 0.1162,
-    "change24hPct": 1.131
+    "xlm": 0.116,
+    "change24hPct": 0.346
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +243,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.39,
-    "inferenceSeconds": 2.87,
-    "peakRssMB": 664.0,
+    "loadSeconds": 6.42,
+    "inferenceSeconds": 2.72,
+    "peakRssMB": 708.7,
     "status": "ok"
   },
   "advisory": true,
