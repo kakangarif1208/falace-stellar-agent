@@ -1,34 +1,19 @@
 {
-  "asOf": "2026-12-27 15:20 WIB",
-  "asOfUtc": "2026-12-27T08:20:58.459749+00:00",
+  "asOf": "2026-12-27 16:20 WIB",
+  "asOfUtc": "2026-12-27T09:20:56.477894+00:00",
   "sentiment": "neutral",
-  "score": 10,
-  "summary": "XLM is trading slightly higher at $0.1160 (+0.78% in 24h), but the recent headlines are generic news aggregator pages with no specific catalysts, leaving sentiment neutral with a mild positive tilt.",
+  "score": 5,
+  "summary": "XLM is marginally higher over the past 24 hours, but the absence of specific news catalysts keeps overall sentiment balanced.",
   "drivers": [
-    "Modest 24h price gain of +0.78%",
-    "No specific Stellar news catalysts in headlines",
-    "Broad crypto market coverage without XLM-specific developments"
+    "Slight 24-hour price increase (+0.95%)",
+    "No major negative headlines provided",
+    "Limited market-moving news"
   ],
   "headlines": [
     {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "Stellar Price (XLM - USD) - Business Insider",
-      "url": "https://www.businessinsider.com/markets/crypto/xlm-usd?op=1",
-      "snippet": "Live Stellar Price (XLM - USD), chart and historical prices from Markets Insider."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
@@ -36,14 +21,9 @@
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Markets - CoinDesk",
-      "url": "https://www.coindesk.com/markets",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Crypto News | Barron's",
+      "url": "https://www.barrons.com/topics/cryptocurrencies",
+      "snippet": "Up-to-date crypto news at Barron's. Latest breaking news about Bitcoin, Ethereum, blockchain, Altcoins, and cryptocurrency trends."
     },
     {
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
@@ -52,8 +32,8 @@
     }
   ],
   "price": {
-    "xlm": 0.116,
-    "change24hPct": 0.782
+    "xlm": 0.1164,
+    "change24hPct": 0.954
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +223,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.8,
-    "inferenceSeconds": 2.61,
-    "peakRssMB": 708.5,
+    "loadSeconds": 6.5,
+    "inferenceSeconds": 2.44,
+    "peakRssMB": 672.9,
     "status": "ok"
   },
   "advisory": true,
