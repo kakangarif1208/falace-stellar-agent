@@ -1,24 +1,19 @@
 {
-  "asOf": "2026-12-27 21:21 WIB",
-  "asOfUtc": "2026-12-27T14:21:27.075805+00:00",
+  "asOf": "2026-12-27 22:21 WIB",
+  "asOfUtc": "2026-12-27T15:21:12.923296+00:00",
   "sentiment": "neutral",
   "score": 0,
-  "summary": "XLM trades around $0.115 with a mild 24h decline, indicating neutral short-term market sentiment.",
+  "summary": "Stellar (XLM) is down 1.29% in the last 24 hours with no clear bullish or bearish news, indicating a neutral market sentiment.",
   "drivers": [
-    "Slight 24h price dip",
-    "Crypto market consolidation",
-    "Neutral network adoption updates"
+    "Slight price decline of 1.29%",
+    "Absence of strong positive or negative news catalysts",
+    "General market uncertainty"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -29,16 +24,21 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     }
   ],
   "price": {
-    "xlm": 0.1152,
-    "change24hPct": -0.69
+    "xlm": 0.115,
+    "change24hPct": -1.288
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 9.37,
+    "score": -1.78,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -135,6 +135,17 @@
         "label": "neutral"
       },
       {
+        "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+        "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+        "source": "Decrypt",
+        "pubDate": "Sun, 27 Dec 2026 15:01:03 +0000",
+        "positive": 0.0138,
+        "negative": 0.8916,
+        "neutral": 0.0946,
+        "score": -87.77,
+        "label": "negative"
+      },
+      {
         "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
         "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
         "source": "Decrypt",
@@ -210,22 +221,11 @@
         "neutral": 0.9252,
         "score": 3.57,
         "label": "neutral"
-      },
-      {
-        "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-        "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-        "source": "Decrypt",
-        "pubDate": "Thu, 24 Dec 2026 14:01:03 +0000",
-        "positive": 0.9257,
-        "negative": 0.02,
-        "neutral": 0.0543,
-        "score": 90.58,
-        "label": "positive"
       }
     ],
-    "loadSeconds": 6.86,
-    "inferenceSeconds": 3.08,
-    "peakRssMB": 661.8,
+    "loadSeconds": 6.88,
+    "inferenceSeconds": 8.05,
+    "peakRssMB": 639.0,
     "status": "ok"
   },
   "advisory": true,
