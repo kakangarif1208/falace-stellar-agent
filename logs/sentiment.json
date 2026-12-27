@@ -1,16 +1,19 @@
 {
-  "asOf": "2026-12-28 00:20 WIB",
-  "asOfUtc": "2026-12-27T17:20:57.009252+00:00",
+  "asOf": "2026-12-28 04:20 WIB",
+  "asOfUtc": "2026-12-27T21:20:56.636579+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
-  "price": null,
+  "price": {
+    "xlm": 0.1144,
+    "change24hPct": -0.952
+  },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -1.78,
+    "score": -2.2,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -18,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "The $10B question: Where is crypto safe after 2026?",
+        "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
+        "positive": 0.0301,
+        "negative": 0.0583,
+        "neutral": 0.9116,
+        "score": -2.82,
+        "label": "neutral"
+      },
       {
         "title": "The West is building walls. Build your plan B first",
         "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,14 +110,14 @@
         "label": "negative"
       },
       {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 25 Dec 2026 13:33:38 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
+        "title": "The Year in Gaming 2026: AI Changes the Game",
+        "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+        "source": "Decrypt",
+        "pubDate": "Sun, 27 Dec 2026 18:01:03 +0000",
+        "positive": 0.03,
+        "negative": 0.0566,
+        "neutral": 0.9134,
+        "score": -2.66,
         "label": "neutral"
       },
       {
@@ -182,22 +196,11 @@
         "neutral": 0.8477,
         "score": 12.87,
         "label": "neutral"
-      },
-      {
-        "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-        "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-        "source": "Decrypt",
-        "pubDate": "Thu, 24 Dec 2026 16:01:02 +0000",
-        "positive": 0.0553,
-        "negative": 0.0195,
-        "neutral": 0.9252,
-        "score": 3.57,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 7.49,
-    "inferenceSeconds": 2.93,
-    "peakRssMB": 655.1,
+    "loadSeconds": 6.47,
+    "inferenceSeconds": 2.54,
+    "peakRssMB": 691.5,
     "status": "ok"
   },
   "advisory": true,
