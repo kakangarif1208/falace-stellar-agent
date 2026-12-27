@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-27 16:20 WIB",
-  "asOfUtc": "2026-12-27T09:20:56.477894+00:00",
-  "sentiment": "neutral",
-  "score": 5,
-  "summary": "XLM is marginally higher over the past 24 hours, but the absence of specific news catalysts keeps overall sentiment balanced.",
+  "asOf": "2026-12-27 17:21 WIB",
+  "asOfUtc": "2026-12-27T10:21:00.327307+00:00",
+  "sentiment": "bullish",
+  "score": 6,
+  "summary": "Stellar (XLM) closed at $0.1162, up 1.13% in the last 24 hours amid widespread crypto market optimism.",
   "drivers": [
-    "Slight 24-hour price increase (+0.95%)",
-    "No major negative headlines provided",
-    "Limited market-moving news"
+    "XLM's 24-hour price rise of +1.13%",
+    "Headlines from CoinDesk, Bloomberg and Reuters highlighting active crypto news and trends",
+    "Broader bullish tone toward Bitcoin, Ethereum and other digital assets"
   ],
   "headlines": [
     {
@@ -21,19 +21,19 @@
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "Crypto News | Barron's",
-      "url": "https://www.barrons.com/topics/cryptocurrencies",
-      "snippet": "Up-to-date crypto news at Barron's. Latest breaking news about Bitcoin, Ethereum, blockchain, Altcoins, and cryptocurrency trends."
-    },
-    {
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
       "url": "https://www.reuters.com/markets/cryptocurrency/",
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Markets - CoinDesk",
+      "url": "https://www.coindesk.com/markets",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     }
   ],
   "price": {
-    "xlm": 0.1164,
-    "change24hPct": 0.954
+    "xlm": 0.1162,
+    "change24hPct": 1.131
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +223,9 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.5,
-    "inferenceSeconds": 2.44,
-    "peakRssMB": 672.9,
+    "loadSeconds": 6.39,
+    "inferenceSeconds": 2.87,
+    "peakRssMB": 664.0,
     "status": "ok"
   },
   "advisory": true,
