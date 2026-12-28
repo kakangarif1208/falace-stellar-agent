@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-28 08:21 WIB",
-  "asOfUtc": "2026-12-28T01:21:28.594203+00:00",
-  "sentiment": "neutral",
-  "score": 0,
-  "summary": "XLM is down 1.74% in 24h to $0.1131 with no major bullish or bearish catalysts from the provided news sources, reflecting a neutral short-term market sentiment.",
+  "asOf": "2026-12-28 09:22 WIB",
+  "asOfUtc": "2026-12-28T02:22:05.323669+00:00",
+  "sentiment": "bearish",
+  "score": -15,
+  "summary": "XLM is down 1.92% in 24h, while the recent headlines are generic crypto news sources without specific XLM catalysts.",
   "drivers": [
-    "1.74% 24h price decline",
-    "Absence of significant positive news",
-    "Crypto market consolidation phase"
+    "XLM down 1.92% in 24h",
+    "Generic crypto news coverage",
+    "No specific XLM news"
   ],
   "headlines": [
     {
@@ -16,29 +16,29 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
       "url": "https://www.reuters.com/markets/cryptocurrency/",
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "Crypto News, Prices & Digital Asset Insights | Fortune | Section",
-      "url": "https://fortune.com/section/crypto/",
-      "snippet": "The latest cryptocurrency news, Bitcoin prices, Ethereum updates, and expert analysis from Fortune. Covering crypto markets, blockchain, DeFi, and digital assets."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Crypto Market Today: Fear & Greed Index and Heatmap | Crypto Economy",
+      "url": "https://crypto-economy.com/crypto-market-today/",
+      "snippet": "Crypto Fear & Greed Index today with 30-day history, total market cap, Bitcoin dominance, a top 50 heatmap and the biggest 24h gainers and losers."
     }
   ],
   "price": {
-    "xlm": 0.1131,
-    "change24hPct": -1.738
+    "xlm": 0.1126,
+    "change24hPct": -1.916
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -2.2,
+    "score": 3.6,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
+        "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 01:41:23 +0000",
+        "positive": 0.0493,
+        "negative": 0.0273,
+        "neutral": 0.9234,
+        "score": 2.19,
+        "label": "neutral"
+      },
       {
         "title": "The $10B question: Where is crypto safe after 2026?",
         "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +133,6 @@
         "neutral": 0.8571,
         "score": 11.35,
         "label": "neutral"
-      },
-      {
-        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 25 Dec 2026 16:04:58 +0000",
-        "positive": 0.0279,
-        "negative": 0.9344,
-        "neutral": 0.0377,
-        "score": -90.64,
-        "label": "negative"
       },
       {
         "title": "The Year in Gaming 2026: AI Changes the Game",
@@ -223,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 7.55,
-    "inferenceSeconds": 10.89,
-    "peakRssMB": 630.2,
+    "loadSeconds": 6.61,
+    "inferenceSeconds": 2.7,
+    "peakRssMB": 673.7,
     "status": "ok"
   },
   "advisory": true,
