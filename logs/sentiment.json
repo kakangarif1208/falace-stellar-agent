@@ -1,14 +1,10 @@
 {
-  "asOf": "2026-12-29 00:21 WIB",
-  "asOfUtc": "2026-12-28T17:21:38.998581+00:00",
-  "sentiment": "bearish",
-  "score": -35,
-  "summary": "XLM dropped 4.45% in the last 24 hours, indicating short-term bearish momentum amid broader crypto market weakness and profit-taking.",
-  "drivers": [
-    "24-hour price decline",
-    "broader market sell pressure",
-    "profit-taking by short-term holders"
-  ],
+  "asOf": "2026-12-29 01:21 WIB",
+  "asOfUtc": "2026-12-28T18:21:03.815924+00:00",
+  "sentiment": "unavailable",
+  "score": 0,
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
@@ -29,16 +25,36 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1096,
-    "change24hPct": -4.446
+    "xlm": 0.1099,
+    "change24hPct": -5.259
   },
-  "model": "clawrouter/free/nemotron-3.5-lightning",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -9.91,
+    "score": -11.9,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -135,6 +151,17 @@
         "label": "neutral"
       },
       {
+        "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+        "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+        "source": "Decrypt",
+        "pubDate": "Mon, 28 Dec 2026 17:50:47 +0000",
+        "positive": 0.0894,
+        "negative": 0.3701,
+        "neutral": 0.5406,
+        "score": -28.07,
+        "label": "neutral"
+      },
+      {
         "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
         "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
         "source": "Decrypt",
@@ -210,24 +237,13 @@
         "neutral": 0.7293,
         "score": 16.96,
         "label": "neutral"
-      },
-      {
-        "title": "Every AI Tool You Need in 2027",
-        "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-        "source": "Decrypt",
-        "pubDate": "Sat, 26 Dec 2026 15:01:03 +0000",
-        "positive": 0.0527,
-        "negative": 0.0146,
-        "neutral": 0.9327,
-        "score": 3.81,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 7.41,
-    "inferenceSeconds": 4.74,
-    "peakRssMB": 652.9,
+    "loadSeconds": 6.65,
+    "inferenceSeconds": 4.13,
+    "peakRssMB": 650.7,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: all models failed: semua fallback LLM gagal \u2014 clawrouter: <urlopen error [Errno 111] Connection refused>; groq: tidak ada GROQ_API_KEY di env; malibu: tidak ada MALIBU_API_KEY di env"
 }
