@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-28 15:21 WIB",
-  "asOfUtc": "2026-12-28T08:21:04.188236+00:00",
+  "asOf": "2026-12-28 16:20 WIB",
+  "asOfUtc": "2026-12-28T09:20:41.887252+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1105,
-    "change24hPct": -4.741
+    "xlm": 0.1106,
+    "change24hPct": -4.901
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -2.83,
+    "score": -8.4,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "China warns of crypto mining malware targeting AI developers",
+        "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 08:33:45 +0000",
+        "positive": 0.016,
+        "negative": 0.9405,
+        "neutral": 0.0435,
+        "score": -92.46,
+        "label": "negative"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -97,17 +108,6 @@
         "neutral": 0.207,
         "score": 76.66,
         "label": "positive"
-      },
-      {
-        "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
-        "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
-        "positive": 0.0228,
-        "negative": 0.0562,
-        "neutral": 0.9209,
-        "score": -3.34,
-        "label": "neutral"
       },
       {
         "title": "The Year in Gaming 2026: AI Changes the Game",
@@ -198,9 +198,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.59,
-    "inferenceSeconds": 2.33,
-    "peakRssMB": 712.2,
+    "loadSeconds": 6.41,
+    "inferenceSeconds": 2.66,
+    "peakRssMB": 712.4,
     "status": "ok"
   },
   "advisory": true,
