@@ -1,16 +1,41 @@
 {
-  "asOf": "2026-12-28 06:21 WIB",
-  "asOfUtc": "2026-12-27T23:21:01.965588+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-28 07:21 WIB",
+  "asOfUtc": "2026-12-28T00:21:19.580138+00:00",
+  "sentiment": "neutral",
+  "score": -10,
+  "summary": "XLM is trading at $0.1131, down 2.16% in 24 hours, showing mild short-term weakness. The provided headlines are general news sources without specific bullish or bearish catalysts.",
+  "drivers": [
+    "24-hour price decline of 2.16%",
+    "No specific positive or negative news catalysts",
+    "Stellar trading near $0.1131"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    }
+  ],
   "price": {
-    "xlm": 0.1135,
-    "change24hPct": -1.901
+    "xlm": 0.1131,
+    "change24hPct": -2.163
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -2.2,
@@ -198,11 +223,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.69,
-    "inferenceSeconds": 3.27,
-    "peakRssMB": 673.4,
+    "loadSeconds": 7.09,
+    "inferenceSeconds": 4.88,
+    "peakRssMB": 651.4,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: combined OpenRouter budget reached (13+37/45)"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
