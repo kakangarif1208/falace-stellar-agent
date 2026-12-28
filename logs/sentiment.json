@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-28 18:20 WIB",
-  "asOfUtc": "2026-12-28T11:20:44.014766+00:00",
+  "asOf": "2026-12-28 19:20 WIB",
+  "asOfUtc": "2026-12-28T12:20:40.181154+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1106,
-    "change24hPct": -4.573
+    "xlm": 0.1096,
+    "change24hPct": -5.436
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -13.0,
+    "score": -12.85,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,39 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Can crypto self-custody survive the next decade?",
+        "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
+        "positive": 0.07,
+        "negative": 0.0204,
+        "neutral": 0.9096,
+        "score": 4.96,
+        "label": "neutral"
+      },
+      {
+        "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+        "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 11:56:31 +0000",
+        "positive": 0.0229,
+        "negative": 0.0272,
+        "neutral": 0.95,
+        "score": -0.43,
+        "label": "neutral"
+      },
+      {
+        "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+        "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 11:39:47 +0000",
+        "positive": 0.0991,
+        "negative": 0.0144,
+        "neutral": 0.8865,
+        "score": 8.47,
+        "label": "neutral"
+      },
       {
         "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
         "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -77,37 +110,15 @@
         "label": "positive"
       },
       {
-        "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-        "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 03:28:24 +0000",
-        "positive": 0.012,
-        "negative": 0.9621,
-        "neutral": 0.0259,
-        "score": -95.01,
+        "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+        "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+        "source": "Decrypt",
+        "pubDate": "Mon, 28 Dec 2026 12:01:03 +0000",
+        "positive": 0.0196,
+        "negative": 0.9528,
+        "neutral": 0.0275,
+        "score": -93.32,
         "label": "negative"
-      },
-      {
-        "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
-        "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 01:41:23 +0000",
-        "positive": 0.0493,
-        "negative": 0.0273,
-        "neutral": 0.9234,
-        "score": 2.19,
-        "label": "neutral"
-      },
-      {
-        "title": "The $10B question: Where is crypto safe after 2026?",
-        "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
-        "positive": 0.0301,
-        "negative": 0.0583,
-        "neutral": 0.9116,
-        "score": -2.82,
-        "label": "neutral"
       },
       {
         "title": "The Year in Gaming 2026: AI Changes the Game",
@@ -185,22 +196,11 @@
         "neutral": 0.8258,
         "score": 11.99,
         "label": "neutral"
-      },
-      {
-        "title": "The Best AI Large Language Models of 2026",
-        "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-        "source": "Decrypt",
-        "pubDate": "Thu, 24 Dec 2026 18:01:03 +0000",
-        "positive": 0.1405,
-        "negative": 0.0118,
-        "neutral": 0.8477,
-        "score": 12.87,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.67,
-    "inferenceSeconds": 3.95,
-    "peakRssMB": 661.1,
+    "loadSeconds": 6.49,
+    "inferenceSeconds": 2.41,
+    "peakRssMB": 716.2,
     "status": "ok"
   },
   "advisory": true,
