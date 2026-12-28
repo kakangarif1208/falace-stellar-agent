@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-28 13:20 WIB",
-  "asOfUtc": "2026-12-28T06:20:40.462429+00:00",
+  "asOf": "2026-12-28 14:20 WIB",
+  "asOfUtc": "2026-12-28T07:20:44.626815+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1121,
-    "change24hPct": -2.522
+    "xlm": 0.1107,
+    "change24hPct": -4.239
   },
   "model": null,
   "finbert": {
@@ -198,9 +198,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.21,
-    "inferenceSeconds": 2.35,
-    "peakRssMB": 711.9,
+    "loadSeconds": 6.6,
+    "inferenceSeconds": 2.9,
+    "peakRssMB": 671.2,
     "status": "ok"
   },
   "advisory": true,
