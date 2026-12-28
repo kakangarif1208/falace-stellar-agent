@@ -1,16 +1,41 @@
 {
-  "asOf": "2026-12-28 23:21 WIB",
-  "asOfUtc": "2026-12-28T16:21:03.836554+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-28 23:25 WIB",
+  "asOfUtc": "2026-12-28T16:25:44.886978+00:00",
+  "sentiment": "bearish",
+  "score": -40,
+  "summary": "XLM dropped 5.30% in 24h to $0.1090, signaling short-term bearish momentum amid broader market correction.",
+  "drivers": [
+    "24-hour price decline",
+    "market-wide correction",
+    "profit-taking pressure"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    }
+  ],
   "price": {
     "xlm": 0.109,
-    "change24hPct": -5.382
+    "change24hPct": -5.3
   },
-  "model": null,
+  "model": "clawrouter/free/nemotron-3.5-lightning",
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -12.06,
@@ -198,11 +223,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 5.33,
-    "inferenceSeconds": 7.31,
-    "peakRssMB": 703.5,
+    "loadSeconds": 6.07,
+    "inferenceSeconds": 7.97,
+    "peakRssMB": 681.7,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
