@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-28 22:20 WIB",
-  "asOfUtc": "2026-12-28T15:20:47.871226+00:00",
+  "asOf": "2026-12-28 23:21 WIB",
+  "asOfUtc": "2026-12-28T16:21:03.836554+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1097,
-    "change24hPct": -4.609
+    "xlm": 0.109,
+    "change24hPct": -5.382
   },
   "model": null,
   "finbert": {
@@ -198,11 +198,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.55,
-    "inferenceSeconds": 2.36,
-    "peakRssMB": 708.9,
+    "loadSeconds": 5.33,
+    "inferenceSeconds": 7.31,
+    "peakRssMB": 703.5,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: combined OpenRouter budget reached (4+45/45)"
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
