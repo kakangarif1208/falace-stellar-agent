@@ -1,25 +1,20 @@
 {
-  "asOf": "2026-12-29 03:21 WIB",
-  "asOfUtc": "2026-12-28T20:21:07.598439+00:00",
+  "asOf": "2026-12-29 04:21 WIB",
+  "asOfUtc": "2026-12-28T21:21:10.510289+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [
     {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -27,14 +22,19 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
       "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
@@ -42,26 +42,48 @@
       "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
     "xlm": 0.1105,
-    "change24hPct": -3.997
+    "change24hPct": -3.325
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -20.79,
-    "label": "bearish",
+    "score": -5.43,
+    "label": "neutral",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+        "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 21:14:45 +0000",
+        "positive": 0.0551,
+        "negative": 0.7593,
+        "neutral": 0.1856,
+        "score": -70.42,
+        "label": "negative"
+      },
+      {
+        "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+        "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 20:56:12 +0000",
+        "positive": 0.8324,
+        "negative": 0.011,
+        "neutral": 0.1565,
+        "score": 82.14,
+        "label": "positive"
+      },
       {
         "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
         "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -129,26 +151,15 @@
         "label": "neutral"
       },
       {
-        "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-        "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 13:02:24 +0000",
-        "positive": 0.0461,
-        "negative": 0.0245,
-        "neutral": 0.9295,
-        "score": 2.16,
-        "label": "neutral"
-      },
-      {
-        "title": "eCash warns Cashtab breach may have exposed users\u2019 seed phrases",
-        "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 12:16:09 +0000",
-        "positive": 0.0115,
-        "negative": 0.9596,
-        "neutral": 0.0289,
-        "score": -94.81,
-        "label": "negative"
+        "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+        "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+        "source": "Decrypt",
+        "pubDate": "Mon, 28 Dec 2026 20:29:52 +0000",
+        "positive": 0.5499,
+        "negative": 0.0132,
+        "neutral": 0.4369,
+        "score": 53.67,
+        "label": "positive"
       },
       {
         "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
@@ -226,22 +237,11 @@
         "neutral": 0.9134,
         "score": -2.66,
         "label": "neutral"
-      },
-      {
-        "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-        "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-        "source": "Decrypt",
-        "pubDate": "Sun, 27 Dec 2026 15:01:03 +0000",
-        "positive": 0.0138,
-        "negative": 0.8916,
-        "neutral": 0.0946,
-        "score": -87.77,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 6.98,
-    "inferenceSeconds": 8.2,
-    "peakRssMB": 642.9,
+    "loadSeconds": 6.95,
+    "inferenceSeconds": 3.77,
+    "peakRssMB": 660.6,
     "status": "ok"
   },
   "advisory": true,
