@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-28 12:20 WIB",
-  "asOfUtc": "2026-12-28T05:20:43.950951+00:00",
+  "asOf": "2026-12-28 13:20 WIB",
+  "asOfUtc": "2026-12-28T06:20:40.462429+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1116,
-    "change24hPct": -2.787
+    "xlm": 0.1121,
+    "change24hPct": -2.522
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -0.32,
+    "score": -2.83,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 06:00:00 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
         "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,17 +107,6 @@
         "negative": 0.0562,
         "neutral": 0.9209,
         "score": -3.34,
-        "label": "neutral"
-      },
-      {
-        "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
-        "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-        "positive": 0.4518,
-        "negative": 0.0737,
-        "neutral": 0.4745,
-        "score": 37.8,
         "label": "neutral"
       },
       {
@@ -198,9 +198,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.53,
-    "inferenceSeconds": 3.34,
-    "peakRssMB": 688.9,
+    "loadSeconds": 6.21,
+    "inferenceSeconds": 2.35,
+    "peakRssMB": 711.9,
     "status": "ok"
   },
   "advisory": true,
