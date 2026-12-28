@@ -1,19 +1,24 @@
 {
-  "asOf": "2026-12-28 23:25 WIB",
-  "asOfUtc": "2026-12-28T16:25:44.886978+00:00",
+  "asOf": "2026-12-29 00:21 WIB",
+  "asOfUtc": "2026-12-28T17:21:38.998581+00:00",
   "sentiment": "bearish",
-  "score": -40,
-  "summary": "XLM dropped 5.30% in 24h to $0.1090, signaling short-term bearish momentum amid broader market correction.",
+  "score": -35,
+  "summary": "XLM dropped 4.45% in the last 24 hours, indicating short-term bearish momentum amid broader crypto market weakness and profit-taking.",
   "drivers": [
     "24-hour price decline",
-    "market-wide correction",
-    "profit-taking pressure"
+    "broader market sell pressure",
+    "profit-taking by short-term holders"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -24,21 +29,16 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     }
   ],
   "price": {
-    "xlm": 0.109,
-    "change24hPct": -5.3
+    "xlm": 0.1096,
+    "change24hPct": -4.446
   },
   "model": "clawrouter/free/nemotron-3.5-lightning",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -12.06,
+    "score": -9.91,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 16:43:29 +0000",
+        "positive": 0.1123,
+        "negative": 0.6782,
+        "neutral": 0.2095,
+        "score": -56.58,
+        "label": "negative"
+      },
       {
         "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
         "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -124,15 +135,26 @@
         "label": "neutral"
       },
       {
-        "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-        "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 11:39:47 +0000",
-        "positive": 0.0991,
-        "negative": 0.0144,
-        "neutral": 0.8865,
-        "score": 8.47,
+        "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+        "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+        "source": "Decrypt",
+        "pubDate": "Mon, 28 Dec 2026 16:58:01 +0000",
+        "positive": 0.2896,
+        "negative": 0.2346,
+        "neutral": 0.4758,
+        "score": 5.5,
         "label": "neutral"
+      },
+      {
+        "title": "Michael Saylor\u2019s Strategy Raises $300 Million, Buys Zero Bitcoin",
+        "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+        "source": "Decrypt",
+        "pubDate": "Mon, 28 Dec 2026 16:22:15 +0000",
+        "positive": 0.7192,
+        "negative": 0.0089,
+        "neutral": 0.2719,
+        "score": 71.03,
+        "label": "positive"
       },
       {
         "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
@@ -199,33 +221,11 @@
         "neutral": 0.9327,
         "score": 3.81,
         "label": "neutral"
-      },
-      {
-        "title": "The 10 Most-Hyped Crypto Projects of 2026",
-        "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-        "source": "Decrypt",
-        "pubDate": "Fri, 25 Dec 2026 18:01:02 +0000",
-        "positive": 0.0618,
-        "negative": 0.0204,
-        "neutral": 0.9178,
-        "score": 4.14,
-        "label": "neutral"
-      },
-      {
-        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-        "source": "Decrypt",
-        "pubDate": "Fri, 25 Dec 2026 16:01:04 +0000",
-        "positive": 0.0201,
-        "negative": 0.2898,
-        "neutral": 0.6901,
-        "score": -26.97,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.07,
-    "inferenceSeconds": 7.97,
-    "peakRssMB": 681.7,
+    "loadSeconds": 7.41,
+    "inferenceSeconds": 4.74,
+    "peakRssMB": 652.9,
     "status": "ok"
   },
   "advisory": true,
