@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29 02:21 WIB",
-  "asOfUtc": "2026-12-28T19:21:03.565427+00:00",
+  "asOf": "2026-12-29 03:21 WIB",
+  "asOfUtc": "2026-12-28T20:21:07.598439+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -10,11 +10,6 @@
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
       "title": "Latest news on Stellar | Cointelegraph",
@@ -27,19 +22,24 @@
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     },
     {
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
@@ -48,20 +48,42 @@
     }
   ],
   "price": {
-    "xlm": 0.1098,
-    "change24hPct": -4.688
+    "xlm": 0.1105,
+    "change24hPct": -3.997
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -14.56,
-    "label": "neutral",
+    "score": -20.79,
+    "label": "bearish",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+        "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 19:40:06 +0000",
+        "positive": 0.0285,
+        "negative": 0.0825,
+        "neutral": 0.889,
+        "score": -5.41,
+        "label": "neutral"
+      },
+      {
+        "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+        "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 19:17:10 +0000",
+        "positive": 0.0392,
+        "negative": 0.9374,
+        "neutral": 0.0234,
+        "score": -89.83,
+        "label": "negative"
+      },
       {
         "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
         "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -127,28 +149,6 @@
         "neutral": 0.0289,
         "score": -94.81,
         "label": "negative"
-      },
-      {
-        "title": "Can crypto self-custody survive the next decade?",
-        "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
-        "positive": 0.07,
-        "negative": 0.0204,
-        "neutral": 0.9096,
-        "score": 4.96,
-        "label": "neutral"
-      },
-      {
-        "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-        "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 11:56:31 +0000",
-        "positive": 0.0229,
-        "negative": 0.0272,
-        "neutral": 0.95,
-        "score": -0.43,
-        "label": "neutral"
       },
       {
         "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
@@ -239,9 +239,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 7.38,
-    "inferenceSeconds": 2.83,
-    "peakRssMB": 651.6,
+    "loadSeconds": 6.98,
+    "inferenceSeconds": 8.2,
+    "peakRssMB": 642.9,
     "status": "ok"
   },
   "advisory": true,
