@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-28 21:20 WIB",
-  "asOfUtc": "2026-12-28T14:20:51.580795+00:00",
+  "asOf": "2026-12-28 22:20 WIB",
+  "asOfUtc": "2026-12-28T15:20:47.871226+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1098,
-    "change24hPct": -4.77
+    "xlm": 0.1097,
+    "change24hPct": -4.609
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -12.37,
+    "score": -12.06,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+        "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 14:17:03 +0000",
+        "positive": 0.1794,
+        "negative": 0.0172,
+        "neutral": 0.8034,
+        "score": 16.22,
+        "label": "neutral"
+      },
       {
         "title": "Vietnam grants first crypto exchange license to SCEX",
         "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,14 +110,14 @@
         "label": "neutral"
       },
       {
-        "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-        "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 10:36:35 +0000",
-        "positive": 0.051,
-        "negative": 0.0267,
-        "neutral": 0.9223,
-        "score": 2.42,
+        "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+        "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+        "source": "Decrypt",
+        "pubDate": "Mon, 28 Dec 2026 15:01:03 +0000",
+        "positive": 0.064,
+        "negative": 0.0314,
+        "neutral": 0.9047,
+        "score": 3.26,
         "label": "neutral"
       },
       {
@@ -185,22 +196,11 @@
         "neutral": 0.6901,
         "score": -26.97,
         "label": "neutral"
-      },
-      {
-        "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
-        "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-        "source": "Decrypt",
-        "pubDate": "Fri, 25 Dec 2026 14:01:03 +0000",
-        "positive": 0.1471,
-        "negative": 0.0272,
-        "neutral": 0.8258,
-        "score": 11.99,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.58,
-    "inferenceSeconds": 2.6,
-    "peakRssMB": 716.5,
+    "loadSeconds": 6.55,
+    "inferenceSeconds": 2.36,
+    "peakRssMB": 708.9,
     "status": "ok"
   },
   "advisory": true,
