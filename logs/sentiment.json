@@ -1,26 +1,48 @@
 {
-  "asOf": "2026-12-28 20:20 WIB",
-  "asOfUtc": "2026-12-28T13:20:55.910912+00:00",
+  "asOf": "2026-12-28 21:20 WIB",
+  "asOfUtc": "2026-12-28T14:20:51.580795+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1104,
-    "change24hPct": -4.581
+    "xlm": 0.1098,
+    "change24hPct": -4.77
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -21.08,
-    "label": "bearish",
+    "score": -12.37,
+    "label": "neutral",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Vietnam grants first crypto exchange license to SCEX",
+        "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 13:48:41 +0000",
+        "positive": 0.5632,
+        "negative": 0.0089,
+        "neutral": 0.4279,
+        "score": 55.42,
+        "label": "positive"
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 13:30:05 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
         "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -86,28 +108,6 @@
         "neutral": 0.9223,
         "score": 2.42,
         "label": "neutral"
-      },
-      {
-        "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-        "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 10:02:14 +0000",
-        "positive": 0.1213,
-        "negative": 0.0597,
-        "neutral": 0.819,
-        "score": 6.15,
-        "label": "neutral"
-      },
-      {
-        "title": "China warns of crypto mining malware targeting AI developers",
-        "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 08:33:45 +0000",
-        "positive": 0.016,
-        "negative": 0.9405,
-        "neutral": 0.0435,
-        "score": -92.46,
-        "label": "negative"
       },
       {
         "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
@@ -198,9 +198,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.76,
-    "inferenceSeconds": 2.61,
-    "peakRssMB": 711.5,
+    "loadSeconds": 6.58,
+    "inferenceSeconds": 2.6,
+    "peakRssMB": 716.5,
     "status": "ok"
   },
   "advisory": true,
