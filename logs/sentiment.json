@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-28 11:21 WIB",
-  "asOfUtc": "2026-12-28T04:21:06.279372+00:00",
+  "asOf": "2026-12-28 12:20 WIB",
+  "asOfUtc": "2026-12-28T05:20:43.950951+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1114,
-    "change24hPct": -3.299
+    "xlm": 0.1116,
+    "change24hPct": -2.787
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -3.04,
+    "score": -0.32,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
+        "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Mon, 28 Dec 2026 04:50:19 +0000",
+        "positive": 0.5488,
+        "negative": 0.1343,
+        "neutral": 0.3168,
+        "score": 41.45,
+        "label": "positive"
+      },
       {
         "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
         "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,17 +107,6 @@
         "negative": 0.0737,
         "neutral": 0.4745,
         "score": 37.8,
-        "label": "neutral"
-      },
-      {
-        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 25 Dec 2026 21:50:46 +0000",
-        "positive": 0.0349,
-        "negative": 0.0561,
-        "neutral": 0.9091,
-        "score": -2.12,
         "label": "neutral"
       },
       {
@@ -198,9 +198,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 7.14,
-    "inferenceSeconds": 7.71,
-    "peakRssMB": 632.1,
+    "loadSeconds": 6.53,
+    "inferenceSeconds": 3.34,
+    "peakRssMB": 688.9,
     "status": "ok"
   },
   "advisory": true,
