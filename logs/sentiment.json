@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29 01:21 WIB",
-  "asOfUtc": "2026-12-28T18:21:03.815924+00:00",
+  "asOf": "2026-12-29 02:21 WIB",
+  "asOfUtc": "2026-12-28T19:21:03.565427+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -12,14 +12,14 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
       "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Press releases - Stellar",
@@ -37,24 +37,24 @@
       "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     },
     {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
-    "xlm": 0.1099,
-    "change24hPct": -5.259
+    "xlm": 0.1098,
+    "change24hPct": -4.688
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -11.9,
+    "score": -14.56,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -151,6 +151,17 @@
         "label": "neutral"
       },
       {
+        "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+        "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+        "source": "Decrypt",
+        "pubDate": "Mon, 28 Dec 2026 18:56:30 +0000",
+        "positive": 0.0222,
+        "negative": 0.2774,
+        "neutral": 0.7004,
+        "score": -25.52,
+        "label": "neutral"
+      },
+      {
         "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
         "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
         "source": "Decrypt",
@@ -226,22 +237,11 @@
         "neutral": 0.0946,
         "score": -87.77,
         "label": "negative"
-      },
-      {
-        "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-        "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-        "source": "Decrypt",
-        "pubDate": "Sat, 26 Dec 2026 17:01:03 +0000",
-        "positive": 0.2201,
-        "negative": 0.0506,
-        "neutral": 0.7293,
-        "score": 16.96,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.65,
-    "inferenceSeconds": 4.13,
-    "peakRssMB": 650.7,
+    "loadSeconds": 7.38,
+    "inferenceSeconds": 2.83,
+    "peakRssMB": 651.6,
     "status": "ok"
   },
   "advisory": true,
