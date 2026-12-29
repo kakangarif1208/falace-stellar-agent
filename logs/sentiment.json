@@ -1,26 +1,78 @@
 {
-  "asOf": "2026-12-30 00:20 WIB",
-  "asOfUtc": "2026-12-29T17:20:49.821912+00:00",
+  "asOf": "2026-12-30 01:20 WIB",
+  "asOfUtc": "2026-12-29T18:20:46.956728+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
-  "headlines": [],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    }
+  ],
   "price": {
-    "xlm": 0.1102,
-    "change24hPct": 0.547
+    "xlm": 0.1091,
+    "change24hPct": -0.818
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -9.08,
-    "label": "neutral",
+    "score": -15.94,
+    "label": "bearish",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+        "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 17:41:49 +0000",
+        "positive": 0.007,
+        "negative": 0.9583,
+        "neutral": 0.0347,
+        "score": -95.14,
+        "label": "negative"
+      },
       {
         "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
         "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,14 +151,14 @@
         "label": "negative"
       },
       {
-        "title": "Crypto\u2019s biggest market winners and losers of 2026",
-        "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-        "positive": 0.0346,
-        "negative": 0.2601,
-        "neutral": 0.7053,
-        "score": -22.55,
+        "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+        "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+        "source": "Decrypt",
+        "pubDate": "Tue, 29 Dec 2026 17:30:20 +0000",
+        "positive": 0.0215,
+        "negative": 0.3377,
+        "neutral": 0.6408,
+        "score": -31.62,
         "label": "neutral"
       },
       {
@@ -185,24 +237,13 @@
         "neutral": 0.5406,
         "score": -28.07,
         "label": "neutral"
-      },
-      {
-        "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-        "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-        "source": "Decrypt",
-        "pubDate": "Mon, 28 Dec 2026 16:58:01 +0000",
-        "positive": 0.2896,
-        "negative": 0.2346,
-        "neutral": 0.4758,
-        "score": 5.5,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.41,
-    "inferenceSeconds": 2.62,
-    "peakRssMB": 713.8,
+    "loadSeconds": 6.62,
+    "inferenceSeconds": 2.53,
+    "peakRssMB": 708.9,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: all models failed: semua fallback LLM gagal \u2014 clawrouter: <urlopen error [Errno 111] Connection refused>; groq: tidak ada GROQ_API_KEY di env; malibu: tidak ada MALIBU_API_KEY di env"
 }
