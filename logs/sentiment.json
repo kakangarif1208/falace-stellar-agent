@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29 13:20 WIB",
-  "asOfUtc": "2026-12-29T06:20:45.177066+00:00",
+  "asOf": "2026-12-29 14:20 WIB",
+  "asOfUtc": "2026-12-29T07:20:47.482065+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -17,14 +17,14 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -32,9 +32,9 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
       "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
@@ -49,12 +49,12 @@
   ],
   "price": {
     "xlm": 0.1114,
-    "change24hPct": -0.624
+    "change24hPct": 0.723
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -10.16,
+    "score": -9.91,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -63,14 +63,14 @@
     ],
     "perHeadline": [
       {
-        "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+        "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
         "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "pubDate": "Tue, 29 Dec 2026 04:57:30 +0000",
-        "positive": 0.0286,
-        "negative": 0.0582,
-        "neutral": 0.9132,
-        "score": -2.97,
+        "positive": 0.0364,
+        "negative": 0.0254,
+        "neutral": 0.9381,
+        "score": 1.1,
         "label": "neutral"
       },
       {
@@ -239,9 +239,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.28,
-    "inferenceSeconds": 4.91,
-    "peakRssMB": 708.8,
+    "loadSeconds": 6.42,
+    "inferenceSeconds": 2.46,
+    "peakRssMB": 708.5,
     "status": "ok"
   },
   "advisory": true,
