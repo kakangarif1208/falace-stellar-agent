@@ -1,40 +1,40 @@
 {
-  "asOf": "2026-12-29 11:21 WIB",
-  "asOfUtc": "2026-12-29T04:21:04.563035+00:00",
+  "asOf": "2026-12-29 12:21 WIB",
+  "asOfUtc": "2026-12-29T05:21:02.713252+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     }
   ],
   "price": {
     "xlm": 0.112,
-    "change24hPct": 0.539
+    "change24hPct": 0.269
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -8.96,
+    "score": -10.16,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -42,6 +42,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+        "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 04:57:30 +0000",
+        "positive": 0.0286,
+        "negative": 0.0582,
+        "neutral": 0.9132,
+        "score": -2.97,
+        "label": "neutral"
+      },
       {
         "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
         "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -118,17 +129,6 @@
         "neutral": 0.2095,
         "score": -56.58,
         "label": "negative"
-      },
-      {
-        "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-        "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 14:17:03 +0000",
-        "positive": 0.1794,
-        "negative": 0.0172,
-        "neutral": 0.8034,
-        "score": 16.22,
-        "label": "neutral"
       },
       {
         "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -219,9 +219,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.81,
-    "inferenceSeconds": 2.62,
-    "peakRssMB": 668.9,
+    "loadSeconds": 6.6,
+    "inferenceSeconds": 6.37,
+    "peakRssMB": 651.2,
     "status": "ok"
   },
   "advisory": true,
