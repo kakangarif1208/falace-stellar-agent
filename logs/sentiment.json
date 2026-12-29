@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29 14:20 WIB",
-  "asOfUtc": "2026-12-29T07:20:47.482065+00:00",
+  "asOf": "2026-12-29 15:20 WIB",
+  "asOfUtc": "2026-12-29T08:20:47.821438+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -25,31 +25,11 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1114,
-    "change24hPct": 0.723
+    "xlm": 0.1104,
+    "change24hPct": -0.09
   },
   "model": null,
   "finbert": {
@@ -239,9 +219,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.42,
-    "inferenceSeconds": 2.46,
-    "peakRssMB": 708.5,
+    "loadSeconds": 6.53,
+    "inferenceSeconds": 2.8,
+    "peakRssMB": 717.1,
     "status": "ok"
   },
   "advisory": true,
