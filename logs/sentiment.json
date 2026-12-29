@@ -1,60 +1,19 @@
 {
-  "asOf": "2026-12-29 19:21 WIB",
-  "asOfUtc": "2026-12-29T12:21:06.477414+00:00",
+  "asOf": "2026-12-29 20:21 WIB",
+  "asOfUtc": "2026-12-29T13:21:21.738963+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    }
-  ],
+  "headlines": [],
   "price": {
-    "xlm": 0.1092,
-    "change24hPct": -0.546
+    "xlm": 0.1098,
+    "change24hPct": -0.543
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 8.36,
+    "score": 4.98,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -62,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers",
+        "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 12:51:46 +0000",
+        "positive": 0.2048,
+        "negative": 0.0113,
+        "neutral": 0.7839,
+        "score": 19.35,
+        "label": "neutral"
+      },
       {
         "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
         "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -138,17 +108,6 @@
         "neutral": 0.9381,
         "score": 1.1,
         "label": "neutral"
-      },
-      {
-        "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-        "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 00:20:45 +0000",
-        "positive": 0.7426,
-        "negative": 0.0081,
-        "neutral": 0.2493,
-        "score": 73.44,
-        "label": "positive"
       },
       {
         "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
@@ -239,11 +198,11 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.97,
-    "inferenceSeconds": 4.08,
-    "peakRssMB": 652.7,
+    "loadSeconds": 6.91,
+    "inferenceSeconds": 2.56,
+    "peakRssMB": 671.4,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: all models failed: semua fallback LLM gagal \u2014 clawrouter: <urlopen error [Errno 111] Connection refused>; groq: tidak ada GROQ_API_KEY di env; malibu: tidak ada MALIBU_API_KEY di env"
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
