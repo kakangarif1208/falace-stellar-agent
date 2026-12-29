@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-29 23:20 WIB",
-  "asOfUtc": "2026-12-29T16:20:47.217819+00:00",
+  "asOf": "2026-12-30 00:20 WIB",
+  "asOfUtc": "2026-12-29T17:20:49.821912+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1094,
-    "change24hPct": 0.367
+    "xlm": 0.1102,
+    "change24hPct": 0.547
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -0.48,
+    "score": -9.08,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+        "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 16:52:31 +0000",
+        "positive": 0.1161,
+        "negative": 0.8418,
+        "neutral": 0.0421,
+        "score": -72.57,
+        "label": "negative"
+      },
       {
         "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
         "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,14 +110,14 @@
         "label": "neutral"
       },
       {
-        "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-        "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 10:35:56 +0000",
-        "positive": 0.0379,
-        "negative": 0.0936,
-        "neutral": 0.8684,
-        "score": -5.57,
+        "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+        "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+        "source": "Decrypt",
+        "pubDate": "Tue, 29 Dec 2026 16:34:37 +0000",
+        "positive": 0.0588,
+        "negative": 0.0536,
+        "neutral": 0.8875,
+        "score": 0.52,
         "label": "neutral"
       },
       {
@@ -185,22 +196,11 @@
         "neutral": 0.4758,
         "score": 5.5,
         "label": "neutral"
-      },
-      {
-        "title": "Michael Saylor\u2019s Strategy Raises $300 Million, Buys Zero Bitcoin",
-        "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-        "source": "Decrypt",
-        "pubDate": "Mon, 28 Dec 2026 16:22:15 +0000",
-        "positive": 0.7192,
-        "negative": 0.0089,
-        "neutral": 0.2719,
-        "score": 71.03,
-        "label": "positive"
       }
     ],
-    "loadSeconds": 6.56,
-    "inferenceSeconds": 2.44,
-    "peakRssMB": 711.0,
+    "loadSeconds": 6.41,
+    "inferenceSeconds": 2.62,
+    "peakRssMB": 713.8,
     "status": "ok"
   },
   "advisory": true,
