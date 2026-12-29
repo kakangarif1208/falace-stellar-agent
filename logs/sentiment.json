@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30 04:21 WIB",
-  "asOfUtc": "2026-12-29T21:21:02.986063+00:00",
+  "asOf": "2026-12-30 05:21 WIB",
+  "asOfUtc": "2026-12-29T22:21:06.353086+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -25,16 +25,36 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1094,
-    "change24hPct": -1.085
+    "xlm": 0.1101,
+    "change24hPct": -0.181
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -22.9,
+    "score": -38.26,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -42,6 +62,50 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+        "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 22:12:43 +0000",
+        "positive": 0.0183,
+        "negative": 0.9685,
+        "neutral": 0.0132,
+        "score": -95.02,
+        "label": "negative"
+      },
+      {
+        "title": "Polygon\u2019s $1T stablecoin year follows shift toward payments",
+        "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 22:09:54 +0000",
+        "positive": 0.6088,
+        "negative": 0.025,
+        "neutral": 0.3662,
+        "score": 58.39,
+        "label": "positive"
+      },
+      {
+        "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+        "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 21:59:45 +0000",
+        "positive": 0.0076,
+        "negative": 0.961,
+        "neutral": 0.0314,
+        "score": -95.34,
+        "label": "negative"
+      },
+      {
+        "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+        "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 21:25:13 +0000",
+        "positive": 0.0115,
+        "negative": 0.9087,
+        "neutral": 0.0798,
+        "score": -89.72,
+        "label": "negative"
+      },
       {
         "title": "Ethereum to pause attester slashing amid AI security concerns",
         "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -87,47 +151,14 @@
         "label": "negative"
       },
       {
-        "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
-        "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 15:00:00 +0000",
-        "positive": 0.0624,
-        "negative": 0.0242,
-        "neutral": 0.9134,
-        "score": 3.81,
-        "label": "neutral"
-      },
-      {
-        "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-        "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 13:46:45 +0000",
-        "positive": 0.1095,
-        "negative": 0.0086,
-        "neutral": 0.8819,
-        "score": 10.09,
-        "label": "neutral"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 13:28:28 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
-      },
-      {
-        "title": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers",
-        "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 12:51:46 +0000",
-        "positive": 0.2048,
-        "negative": 0.0113,
-        "neutral": 0.7839,
-        "score": 19.35,
+        "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+        "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+        "source": "Decrypt",
+        "pubDate": "Tue, 29 Dec 2026 21:36:03 +0000",
+        "positive": 0.0556,
+        "negative": 0.0288,
+        "neutral": 0.9156,
+        "score": 2.68,
         "label": "neutral"
       },
       {
@@ -206,22 +237,11 @@
         "neutral": 0.6831,
         "score": 27.53,
         "label": "neutral"
-      },
-      {
-        "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-        "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-        "source": "Decrypt",
-        "pubDate": "Tue, 29 Dec 2026 12:01:04 +0000",
-        "positive": 0.0256,
-        "negative": 0.0664,
-        "neutral": 0.908,
-        "score": -4.07,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 7.3,
-    "inferenceSeconds": 3.06,
-    "peakRssMB": 668.0,
+    "loadSeconds": 6.83,
+    "inferenceSeconds": 9.34,
+    "peakRssMB": 635.2,
     "status": "ok"
   },
   "advisory": true,
