@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-29 06:39 WIB",
-  "asOfUtc": "2026-12-28T23:39:31.877811+00:00",
+  "asOf": "2026-12-29 07:42 WIB",
+  "asOfUtc": "2026-12-29T00:42:26.296205+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1115,
-    "change24hPct": -1.327
+    "xlm": 0.1112,
+    "change24hPct": -1.331
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -10.09,
+    "score": -8.96,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+        "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 00:20:45 +0000",
+        "positive": 0.7426,
+        "negative": 0.0081,
+        "neutral": 0.2493,
+        "score": 73.44,
+        "label": "positive"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -97,17 +108,6 @@
         "neutral": 0.8034,
         "score": 16.22,
         "label": "neutral"
-      },
-      {
-        "title": "Vietnam grants first crypto exchange license to SCEX",
-        "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 13:48:41 +0000",
-        "positive": 0.5632,
-        "negative": 0.0089,
-        "neutral": 0.4279,
-        "score": 55.42,
-        "label": "positive"
       },
       {
         "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -198,9 +198,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 7.55,
-    "inferenceSeconds": 3.46,
-    "peakRssMB": 663.5,
+    "loadSeconds": 7.19,
+    "inferenceSeconds": 4.3,
+    "peakRssMB": 678.9,
     "status": "ok"
   },
   "advisory": true,
