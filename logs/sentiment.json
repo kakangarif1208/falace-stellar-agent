@@ -1,67 +1,37 @@
 {
-  "asOf": "2026-12-30 01:20 WIB",
-  "asOfUtc": "2026-12-29T18:20:46.956728+00:00",
+  "asOf": "2026-12-30 02:20 WIB",
+  "asOfUtc": "2026-12-29T19:20:46.007811+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
-    }
-  ],
+  "headlines": [],
   "price": {
     "xlm": 0.1091,
-    "change24hPct": -0.818
+    "change24hPct": -0.638
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -15.94,
-    "label": "bearish",
+    "score": -12.15,
+    "label": "neutral",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+        "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 19:07:10 +0000",
+        "positive": 0.0191,
+        "negative": 0.674,
+        "neutral": 0.3069,
+        "score": -65.49,
+        "label": "negative"
+      },
       {
         "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
         "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -140,15 +110,26 @@
         "label": "neutral"
       },
       {
-        "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
-        "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 11:00:20 +0000",
-        "positive": 0.2174,
-        "negative": 0.7657,
-        "neutral": 0.017,
-        "score": -54.83,
-        "label": "negative"
+        "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+        "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+        "source": "Decrypt",
+        "pubDate": "Tue, 29 Dec 2026 19:16:03 +0000",
+        "positive": 0.203,
+        "negative": 0.0105,
+        "neutral": 0.7865,
+        "score": 19.24,
+        "label": "neutral"
+      },
+      {
+        "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+        "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+        "source": "Decrypt",
+        "pubDate": "Tue, 29 Dec 2026 18:31:02 +0000",
+        "positive": 0.0284,
+        "negative": 0.044,
+        "neutral": 0.9276,
+        "score": -1.56,
+        "label": "neutral"
       },
       {
         "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
@@ -215,35 +196,13 @@
         "neutral": 0.4369,
         "score": 53.67,
         "label": "positive"
-      },
-      {
-        "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-        "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-        "source": "Decrypt",
-        "pubDate": "Mon, 28 Dec 2026 18:56:30 +0000",
-        "positive": 0.0222,
-        "negative": 0.2774,
-        "neutral": 0.7004,
-        "score": -25.52,
-        "label": "neutral"
-      },
-      {
-        "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-        "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-        "source": "Decrypt",
-        "pubDate": "Mon, 28 Dec 2026 17:50:47 +0000",
-        "positive": 0.0894,
-        "negative": 0.3701,
-        "neutral": 0.5406,
-        "score": -28.07,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.62,
-    "inferenceSeconds": 2.53,
-    "peakRssMB": 708.9,
+    "loadSeconds": 6.31,
+    "inferenceSeconds": 2.6,
+    "peakRssMB": 713.3,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: all models failed: semua fallback LLM gagal \u2014 clawrouter: <urlopen error [Errno 111] Connection refused>; groq: tidak ada GROQ_API_KEY di env; malibu: tidak ada MALIBU_API_KEY di env"
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
