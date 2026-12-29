@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29 15:20 WIB",
-  "asOfUtc": "2026-12-29T08:20:47.821438+00:00",
+  "asOf": "2026-12-29 16:20 WIB",
+  "asOfUtc": "2026-12-29T09:20:47.692510+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -25,16 +25,36 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1104,
-    "change24hPct": -0.09
+    "xlm": 0.1108,
+    "change24hPct": 0.271
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -9.91,
+    "score": -0.79,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -42,6 +62,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+        "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 08:29:09 +0000",
+        "positive": 0.9334,
+        "negative": 0.0403,
+        "neutral": 0.0263,
+        "score": 89.3,
+        "label": "positive"
+      },
       {
         "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
         "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -117,17 +148,6 @@
         "negative": 0.9374,
         "neutral": 0.0234,
         "score": -89.83,
-        "label": "negative"
-      },
-      {
-        "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 16:43:29 +0000",
-        "positive": 0.1123,
-        "negative": 0.6782,
-        "neutral": 0.2095,
-        "score": -56.58,
         "label": "negative"
       },
       {
@@ -219,9 +239,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.53,
-    "inferenceSeconds": 2.8,
-    "peakRssMB": 717.1,
+    "loadSeconds": 6.52,
+    "inferenceSeconds": 4.19,
+    "peakRssMB": 666.2,
     "status": "ok"
   },
   "advisory": true,
