@@ -1,30 +1,30 @@
 {
-  "asOf": "2026-12-29 16:20 WIB",
-  "asOfUtc": "2026-12-29T09:20:47.692510+00:00",
+  "asOf": "2026-12-29 17:20 WIB",
+  "asOfUtc": "2026-12-29T10:20:59.569392+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [
     {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar News Today | XLM News by CFGI",
+      "url": "https://cfgi.io/stellar-news/",
+      "snippet": "Stellar news today: CFGI's monthly and quarterly XLM sentiment reports and CFGI's own articles, beside its live Fear and Greed score."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -48,13 +48,13 @@
     }
   ],
   "price": {
-    "xlm": 0.1108,
-    "change24hPct": 0.271
+    "xlm": 0.1101,
+    "change24hPct": -0.452
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -0.79,
+    "score": 5.36,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -62,6 +62,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Lido plans January governance vote for post-quantum staking transition",
+        "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 09:42:18 +0000",
+        "positive": 0.0997,
+        "negative": 0.0139,
+        "neutral": 0.8864,
+        "score": 8.58,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
         "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -138,17 +149,6 @@
         "neutral": 0.889,
         "score": -5.41,
         "label": "neutral"
-      },
-      {
-        "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-        "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 19:17:10 +0000",
-        "positive": 0.0392,
-        "negative": 0.9374,
-        "neutral": 0.0234,
-        "score": -89.83,
-        "label": "negative"
       },
       {
         "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -239,9 +239,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.52,
-    "inferenceSeconds": 4.19,
-    "peakRssMB": 666.2,
+    "loadSeconds": 6.27,
+    "inferenceSeconds": 4.42,
+    "peakRssMB": 712.6,
     "status": "ok"
   },
   "advisory": true,
