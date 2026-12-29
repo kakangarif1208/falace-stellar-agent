@@ -1,25 +1,15 @@
 {
-  "asOf": "2026-12-29 17:20 WIB",
-  "asOfUtc": "2026-12-29T10:20:59.569392+00:00",
+  "asOf": "2026-12-29 18:21 WIB",
+  "asOfUtc": "2026-12-29T11:21:12.637256+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar News Today | XLM News by CFGI",
-      "url": "https://cfgi.io/stellar-news/",
-      "snippet": "Stellar news today: CFGI's monthly and quarterly XLM sentiment reports and CFGI's own articles, beside its live Fear and Greed score."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -27,34 +17,24 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     }
   ],
   "price": {
-    "xlm": 0.1101,
-    "change24hPct": -0.452
+    "xlm": 0.1093,
+    "change24hPct": -1.175
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 5.36,
+    "score": -0.22,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -62,6 +42,39 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
+        "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 11:00:20 +0000",
+        "positive": 0.2174,
+        "negative": 0.7657,
+        "neutral": 0.017,
+        "score": -54.83,
+        "label": "negative"
+      },
+      {
+        "title": "Crypto\u2019s biggest market winners and losers of 2026",
+        "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+        "positive": 0.0346,
+        "negative": 0.2601,
+        "neutral": 0.7053,
+        "score": -22.55,
+        "label": "neutral"
+      },
+      {
+        "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+        "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 10:35:56 +0000",
+        "positive": 0.0379,
+        "negative": 0.0936,
+        "neutral": 0.8684,
+        "score": -5.57,
+        "label": "neutral"
+      },
       {
         "title": "Lido plans January governance vote for post-quantum staking transition",
         "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -115,39 +128,6 @@
         "negative": 0.0565,
         "neutral": 0.9104,
         "score": -2.33,
-        "label": "neutral"
-      },
-      {
-        "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-        "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 21:14:45 +0000",
-        "positive": 0.0551,
-        "negative": 0.7593,
-        "neutral": 0.1856,
-        "score": -70.42,
-        "label": "negative"
-      },
-      {
-        "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-        "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 20:56:12 +0000",
-        "positive": 0.8324,
-        "negative": 0.011,
-        "neutral": 0.1565,
-        "score": 82.14,
-        "label": "positive"
-      },
-      {
-        "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-        "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 19:40:06 +0000",
-        "positive": 0.0285,
-        "negative": 0.0825,
-        "neutral": 0.889,
-        "score": -5.41,
         "label": "neutral"
       },
       {
@@ -239,9 +219,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.27,
-    "inferenceSeconds": 4.42,
-    "peakRssMB": 712.6,
+    "loadSeconds": 7.52,
+    "inferenceSeconds": 3.57,
+    "peakRssMB": 657.7,
     "status": "ok"
   },
   "advisory": true,
