@@ -1,20 +1,61 @@
 {
-  "asOf": "2026-12-30 02:20 WIB",
-  "asOfUtc": "2026-12-29T19:20:46.007811+00:00",
+  "asOf": "2026-12-30 03:21 WIB",
+  "asOfUtc": "2026-12-29T20:21:07.155214+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
-  "headlines": [],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    }
+  ],
   "price": {
-    "xlm": 0.1091,
-    "change24hPct": -0.638
+    "xlm": 0.1092,
+    "change24hPct": -1.087
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -12.15,
-    "label": "neutral",
+    "score": -18.97,
+    "label": "bearish",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
@@ -110,6 +151,17 @@
         "label": "neutral"
       },
       {
+        "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+        "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+        "source": "Decrypt",
+        "pubDate": "Tue, 29 Dec 2026 20:08:10 +0000",
+        "positive": 0.1015,
+        "negative": 0.6569,
+        "neutral": 0.2416,
+        "score": -55.54,
+        "label": "negative"
+      },
+      {
         "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
         "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
         "source": "Decrypt",
@@ -185,24 +237,13 @@
         "neutral": 0.1868,
         "score": -77.22,
         "label": "negative"
-      },
-      {
-        "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-        "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-        "source": "Decrypt",
-        "pubDate": "Mon, 28 Dec 2026 20:29:52 +0000",
-        "positive": 0.5499,
-        "negative": 0.0132,
-        "neutral": 0.4369,
-        "score": 53.67,
-        "label": "positive"
       }
     ],
-    "loadSeconds": 6.31,
-    "inferenceSeconds": 2.6,
-    "peakRssMB": 713.3,
+    "loadSeconds": 8.01,
+    "inferenceSeconds": 5.46,
+    "peakRssMB": 669.5,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: all models failed: semua fallback LLM gagal \u2014 clawrouter: <urlopen error [Errno 111] Connection refused>; groq: tidak ada GROQ_API_KEY di env; malibu: tidak ada MALIBU_API_KEY di env"
 }
