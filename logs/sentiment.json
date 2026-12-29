@@ -1,35 +1,14 @@
 {
-  "asOf": "2026-12-29 22:20 WIB",
-  "asOfUtc": "2026-12-29T15:20:46.201072+00:00",
+  "asOf": "2026-12-29 23:20 WIB",
+  "asOfUtc": "2026-12-29T16:20:47.217819+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
-  "headlines": [
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    }
-  ],
+  "headlines": [],
   "price": {
     "xlm": 0.1094,
-    "change24hPct": -0.273
+    "change24hPct": 0.367
   },
   "model": null,
   "finbert": {
@@ -219,11 +198,11 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.82,
-    "inferenceSeconds": 3.79,
-    "peakRssMB": 701.8,
+    "loadSeconds": 6.56,
+    "inferenceSeconds": 2.44,
+    "peakRssMB": 711.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: all models failed: semua fallback LLM gagal \u2014 clawrouter: <urlopen error [Errno 111] Connection refused>; groq: tidak ada GROQ_API_KEY di env; malibu: tidak ada MALIBU_API_KEY di env"
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
