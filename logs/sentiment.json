@@ -1,19 +1,40 @@
 {
-  "asOf": "2026-12-29 20:21 WIB",
-  "asOfUtc": "2026-12-29T13:21:21.738963+00:00",
+  "asOf": "2026-12-29 21:21 WIB",
+  "asOfUtc": "2026-12-29T14:21:12.836656+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
-  "headlines": [],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    }
+  ],
   "price": {
-    "xlm": 0.1098,
-    "change24hPct": -0.543
+    "xlm": 0.1092,
+    "change24hPct": -0.456
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 4.98,
+    "score": -0.19,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +42,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+        "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 13:46:45 +0000",
+        "positive": 0.1095,
+        "negative": 0.0086,
+        "neutral": 0.8819,
+        "score": 10.09,
+        "label": "neutral"
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 13:28:28 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers",
         "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -85,28 +128,6 @@
         "negative": 0.0139,
         "neutral": 0.8864,
         "score": 8.58,
-        "label": "neutral"
-      },
-      {
-        "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-        "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 08:29:09 +0000",
-        "positive": 0.9334,
-        "negative": 0.0403,
-        "neutral": 0.0263,
-        "score": 89.3,
-        "label": "positive"
-      },
-      {
-        "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-        "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 04:57:30 +0000",
-        "positive": 0.0364,
-        "negative": 0.0254,
-        "neutral": 0.9381,
-        "score": 1.1,
         "label": "neutral"
       },
       {
@@ -198,11 +219,11 @@
         "label": "positive"
       }
     ],
-    "loadSeconds": 6.91,
-    "inferenceSeconds": 2.56,
-    "peakRssMB": 671.4,
+    "loadSeconds": 8.15,
+    "inferenceSeconds": 6.85,
+    "peakRssMB": 659.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: all models failed: semua fallback LLM gagal \u2014 clawrouter: <urlopen error [Errno 111] Connection refused>; groq: tidak ada GROQ_API_KEY di env; malibu: tidak ada MALIBU_API_KEY di env"
 }
