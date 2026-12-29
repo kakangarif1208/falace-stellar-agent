@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29 18:21 WIB",
-  "asOfUtc": "2026-12-29T11:21:12.637256+00:00",
+  "asOf": "2026-12-29 19:21 WIB",
+  "asOfUtc": "2026-12-29T12:21:06.477414+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -12,11 +12,6 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
@@ -25,16 +20,41 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1093,
-    "change24hPct": -1.175
+    "xlm": 0.1092,
+    "change24hPct": -0.546
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -0.22,
+    "score": 8.36,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -42,6 +62,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+        "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 12:11:54 +0000",
+        "positive": 0.2323,
+        "negative": 0.018,
+        "neutral": 0.7497,
+        "score": 21.43,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
         "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -120,14 +151,25 @@
         "label": "positive"
       },
       {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Mon, 28 Dec 2026 21:59:07 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
+        "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+        "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+        "source": "Decrypt",
+        "pubDate": "Tue, 29 Dec 2026 12:01:46 +0000",
+        "positive": 0.2961,
+        "negative": 0.0208,
+        "neutral": 0.6831,
+        "score": 27.53,
+        "label": "neutral"
+      },
+      {
+        "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+        "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+        "source": "Decrypt",
+        "pubDate": "Tue, 29 Dec 2026 12:01:04 +0000",
+        "positive": 0.0256,
+        "negative": 0.0664,
+        "neutral": 0.908,
+        "score": -4.07,
         "label": "neutral"
       },
       {
@@ -195,33 +237,11 @@
         "neutral": 0.2719,
         "score": 71.03,
         "label": "positive"
-      },
-      {
-        "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
-        "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
-        "source": "Decrypt",
-        "pubDate": "Mon, 28 Dec 2026 15:01:03 +0000",
-        "positive": 0.064,
-        "negative": 0.0314,
-        "neutral": 0.9047,
-        "score": 3.26,
-        "label": "neutral"
-      },
-      {
-        "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-        "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
-        "source": "Decrypt",
-        "pubDate": "Mon, 28 Dec 2026 12:01:03 +0000",
-        "positive": 0.0196,
-        "negative": 0.9528,
-        "neutral": 0.0275,
-        "score": -93.32,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 7.52,
-    "inferenceSeconds": 3.57,
-    "peakRssMB": 657.7,
+    "loadSeconds": 6.97,
+    "inferenceSeconds": 4.08,
+    "peakRssMB": 652.7,
     "status": "ok"
   },
   "advisory": true,
