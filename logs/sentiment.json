@@ -1,24 +1,19 @@
 {
-  "asOf": "2026-12-30 20:21 WIB",
-  "asOfUtc": "2026-12-30T13:21:22.865413+00:00",
+  "asOf": "2026-12-30 21:21 WIB",
+  "asOfUtc": "2026-12-30T14:21:18.379236+00:00",
   "sentiment": "neutral",
-  "score": 0,
-  "summary": "XLM is trading nearly flat with only a slight intraday gain, and the provided headlines are generic news links without concrete bullish or bearish catalysts.",
+  "score": 5,
+  "summary": "Stellar is trading at $0.1107, up 1.47% over 24 hours, showing slight positive momentum. However, no specific news catalysts were provided to support a stronger directional bias.",
   "drivers": [
-    "Price change minimal (+0.09% in 24h)",
-    "Headlines are generic news aggregation links",
-    "No clear fundamental or sentiment triggers provided"
+    "+1.47% 24-hour price increase",
+    "No negative headlines reported",
+    "Limited specific market-moving news"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Press releases - Stellar",
@@ -29,16 +24,41 @@
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
       "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
-    "xlm": 0.1099,
-    "change24hPct": 0.091
+    "xlm": 0.1107,
+    "change24hPct": 1.467
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -12.47,
+    "score": -4.16,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +66,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+        "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 13:48:57 +0000",
+        "positive": 0.4177,
+        "negative": 0.0076,
+        "neutral": 0.5747,
+        "score": 41.02,
+        "label": "neutral"
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 13:20:30 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
         "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -110,28 +152,6 @@
         "negative": 0.9219,
         "neutral": 0.0636,
         "score": -90.74,
-        "label": "negative"
-      },
-      {
-        "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-        "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 08:09:35 +0000",
-        "positive": 0.0239,
-        "negative": 0.0686,
-        "neutral": 0.9076,
-        "score": -4.47,
-        "label": "neutral"
-      },
-      {
-        "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu",
-        "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 07:44:17 +0000",
-        "positive": 0.0215,
-        "negative": 0.9189,
-        "neutral": 0.0597,
-        "score": -89.74,
         "label": "negative"
       },
       {
@@ -223,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 7.3,
-    "inferenceSeconds": 7.96,
-    "peakRssMB": 636.6,
+    "loadSeconds": 6.74,
+    "inferenceSeconds": 2.94,
+    "peakRssMB": 648.3,
     "status": "ok"
   },
   "advisory": true,
