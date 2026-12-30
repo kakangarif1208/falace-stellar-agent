@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-31 00:20 WIB",
-  "asOfUtc": "2026-12-30T17:20:55.079393+00:00",
+  "asOf": "2026-12-31 01:20 WIB",
+  "asOfUtc": "2026-12-30T18:20:51.505161+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1079,
-    "change24hPct": -1.998
+    "xlm": 0.1067,
+    "change24hPct": -2.2
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -3.97,
+    "score": -9.67,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -110,6 +110,17 @@
         "label": "positive"
       },
       {
+        "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
+        "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+        "source": "Decrypt",
+        "pubDate": "Wed, 30 Dec 2026 17:46:32 +0000",
+        "positive": 0.014,
+        "negative": 0.9407,
+        "neutral": 0.0453,
+        "score": -92.67,
+        "label": "negative"
+      },
+      {
         "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
         "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
         "source": "Decrypt",
@@ -185,22 +196,11 @@
         "neutral": 0.7865,
         "score": 19.24,
         "label": "neutral"
-      },
-      {
-        "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
-        "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
-        "source": "Decrypt",
-        "pubDate": "Tue, 29 Dec 2026 18:31:02 +0000",
-        "positive": 0.0284,
-        "negative": 0.044,
-        "neutral": 0.9276,
-        "score": -1.56,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.65,
-    "inferenceSeconds": 2.48,
-    "peakRssMB": 683.6,
+    "loadSeconds": 6.63,
+    "inferenceSeconds": 2.57,
+    "peakRssMB": 715.4,
     "status": "ok"
   },
   "advisory": true,
