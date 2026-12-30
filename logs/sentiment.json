@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30 21:21 WIB",
-  "asOfUtc": "2026-12-30T14:21:18.379236+00:00",
+  "asOf": "2026-12-30 22:21 WIB",
+  "asOfUtc": "2026-12-30T15:21:31.836884+00:00",
   "sentiment": "neutral",
-  "score": 5,
-  "summary": "Stellar is trading at $0.1107, up 1.47% over 24 hours, showing slight positive momentum. However, no specific news catalysts were provided to support a stronger directional bias.",
+  "score": 0,
+  "summary": "No clear bullish or bearish signals are present; XLM is trading near $0.1093 with a negligible 24h decline, and the available headlines are generic source links rather than specific market-moving news.",
   "drivers": [
-    "+1.47% 24-hour price increase",
-    "No negative headlines reported",
-    "Limited specific market-moving news"
+    "Price change is minimal (-0.09% in 24h)",
+    "Headlines are generic source links without specific market-moving news",
+    "No clear crypto market trend indicated"
   ],
   "headlines": [
     {
@@ -41,19 +41,19 @@
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
       "url": "https://www.bloomberg.com/latest/crypto",
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1107,
-    "change24hPct": 1.467
+    "xlm": 0.1093,
+    "change24hPct": -0.091
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.74,
-    "inferenceSeconds": 2.94,
-    "peakRssMB": 648.3,
+    "loadSeconds": 6.59,
+    "inferenceSeconds": 9.99,
+    "peakRssMB": 639.3,
     "status": "ok"
   },
   "advisory": true,
