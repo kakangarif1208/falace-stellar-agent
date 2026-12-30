@@ -1,10 +1,14 @@
 {
-  "asOf": "2026-12-30 06:21 WIB",
-  "asOfUtc": "2026-12-29T23:21:08.247840+00:00",
-  "sentiment": "unavailable",
+  "asOf": "2026-12-30 07:21 WIB",
+  "asOfUtc": "2026-12-30T00:21:15.894660+00:00",
+  "sentiment": "neutral",
   "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
+  "summary": "XLM is trading slightly lower on the day, while the provided headlines are generic aggregation links with no clear bullish or bearish catalyst.",
+  "drivers": [
+    "XLM down 0.18% in 24h",
+    "Headlines are generic news links without specific events",
+    "No clear crypto market trend signal"
+  ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
@@ -32,14 +36,14 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
       "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
       "url": "https://www.forbes.com/digital-assets/news/",
       "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
       "title": "Crypto Market News Today - CoinMarketCap",
@@ -48,10 +52,10 @@
     }
   ],
   "price": {
-    "xlm": 0.1099,
-    "change24hPct": -0.902
+    "xlm": 0.1106,
+    "change24hPct": -0.181
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -33.61,
@@ -239,11 +243,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.48,
-    "inferenceSeconds": 11.01,
-    "peakRssMB": 634.6,
+    "loadSeconds": 6.71,
+    "inferenceSeconds": 2.82,
+    "peakRssMB": 658.6,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: all models failed: semua fallback LLM gagal \u2014 clawrouter: <urlopen error [Errno 111] Connection refused>; groq: tidak ada GROQ_API_KEY di env; malibu: tidak ada MALIBU_API_KEY di env"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
