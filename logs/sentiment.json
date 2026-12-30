@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30 05:21 WIB",
-  "asOfUtc": "2026-12-29T22:21:06.353086+00:00",
+  "asOf": "2026-12-30 06:21 WIB",
+  "asOfUtc": "2026-12-29T23:21:08.247840+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
@@ -37,9 +37,9 @@
       "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
       "title": "Crypto Market News Today - CoinMarketCap",
@@ -48,13 +48,13 @@
     }
   ],
   "price": {
-    "xlm": 0.1101,
-    "change24hPct": -0.181
+    "xlm": 0.1099,
+    "change24hPct": -0.902
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -38.26,
+    "score": -33.61,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -62,6 +62,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "21Shares to shutter 9 US crypto ETFs in January",
+        "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 23:02:40 +0000",
+        "positive": 0.0135,
+        "negative": 0.9234,
+        "neutral": 0.063,
+        "score": -90.99,
+        "label": "negative"
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Tue, 29 Dec 2026 22:19:46 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
         "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -126,28 +148,6 @@
         "negative": 0.674,
         "neutral": 0.3069,
         "score": -65.49,
-        "label": "negative"
-      },
-      {
-        "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-        "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 17:41:49 +0000",
-        "positive": 0.007,
-        "negative": 0.9583,
-        "neutral": 0.0347,
-        "score": -95.14,
-        "label": "negative"
-      },
-      {
-        "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-        "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 16:52:31 +0000",
-        "positive": 0.1161,
-        "negative": 0.8418,
-        "neutral": 0.0421,
-        "score": -72.57,
         "label": "negative"
       },
       {
@@ -239,9 +239,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.83,
-    "inferenceSeconds": 9.34,
-    "peakRssMB": 635.2,
+    "loadSeconds": 6.48,
+    "inferenceSeconds": 11.01,
+    "peakRssMB": 634.6,
     "status": "ok"
   },
   "advisory": true,
