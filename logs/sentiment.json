@@ -1,64 +1,19 @@
 {
-  "asOf": "2026-12-30 22:21 WIB",
-  "asOfUtc": "2026-12-30T15:21:31.836884+00:00",
-  "sentiment": "neutral",
+  "asOf": "2026-12-30 23:21 WIB",
+  "asOfUtc": "2026-12-30T16:21:07.798610+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "No clear bullish or bearish signals are present; XLM is trading near $0.1093 with a negligible 24h decline, and the available headlines are generic source links rather than specific market-moving news.",
-  "drivers": [
-    "Price change is minimal (-0.09% in 24h)",
-    "Headlines are generic source links without specific market-moving news",
-    "No clear crypto market trend indicated"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1093,
-    "change24hPct": -0.091
+    "xlm": 0.1087,
+    "change24hPct": -0.64
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -4.16,
+    "score": 1.53,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
+        "positive": 0.334,
+        "negative": 0.3303,
+        "neutral": 0.3357,
+        "score": 0.37,
+        "label": "neutral"
+      },
       {
         "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
         "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +108,6 @@
         "neutral": 0.5572,
         "score": 26.44,
         "label": "neutral"
-      },
-      {
-        "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-        "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 10:01:06 +0000",
-        "positive": 0.0145,
-        "negative": 0.9219,
-        "neutral": 0.0636,
-        "score": -90.74,
-        "label": "negative"
       },
       {
         "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
@@ -243,11 +198,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.59,
-    "inferenceSeconds": 9.99,
-    "peakRssMB": 639.3,
+    "loadSeconds": 6.65,
+    "inferenceSeconds": 4.11,
+    "peakRssMB": 680.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
