@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30 18:20 WIB",
-  "asOfUtc": "2026-12-30T11:20:52.840144+00:00",
-  "sentiment": "bullish",
-  "score": 10,
-  "summary": "Stellar (XLM) is up 0.64% over the last 24 hours and recent reports emphasize its future outlook, emerging trends, and market position. Positive coverage from Crypto.com, Cointelegraph, and Reuters underscores confidence in continued growth.",
+  "asOf": "2026-12-30 19:21 WIB",
+  "asOfUtc": "2026-12-30T12:21:17.793797+00:00",
+  "sentiment": "neutral",
+  "score": 5,
+  "summary": "XLM is trading slightly higher on the day, but the available headlines are generic and do not reveal a clear directional catalyst.",
   "drivers": [
-    "XLM price increased by 0.64% in the past 24 hours.",
-    "Headlines highlight Stellar\u2019s future outlook, trends, and market insights.",
-    "Multiple reputable sources report optimistic developments for Stellar."
+    "Slight intraday price increase",
+    "Generic latest-news aggregation links",
+    "No specific bullish or bearish catalyst identified"
   ],
   "headlines": [
     {
@@ -21,51 +21,42 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     }
   ],
   "price": {
-    "xlm": 0.11,
-    "change24hPct": 0.64
+    "xlm": 0.1098,
+    "change24hPct": 0.642
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -17.21,
-    "label": "bearish",
+    "score": -12.7,
+    "label": "neutral",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+        "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 11:44:23 +0000",
+        "positive": 0.1289,
+        "negative": 0.0184,
+        "neutral": 0.8527,
+        "score": 11.05,
+        "label": "neutral"
+      },
       {
         "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
         "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +132,6 @@
         "negative": 0.9564,
         "neutral": 0.0284,
         "score": -94.12,
-        "label": "negative"
-      },
-      {
-        "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
-        "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 01:54:18 +0000",
-        "positive": 0.0258,
-        "negative": 0.6368,
-        "neutral": 0.3374,
-        "score": -61.1,
         "label": "negative"
       },
       {
@@ -243,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.08,
-    "inferenceSeconds": 2.64,
-    "peakRssMB": 703.3,
+    "loadSeconds": 6.23,
+    "inferenceSeconds": 2.59,
+    "peakRssMB": 713.4,
     "status": "ok"
   },
   "advisory": true,
