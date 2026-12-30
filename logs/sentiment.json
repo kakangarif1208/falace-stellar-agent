@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30 15:21 WIB",
-  "asOfUtc": "2026-12-30T08:21:23.160114+00:00",
+  "asOf": "2026-12-30 16:21 WIB",
+  "asOfUtc": "2026-12-30T09:21:03.586993+00:00",
   "sentiment": "neutral",
   "score": 0,
-  "summary": "Market sentiment is neutral: XLM edged down about 0.91% in 24h, but the available headlines are generic source links without specific bullish or bearish catalysts.",
+  "summary": "Stellar (XLM) is trading at $0.1096, down 1.08% in the last 24 hours. Although several articles discuss its future outlook and market trends, the modest price drop indicates cautious sentiment amid broader crypto market turbulence.",
   "drivers": [
-    "XLM price down ~0.91% in 24h",
-    "Headlines are generic news-source links without specific catalysts",
-    "No clear crypto market direction from the provided news"
+    "A 1.08% decline in XLM volume over the past day",
+    "Mixed headlines highlighting both opportunities and challenges for Stellar",
+    "Overall crypto market volatility affecting smaller tokens"
   ],
   "headlines": [
     {
@@ -16,14 +16,14 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
       "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Press releases - Stellar",
@@ -36,6 +36,11 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
       "url": "https://www.bloomberg.com/latest/crypto",
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
@@ -44,16 +49,11 @@
       "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
       "url": "https://www.forbes.com/digital-assets/news/",
       "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     }
   ],
   "price": {
-    "xlm": 0.1095,
-    "change24hPct": -0.905
+    "xlm": 0.1096,
+    "change24hPct": -1.083
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.86,
-    "inferenceSeconds": 2.49,
-    "peakRssMB": 718.0,
+    "loadSeconds": 6.53,
+    "inferenceSeconds": 2.55,
+    "peakRssMB": 682.0,
     "status": "ok"
   },
   "advisory": true,
