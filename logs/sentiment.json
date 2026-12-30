@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30 07:21 WIB",
-  "asOfUtc": "2026-12-30T00:21:15.894660+00:00",
-  "sentiment": "neutral",
-  "score": 0,
-  "summary": "XLM is trading slightly lower on the day, while the provided headlines are generic aggregation links with no clear bullish or bearish catalyst.",
+  "asOf": "2026-12-30 08:21 WIB",
+  "asOfUtc": "2026-12-30T01:21:25.266089+00:00",
+  "sentiment": "bearish",
+  "score": -15,
+  "summary": "XLM is down 1.70% at $0.1098, and the provided headlines offer no specific positive catalysts, indicating mild downward pressure.",
   "drivers": [
-    "XLM down 0.18% in 24h",
-    "Headlines are generic news links without specific events",
-    "No clear crypto market trend signal"
+    "24h price decline of 1.70%",
+    "No specific positive news drivers provided",
+    "General crypto market caution"
   ],
   "headlines": [
     {
@@ -36,14 +36,14 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
       "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
       "url": "https://www.forbes.com/digital-assets/news/",
       "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
       "title": "Crypto Market News Today - CoinMarketCap",
@@ -52,8 +52,8 @@
     }
   ],
   "price": {
-    "xlm": 0.1106,
-    "change24hPct": -0.181
+    "xlm": 0.1098,
+    "change24hPct": -1.701
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.71,
-    "inferenceSeconds": 2.82,
-    "peakRssMB": 658.6,
+    "loadSeconds": 6.94,
+    "inferenceSeconds": 11.91,
+    "peakRssMB": 644.8,
     "status": "ok"
   },
   "advisory": true,
