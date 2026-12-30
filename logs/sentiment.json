@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-31 04:22 WIB",
-  "asOfUtc": "2026-12-30T21:22:14.508723+00:00",
+  "asOf": "2026-12-31 05:21 WIB",
+  "asOfUtc": "2026-12-30T22:21:25.515404+00:00",
   "sentiment": "neutral",
   "score": 0,
-  "summary": "XLM is down 2.74% in 24h, but recent headlines are generic and do not indicate a clear bullish or bearish trend.",
+  "summary": "Stellar (XLM) experiences a modest 1.45% pullback today but maintains optimism about its cross\u2011border payment platform and upcoming upgrades.",
   "drivers": [
-    "XLM down 2.74% in 24h",
-    "Headlines are generic source links",
-    "No specific news catalysts"
+    "24h price drop of -1.45% to $0.1085",
+    "Absence of severe negative headlines across major crypto news sites",
+    "Official press releases highlighting new features and partnerships"
   ],
   "headlines": [
     {
@@ -36,29 +36,29 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
       "url": "https://www.reuters.com/markets/cryptocurrency/",
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
     }
   ],
   "price": {
-    "xlm": 0.1064,
-    "change24hPct": -2.742
+    "xlm": 0.1085,
+    "change24hPct": -1.453
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -14.99,
+    "score": -14.41,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+        "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 22:11:27 +0000",
+        "positive": 0.0301,
+        "negative": 0.1861,
+        "neutral": 0.7837,
+        "score": -15.6,
+        "label": "neutral"
+      },
+      {
+        "title": "Fed officials float larger rate hikes as inflation progress stalls",
+        "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 21:46:13 +0000",
+        "positive": 0.7068,
+        "negative": 0.0721,
+        "neutral": 0.2211,
+        "score": 63.47,
+        "label": "positive"
+      },
       {
         "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
         "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -130,28 +152,6 @@
         "negative": 0.3303,
         "neutral": 0.3357,
         "score": 0.37,
-        "label": "neutral"
-      },
-      {
-        "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-        "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 13:48:57 +0000",
-        "positive": 0.4177,
-        "negative": 0.0076,
-        "neutral": 0.5747,
-        "score": 41.02,
-        "label": "neutral"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 13:20:30 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
         "label": "neutral"
       },
       {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.63,
-    "inferenceSeconds": 3.17,
-    "peakRssMB": 670.5,
+    "loadSeconds": 6.97,
+    "inferenceSeconds": 8.75,
+    "peakRssMB": 638.7,
     "status": "ok"
   },
   "advisory": true,
