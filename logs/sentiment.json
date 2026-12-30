@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30 08:21 WIB",
-  "asOfUtc": "2026-12-30T01:21:25.266089+00:00",
-  "sentiment": "bearish",
-  "score": -15,
-  "summary": "XLM is down 1.70% at $0.1098, and the provided headlines offer no specific positive catalysts, indicating mild downward pressure.",
+  "asOf": "2026-12-30 09:21 WIB",
+  "asOfUtc": "2026-12-30T02:21:16.985251+00:00",
+  "sentiment": "neutral",
+  "score": -10,
+  "summary": "XLM is down 1.6% in 24 hours with no major news catalysts; price action reflects typical range-bound trading amid mixed macro signals.",
   "drivers": [
-    "24h price decline of 1.70%",
-    "No specific positive news drivers provided",
-    "General crypto market caution"
+    "Modest 24h price decline",
+    "Absence of positive fundamental headlines",
+    "Broader crypto market consolidation"
   ],
   "headlines": [
     {
@@ -16,14 +16,14 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
       "title": "Press releases - Stellar",
@@ -46,19 +46,19 @@
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Cryptocurrency Market Today: News, Prices, Ideas \u2014 TradingView",
+      "url": "https://www.tradingview.com/markets/cryptocurrencies/",
+      "snippet": "Get a crypto market overview: Bitcoin and altcoin prices, latest news, coin market cap, charts, and much more."
     }
   ],
   "price": {
-    "xlm": 0.1098,
-    "change24hPct": -1.701
+    "xlm": 0.1094,
+    "change24hPct": -1.619
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -33.61,
+    "score": -33.34,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
+        "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 01:54:18 +0000",
+        "positive": 0.0258,
+        "negative": 0.6368,
+        "neutral": 0.3374,
+        "score": -61.1,
+        "label": "negative"
+      },
       {
         "title": "21Shares to shutter 9 US crypto ETFs in January",
         "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +152,6 @@
         "negative": 0.7807,
         "neutral": 0.1966,
         "score": -75.8,
-        "label": "negative"
-      },
-      {
-        "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-        "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 19:07:10 +0000",
-        "positive": 0.0191,
-        "negative": 0.674,
-        "neutral": 0.3069,
-        "score": -65.49,
         "label": "negative"
       },
       {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.94,
-    "inferenceSeconds": 11.91,
-    "peakRssMB": 644.8,
+    "loadSeconds": 7.12,
+    "inferenceSeconds": 5.27,
+    "peakRssMB": 651.1,
     "status": "ok"
   },
   "advisory": true,
