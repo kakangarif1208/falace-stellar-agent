@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-30 23:21 WIB",
-  "asOfUtc": "2026-12-30T16:21:07.798610+00:00",
+  "asOf": "2026-12-31 00:20 WIB",
+  "asOfUtc": "2026-12-30T17:20:55.079393+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1087,
-    "change24hPct": -0.64
+    "xlm": 0.1079,
+    "change24hPct": -1.998
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": 1.53,
+    "score": -3.97,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+        "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 16:21:32 +0000",
+        "positive": 0.0648,
+        "negative": 0.017,
+        "neutral": 0.9182,
+        "score": 4.79,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
         "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,15 +110,26 @@
         "label": "positive"
       },
       {
-        "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-        "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 10:25:56 +0000",
-        "positive": 0.3536,
-        "negative": 0.0892,
-        "neutral": 0.5572,
-        "score": 26.44,
+        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+        "source": "Decrypt",
+        "pubDate": "Wed, 30 Dec 2026 17:01:02 +0000",
+        "positive": 0.0208,
+        "negative": 0.0697,
+        "neutral": 0.9095,
+        "score": -4.89,
         "label": "neutral"
+      },
+      {
+        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+        "source": "Decrypt",
+        "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
+        "positive": 0.0123,
+        "negative": 0.9387,
+        "neutral": 0.0489,
+        "score": -92.64,
+        "label": "negative"
       },
       {
         "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
@@ -174,33 +196,11 @@
         "neutral": 0.9276,
         "score": -1.56,
         "label": "neutral"
-      },
-      {
-        "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-        "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-        "source": "Decrypt",
-        "pubDate": "Tue, 29 Dec 2026 17:30:20 +0000",
-        "positive": 0.0215,
-        "negative": 0.3377,
-        "neutral": 0.6408,
-        "score": -31.62,
-        "label": "neutral"
-      },
-      {
-        "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-        "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-        "source": "Decrypt",
-        "pubDate": "Tue, 29 Dec 2026 16:34:37 +0000",
-        "positive": 0.0588,
-        "negative": 0.0536,
-        "neutral": 0.8875,
-        "score": 0.52,
-        "label": "neutral"
       }
     ],
     "loadSeconds": 6.65,
-    "inferenceSeconds": 4.11,
-    "peakRssMB": 680.0,
+    "inferenceSeconds": 2.48,
+    "peakRssMB": 683.6,
     "status": "ok"
   },
   "advisory": true,
