@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30 17:20 WIB",
-  "asOfUtc": "2026-12-30T10:20:51.912115+00:00",
-  "sentiment": "neutral",
-  "score": -15,
-  "summary": "Stellar (XLM) is trading slightly lower with a modest 0.91% drop, and the recent headlines provide no clear bullish catalyst, leading to a neutral outlook.",
+  "asOf": "2026-12-30 18:20 WIB",
+  "asOfUtc": "2026-12-30T11:20:52.840144+00:00",
+  "sentiment": "bullish",
+  "score": 10,
+  "summary": "Stellar (XLM) is up 0.64% over the last 24 hours and recent reports emphasize its future outlook, emerging trends, and market position. Positive coverage from Crypto.com, Cointelegraph, and Reuters underscores confidence in continued growth.",
   "drivers": [
-    "Minor 0.91% price decline in the last 24 hours",
-    "Generic news headlines without specific positive developments",
-    "Overall cautious market conditions affecting XLM"
+    "XLM price increased by 0.64% in the past 24 hours.",
+    "Headlines highlight Stellar\u2019s future outlook, trends, and market insights.",
+    "Multiple reputable sources report optimistic developments for Stellar."
   ],
   "headlines": [
     {
@@ -29,16 +29,36 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
     }
   ],
   "price": {
-    "xlm": 0.1092,
-    "change24hPct": -0.907
+    "xlm": 0.11,
+    "change24hPct": 0.64
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -38.13,
+    "score": -17.21,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -46,6 +66,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+        "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+        "positive": 0.8186,
+        "negative": 0.0074,
+        "neutral": 0.174,
+        "score": 81.11,
+        "label": "positive"
+      },
+      {
+        "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+        "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 10:25:56 +0000",
+        "positive": 0.3536,
+        "negative": 0.0892,
+        "neutral": 0.5572,
+        "score": 26.44,
+        "label": "neutral"
+      },
       {
         "title": "Bittensor stops producing blocks amid suspected crypto exploit",
         "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -113,26 +155,15 @@
         "label": "negative"
       },
       {
-        "title": "21Shares to shutter 9 US crypto ETFs in January",
-        "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 23:02:40 +0000",
-        "positive": 0.0135,
-        "negative": 0.9234,
-        "neutral": 0.063,
-        "score": -90.99,
-        "label": "negative"
-      },
-      {
-        "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-        "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 22:12:43 +0000",
-        "positive": 0.0183,
-        "negative": 0.9685,
-        "neutral": 0.0132,
-        "score": -95.02,
-        "label": "negative"
+        "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+        "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+        "source": "Decrypt",
+        "pubDate": "Wed, 30 Dec 2026 11:01:03 +0000",
+        "positive": 0.707,
+        "negative": 0.0207,
+        "neutral": 0.2723,
+        "score": 68.63,
+        "label": "positive"
       },
       {
         "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
@@ -210,22 +241,11 @@
         "neutral": 0.8875,
         "score": 0.52,
         "label": "neutral"
-      },
-      {
-        "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-        "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-        "source": "Decrypt",
-        "pubDate": "Tue, 29 Dec 2026 12:01:46 +0000",
-        "positive": 0.2961,
-        "negative": 0.0208,
-        "neutral": 0.6831,
-        "score": 27.53,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.48,
-    "inferenceSeconds": 2.54,
-    "peakRssMB": 719.5,
+    "loadSeconds": 6.08,
+    "inferenceSeconds": 2.64,
+    "peakRssMB": 703.3,
     "status": "ok"
   },
   "advisory": true,
