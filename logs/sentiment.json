@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30 10:21 WIB",
-  "asOfUtc": "2026-12-30T03:21:27.039458+00:00",
-  "sentiment": "neutral",
-  "score": 0,
-  "summary": "Stellar (XLM) experienced a slight 2.5% drop in the last 24 hours after positive market analyses and future-outlook reports, yet analysts maintain cautious optimism about its cross\u2011border payment and stablecoin initiatives.",
+  "asOf": "2026-12-30 11:21 WIB",
+  "asOfUtc": "2026-12-30T04:21:18.684584+00:00",
+  "sentiment": "bearish",
+  "score": -30,
+  "summary": "XLM declined 2.68% in the last 24 hours with no major positive catalysts evident from the generic news feeds.",
   "drivers": [
-    "Positive articles highlighting Stellar's future outlook and market trends",
-    "A brief 24\u2011hour price decline of 2.5% indicating short\u2011term volatility",
-    "Widespread coverage across major crypto news outlets and official press releases"
+    "24h price drop of 2.68%",
+    "absence of specific bullish headlines",
+    "broad crypto market caution"
   ],
   "headlines": [
     {
@@ -21,24 +21,44 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
-    "xlm": 0.1092,
-    "change24hPct": -2.5
+    "xlm": 0.1089,
+    "change24hPct": -2.681
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -33.34,
+    "score": -34.48,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -46,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+        "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 03:58:16 +0000",
+        "positive": 0.0152,
+        "negative": 0.9564,
+        "neutral": 0.0284,
+        "score": -94.12,
+        "label": "negative"
+      },
       {
         "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
         "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -121,17 +152,6 @@
         "negative": 0.9087,
         "neutral": 0.0798,
         "score": -89.72,
-        "label": "negative"
-      },
-      {
-        "title": "Ethereum to pause attester slashing amid AI security concerns",
-        "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 20:35:54 +0000",
-        "positive": 0.0227,
-        "negative": 0.7807,
-        "neutral": 0.1966,
-        "score": -75.8,
         "label": "negative"
       },
       {
@@ -223,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.53,
-    "inferenceSeconds": 3.34,
-    "peakRssMB": 651.3,
+    "loadSeconds": 8.23,
+    "inferenceSeconds": 4.83,
+    "peakRssMB": 696.6,
     "status": "ok"
   },
   "advisory": true,
