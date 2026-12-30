@@ -1,26 +1,73 @@
 {
-  "asOf": "2026-12-31 01:20 WIB",
-  "asOfUtc": "2026-12-30T18:20:51.505161+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-31 02:21 WIB",
+  "asOfUtc": "2026-12-30T19:21:11.496699+00:00",
+  "sentiment": "neutral",
+  "score": -10,
+  "summary": "XLM trades at $0.1066, down 2.29% over 24 hours, indicating mild selling pressure absent clear fundamental drivers from the cited news sources.",
+  "drivers": [
+    "2.29% 24-hour price decline",
+    "No specific bullish or bearish news catalysts",
+    "General market uncertainty"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    }
+  ],
   "price": {
-    "xlm": 0.1067,
-    "change24hPct": -2.2
+    "xlm": 0.1066,
+    "change24hPct": -2.291
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -9.67,
-    "label": "neutral",
+    "score": -21.01,
+    "label": "bearish",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+        "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 19:09:45 +0000",
+        "positive": 0.038,
+        "negative": 0.9215,
+        "neutral": 0.0405,
+        "score": -88.36,
+        "label": "negative"
+      },
+      {
+        "title": "Bittensor co-founder pledges to repay users after $39M hack",
+        "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 18:25:50 +0000",
+        "positive": 0.2081,
+        "negative": 0.0088,
+        "neutral": 0.783,
+        "score": 19.93,
+        "label": "neutral"
+      },
       {
         "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
         "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -88,26 +135,15 @@
         "label": "neutral"
       },
       {
-        "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-        "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 11:44:23 +0000",
-        "positive": 0.1289,
-        "negative": 0.0184,
-        "neutral": 0.8527,
-        "score": 11.05,
+        "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
+        "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+        "source": "Decrypt",
+        "pubDate": "Wed, 30 Dec 2026 18:46:04 +0000",
+        "positive": 0.1039,
+        "negative": 0.0998,
+        "neutral": 0.7963,
+        "score": 0.41,
         "label": "neutral"
-      },
-      {
-        "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-        "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
-        "positive": 0.8186,
-        "negative": 0.0074,
-        "neutral": 0.174,
-        "score": 81.11,
-        "label": "positive"
       },
       {
         "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -132,14 +168,14 @@
         "label": "neutral"
       },
       {
-        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
         "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
         "source": "Decrypt",
         "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
-        "positive": 0.0123,
-        "negative": 0.9387,
-        "neutral": 0.0489,
-        "score": -92.64,
+        "positive": 0.0089,
+        "negative": 0.9567,
+        "neutral": 0.0343,
+        "score": -94.78,
         "label": "negative"
       },
       {
@@ -185,24 +221,13 @@
         "neutral": 0.2416,
         "score": -55.54,
         "label": "negative"
-      },
-      {
-        "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-        "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-        "source": "Decrypt",
-        "pubDate": "Tue, 29 Dec 2026 19:16:03 +0000",
-        "positive": 0.203,
-        "negative": 0.0105,
-        "neutral": 0.7865,
-        "score": 19.24,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.63,
-    "inferenceSeconds": 2.57,
-    "peakRssMB": 715.4,
+    "loadSeconds": 6.88,
+    "inferenceSeconds": 4.21,
+    "peakRssMB": 646.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
