@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-30 16:21 WIB",
-  "asOfUtc": "2026-12-30T09:21:03.586993+00:00",
+  "asOf": "2026-12-30 17:20 WIB",
+  "asOfUtc": "2026-12-30T10:20:51.912115+00:00",
   "sentiment": "neutral",
-  "score": 0,
-  "summary": "Stellar (XLM) is trading at $0.1096, down 1.08% in the last 24 hours. Although several articles discuss its future outlook and market trends, the modest price drop indicates cautious sentiment amid broader crypto market turbulence.",
+  "score": -15,
+  "summary": "Stellar (XLM) is trading slightly lower with a modest 0.91% drop, and the recent headlines provide no clear bullish catalyst, leading to a neutral outlook.",
   "drivers": [
-    "A 1.08% decline in XLM volume over the past day",
-    "Mixed headlines highlighting both opportunities and challenges for Stellar",
-    "Overall crypto market volatility affecting smaller tokens"
+    "Minor 0.91% price decline in the last 24 hours",
+    "Generic news headlines without specific positive developments",
+    "Overall cautious market conditions affecting XLM"
   ],
   "headlines": [
     {
@@ -21,44 +21,24 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     }
   ],
   "price": {
-    "xlm": 0.1096,
-    "change24hPct": -1.083
+    "xlm": 0.1092,
+    "change24hPct": -0.907
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -28.81,
+    "score": -38.13,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -66,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+        "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 10:01:06 +0000",
+        "positive": 0.0145,
+        "negative": 0.9219,
+        "neutral": 0.0636,
+        "score": -90.74,
+        "label": "negative"
+      },
       {
         "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
         "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +133,6 @@
         "neutral": 0.0132,
         "score": -95.02,
         "label": "negative"
-      },
-      {
-        "title": "Polygon\u2019s $1T stablecoin year follows shift toward payments",
-        "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 22:09:54 +0000",
-        "positive": 0.6088,
-        "negative": 0.025,
-        "neutral": 0.3662,
-        "score": 58.39,
-        "label": "positive"
       },
       {
         "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
@@ -243,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.53,
-    "inferenceSeconds": 2.55,
-    "peakRssMB": 682.0,
+    "loadSeconds": 6.48,
+    "inferenceSeconds": 2.54,
+    "peakRssMB": 719.5,
     "status": "ok"
   },
   "advisory": true,
