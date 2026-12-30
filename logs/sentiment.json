@@ -1,19 +1,64 @@
 {
-  "asOf": "2026-12-30 14:20 WIB",
-  "asOfUtc": "2026-12-30T07:20:44.539438+00:00",
-  "sentiment": "unavailable",
+  "asOf": "2026-12-30 15:21 WIB",
+  "asOfUtc": "2026-12-30T08:21:23.160114+00:00",
+  "sentiment": "neutral",
   "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "summary": "Market sentiment is neutral: XLM edged down about 0.91% in 24h, but the available headlines are generic source links without specific bullish or bearish catalysts.",
+  "drivers": [
+    "XLM price down ~0.91% in 24h",
+    "Headlines are generic news-source links without specific catalysts",
+    "No clear crypto market direction from the provided news"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    }
+  ],
   "price": {
-    "xlm": 0.1093,
-    "change24hPct": -1.885
+    "xlm": 0.1095,
+    "change24hPct": -0.905
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -34.48,
+    "score": -28.81,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -21,6 +66,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+        "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 08:09:35 +0000",
+        "positive": 0.0239,
+        "negative": 0.0686,
+        "neutral": 0.9076,
+        "score": -4.47,
+        "label": "neutral"
+      },
+      {
+        "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu",
+        "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 07:44:17 +0000",
+        "positive": 0.0215,
+        "negative": 0.9189,
+        "neutral": 0.0597,
+        "score": -89.74,
+        "label": "negative"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -86,28 +153,6 @@
         "neutral": 0.3662,
         "score": 58.39,
         "label": "positive"
-      },
-      {
-        "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-        "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 21:59:45 +0000",
-        "positive": 0.0076,
-        "negative": 0.961,
-        "neutral": 0.0314,
-        "score": -95.34,
-        "label": "negative"
-      },
-      {
-        "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-        "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Tue, 29 Dec 2026 21:25:13 +0000",
-        "positive": 0.0115,
-        "negative": 0.9087,
-        "neutral": 0.0798,
-        "score": -89.72,
-        "label": "negative"
       },
       {
         "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
@@ -198,11 +243,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.5,
-    "inferenceSeconds": 3.18,
-    "peakRssMB": 677.4,
+    "loadSeconds": 6.86,
+    "inferenceSeconds": 2.49,
+    "peakRssMB": 718.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
