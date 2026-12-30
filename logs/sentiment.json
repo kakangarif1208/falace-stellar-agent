@@ -1,24 +1,19 @@
 {
-  "asOf": "2026-12-30 19:21 WIB",
-  "asOfUtc": "2026-12-30T12:21:17.793797+00:00",
+  "asOf": "2026-12-30 20:21 WIB",
+  "asOfUtc": "2026-12-30T13:21:22.865413+00:00",
   "sentiment": "neutral",
-  "score": 5,
-  "summary": "XLM is trading slightly higher on the day, but the available headlines are generic and do not reveal a clear directional catalyst.",
+  "score": 0,
+  "summary": "XLM is trading nearly flat with only a slight intraday gain, and the provided headlines are generic news links without concrete bullish or bearish catalysts.",
   "drivers": [
-    "Slight intraday price increase",
-    "Generic latest-news aggregation links",
-    "No specific bullish or bearish catalyst identified"
+    "Price change minimal (+0.09% in 24h)",
+    "Headlines are generic news aggregation links",
+    "No clear fundamental or sentiment triggers provided"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
       "title": "Latest news on Stellar | Cointelegraph",
@@ -29,16 +24,21 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     }
   ],
   "price": {
-    "xlm": 0.1098,
-    "change24hPct": 0.642
+    "xlm": 0.1099,
+    "change24hPct": 0.091
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -12.7,
+    "score": -12.47,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -46,6 +46,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+        "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 13:07:52 +0000",
+        "positive": 0.0087,
+        "negative": 0.9426,
+        "neutral": 0.0487,
+        "score": -93.39,
+        "label": "negative"
+      },
+      {
+        "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+        "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 13:03:00 +0000",
+        "positive": 0.0427,
+        "negative": 0.0358,
+        "neutral": 0.9214,
+        "score": 0.69,
+        "label": "neutral"
+      },
       {
         "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
         "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -110,28 +132,6 @@
         "negative": 0.9189,
         "neutral": 0.0597,
         "score": -89.74,
-        "label": "negative"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 06:00:00 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
-      },
-      {
-        "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-        "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 03:58:16 +0000",
-        "positive": 0.0152,
-        "negative": 0.9564,
-        "neutral": 0.0284,
-        "score": -94.12,
         "label": "negative"
       },
       {
@@ -223,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.23,
-    "inferenceSeconds": 2.59,
-    "peakRssMB": 713.4,
+    "loadSeconds": 7.3,
+    "inferenceSeconds": 7.96,
+    "peakRssMB": 636.6,
     "status": "ok"
   },
   "advisory": true,
