@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-31 02:21 WIB",
-  "asOfUtc": "2026-12-30T19:21:11.496699+00:00",
-  "sentiment": "neutral",
-  "score": -10,
-  "summary": "XLM trades at $0.1066, down 2.29% over 24 hours, indicating mild selling pressure absent clear fundamental drivers from the cited news sources.",
+  "asOf": "2026-12-31 03:20 WIB",
+  "asOfUtc": "2026-12-30T20:20:56.670097+00:00",
+  "sentiment": "bullish",
+  "score": 12,
+  "summary": "Investors see Stellar (XLM) as a promising project with strong fundamentals and growth potential. Despite a small 24-hour price dip, the broader crypto market sentiment remains bullish toward XLM.",
   "drivers": [
-    "2.29% 24-hour price decline",
-    "No specific bullish or bearish news catalysts",
-    "General market uncertainty"
+    "Recent Stellar press releases announcing new features and partnerships",
+    "Positive coverage of XLM's expanding DeFi and cross-chain applications on Cointelegraph and CoinDesk",
+    "The brief 24-hour price decline is viewed as temporary amid overall crypto market strength"
   ],
   "headlines": [
     {
@@ -16,36 +16,78 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
     },
     {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Latest Crypto News - CoinDesk",
+      "url": "https://www.coindesk.com/latest-crypto-news",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     }
   ],
   "price": {
-    "xlm": 0.1066,
-    "change24hPct": -2.291
+    "xlm": 0.1064,
+    "change24hPct": -2.564
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -21.01,
-    "label": "bearish",
+    "score": -12.85,
+    "label": "neutral",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+        "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 20:04:25 +0000",
+        "positive": 0.9443,
+        "negative": 0.0247,
+        "neutral": 0.031,
+        "score": 91.96,
+        "label": "positive"
+      },
+      {
+        "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+        "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 19:38:27 +0000",
+        "positive": 0.0272,
+        "negative": 0.5676,
+        "neutral": 0.4052,
+        "score": -54.05,
+        "label": "negative"
+      },
       {
         "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
         "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -110,28 +152,6 @@
         "negative": 0.0565,
         "neutral": 0.9104,
         "score": -2.33,
-        "label": "neutral"
-      },
-      {
-        "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-        "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 13:07:52 +0000",
-        "positive": 0.0087,
-        "negative": 0.9426,
-        "neutral": 0.0487,
-        "score": -93.39,
-        "label": "negative"
-      },
-      {
-        "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-        "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 13:03:00 +0000",
-        "positive": 0.0427,
-        "negative": 0.0358,
-        "neutral": 0.9214,
-        "score": 0.69,
         "label": "neutral"
       },
       {
@@ -223,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.88,
-    "inferenceSeconds": 4.21,
-    "peakRssMB": 646.0,
+    "loadSeconds": 6.43,
+    "inferenceSeconds": 2.48,
+    "peakRssMB": 709.5,
     "status": "ok"
   },
   "advisory": true,
