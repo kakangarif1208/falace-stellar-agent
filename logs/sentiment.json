@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-31 23:21 WIB",
-  "asOfUtc": "2026-12-31T16:21:04.862624+00:00",
-  "sentiment": "bearish",
-  "score": -25,
-  "summary": "XLM fell 2.21% in 24 hours with no significant positive news flow, indicating mild bearish sentiment.",
+  "asOf": "2027-01-01 00:20 WIB",
+  "asOfUtc": "2026-12-31T17:20:55.635121+00:00",
+  "sentiment": "neutral",
+  "score": -10,
+  "summary": "XLM is down about 2% over 24 hours with no clear bullish catalysts in the provided headlines, leaving short-term sentiment cautious.",
   "drivers": [
-    "2.21% price drop in 24h",
-    "Absence of bullish catalysts in recent headlines",
-    "Broader crypto market caution"
+    "24-hour price decline of 2.04%",
+    "Generic news updates without specific positive catalysts",
+    "Absence of major bullish or bearish news drivers"
   ],
   "headlines": [
     {
@@ -21,44 +21,24 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     }
   ],
   "price": {
-    "xlm": 0.1063,
-    "change24hPct": -2.208
+    "xlm": 0.1058,
+    "change24hPct": -2.037
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -31.44,
+    "score": -31.82,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -66,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 16:59:29 +0000",
+        "positive": 0.0183,
+        "negative": 0.8203,
+        "neutral": 0.1614,
+        "score": -80.19,
+        "label": "negative"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +132,6 @@
         "negative": 0.5797,
         "neutral": 0.0587,
         "score": -21.81,
-        "label": "negative"
-      },
-      {
-        "title": "NSA names cryptographic algorithms at risk from AI advances",
-        "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 23:26:58 +0000",
-        "positive": 0.017,
-        "negative": 0.7586,
-        "neutral": 0.2244,
-        "score": -74.16,
         "label": "negative"
       },
       {
@@ -244,8 +224,8 @@
       }
     ],
     "loadSeconds": 6.66,
-    "inferenceSeconds": 2.65,
-    "peakRssMB": 717.9,
+    "inferenceSeconds": 2.97,
+    "peakRssMB": 680.5,
     "status": "ok"
   },
   "advisory": true,
