@@ -1,16 +1,61 @@
 {
-  "asOf": "2026-12-31 14:21 WIB",
-  "asOfUtc": "2026-12-31T07:21:01.319324+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-31 15:20 WIB",
+  "asOfUtc": "2026-12-31T08:20:53.048569+00:00",
+  "sentiment": "neutral",
+  "score": -5,
+  "summary": "XLM is trading slightly lower at $0.1089 with no substantive fresh news, as the available headlines are only generic aggregator and press-release pages rather than market-moving developments. Sentiment is therefore balanced and directionless, tracking broader crypto market tone.",
+  "drivers": [
+    "No specific XLM news catalysts in recent headlines",
+    "Mild -0.64% 24h price decline",
+    "Sentiment dependent on broader crypto market direction"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+    },
+    {
+      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    }
+  ],
   "price": {
-    "xlm": 0.1092,
-    "change24hPct": -0.091
+    "xlm": 0.1089,
+    "change24hPct": -0.639
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -15.31,
@@ -198,11 +243,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.59,
-    "inferenceSeconds": 3.09,
-    "peakRssMB": 649.4,
+    "loadSeconds": 6.4,
+    "inferenceSeconds": 2.69,
+    "peakRssMB": 693.9,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
