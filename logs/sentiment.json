@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-01 02:20 WIB",
-  "asOfUtc": "2026-12-31T19:20:52.467825+00:00",
+  "asOf": "2027-01-01 03:21 WIB",
+  "asOfUtc": "2026-12-31T20:21:18.829500+00:00",
   "sentiment": "neutral",
-  "score": 5,
-  "summary": "XLM is up slightly at $0.1072 (+0.66% in 24h), but the provided headlines offer no concrete bullish or bearish catalysts, leaving the near-term outlook balanced.",
+  "score": 0,
+  "summary": "XLM is trading slightly higher with only a 0.28% gain, while the provided headlines are generic source links without concrete bullish or bearish catalysts.",
   "drivers": [
-    "Small 24-hour price gain",
-    "No specific news catalysts provided",
-    "Broad market uncertainty"
+    "Mild 24h price increase",
+    "Generic news/aggregator headlines",
+    "No specific fundamental or sentiment trigger"
   ],
   "headlines": [
     {
@@ -29,11 +29,31 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    },
+    {
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     }
   ],
   "price": {
-    "xlm": 0.1072,
-    "change24hPct": 0.657
+    "xlm": 0.1067,
+    "change24hPct": 0.282
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.7,
-    "inferenceSeconds": 2.53,
-    "peakRssMB": 712.9,
+    "loadSeconds": 6.95,
+    "inferenceSeconds": 7.17,
+    "peakRssMB": 644.0,
     "status": "ok"
   },
   "advisory": true,
