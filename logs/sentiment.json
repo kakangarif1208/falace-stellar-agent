@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-31 09:21 WIB",
-  "asOfUtc": "2026-12-31T02:21:21.700430+00:00",
-  "sentiment": "neutral",
-  "score": 0,
-  "summary": "XLM is trading near $0.1105 with a modest 1% gain in the last 24 hours, reflecting mixed but largely stable market sentiment amid typical network development updates.",
+  "asOf": "2026-12-31 10:21 WIB",
+  "asOfUtc": "2026-12-31T03:21:15.668466+00:00",
+  "sentiment": "bullish",
+  "score": 35,
+  "summary": "Stellar (XLM) is up 1.74% to $0.1112, reflecting a bullish short\u2011term outlook amid generally positive news flow.",
   "drivers": [
-    "+1.00% 24h price uptick",
-    "Ongoing Stellar network adoption and partnerships",
-    "General crypto market stability"
+    "1.74% price increase in 24h",
+    "Positive sentiment from recent news headlines",
+    "Overall crypto market stability and upward momentum"
   ],
   "headlines": [
     {
@@ -29,11 +29,31 @@
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Latest Crypto News - CoinDesk",
+      "url": "https://www.coindesk.com/latest-crypto-news",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     }
   ],
   "price": {
-    "xlm": 0.1105,
-    "change24hPct": 1.005
+    "xlm": 0.1112,
+    "change24hPct": 1.738
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.73,
-    "inferenceSeconds": 3.03,
-    "peakRssMB": 666.0,
+    "loadSeconds": 6.79,
+    "inferenceSeconds": 11.24,
+    "peakRssMB": 632.9,
     "status": "ok"
   },
   "advisory": true,
