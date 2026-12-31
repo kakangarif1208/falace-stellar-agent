@@ -1,19 +1,24 @@
 {
-  "asOf": "2026-12-31 19:21 WIB",
-  "asOfUtc": "2026-12-31T12:21:25.179338+00:00",
+  "asOf": "2026-12-31 20:20 WIB",
+  "asOfUtc": "2026-12-31T13:20:55.307041+00:00",
   "sentiment": "neutral",
   "score": 0,
-  "summary": "Stellar is trading at $0.1086, down 1.00% over 24 hours, with no major news driving a clear directional bias. The absence of market-moving headlines keeps sentiment balanced.",
+  "summary": "Stellar (XLM) is trading flat at $0.1098 with no clear upward or downward momentum indicated by recent headlines.",
   "drivers": [
-    "Slight 24h price decline (-1.00%)",
-    "No specific market-moving news provided",
-    "Balanced general market outlook"
+    "Price unchanged over the last 24 hours",
+    "Headlines are generic news links without strong sentiment cues",
+    "Market appears indecisive with no recent catalyst"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Press releases - Stellar",
@@ -24,21 +29,16 @@
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
       "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     }
   ],
   "price": {
-    "xlm": 0.1086,
-    "change24hPct": -1.003
+    "xlm": 0.1098,
+    "change24hPct": 0.0
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -20.03,
+    "score": -31.75,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -46,6 +46,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
+        "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 12:40:29 +0000",
+        "positive": 0.0249,
+        "negative": 0.5057,
+        "neutral": 0.4694,
+        "score": -48.08,
+        "label": "negative"
+      },
+      {
+        "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+        "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 12:30:00 +0000",
+        "positive": 0.0322,
+        "negative": 0.9472,
+        "neutral": 0.0205,
+        "score": -91.5,
+        "label": "negative"
+      },
       {
         "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
         "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -111,28 +133,6 @@
         "neutral": 0.2244,
         "score": -74.16,
         "label": "negative"
-      },
-      {
-        "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-        "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 22:11:27 +0000",
-        "positive": 0.0301,
-        "negative": 0.1861,
-        "neutral": 0.7837,
-        "score": -15.6,
-        "label": "neutral"
-      },
-      {
-        "title": "Fed officials float larger rate hikes as inflation progress stalls",
-        "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 21:46:13 +0000",
-        "positive": 0.7068,
-        "negative": 0.0721,
-        "neutral": 0.2211,
-        "score": 63.47,
-        "label": "positive"
       },
       {
         "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
@@ -223,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 8.75,
-    "inferenceSeconds": 2.65,
-    "peakRssMB": 661.2,
+    "loadSeconds": 6.74,
+    "inferenceSeconds": 4.84,
+    "peakRssMB": 676.0,
     "status": "ok"
   },
   "advisory": true,
