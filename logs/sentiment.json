@@ -1,64 +1,19 @@
 {
-  "asOf": "2026-12-31 05:21 WIB",
-  "asOfUtc": "2026-12-30T22:21:25.515404+00:00",
-  "sentiment": "neutral",
+  "asOf": "2026-12-31 06:20 WIB",
+  "asOfUtc": "2026-12-30T23:20:46.580008+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "Stellar (XLM) experiences a modest 1.45% pullback today but maintains optimism about its cross\u2011border payment platform and upcoming upgrades.",
-  "drivers": [
-    "24h price drop of -1.45% to $0.1085",
-    "Absence of severe negative headlines across major crypto news sites",
-    "Official press releases highlighting new features and partnerships"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "Latest On Crypto News, Bitcoin & Blockchain - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Stay updated with the latest news and insights on cryptocurrency, Bitcoin, and blockchain technology from Forbes."
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1085,
-    "change24hPct": -1.453
+    "xlm": 0.1078,
+    "change24hPct": -1.911
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -14.41,
+    "score": -14.58,
     "label": "neutral",
     "headlines": 16,
     "sources": [
@@ -66,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 22:19:54 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Trump signs law banning war, death bets on US prediction markets: Report",
         "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +107,6 @@
         "negative": 0.017,
         "neutral": 0.9182,
         "score": 4.79,
-        "label": "neutral"
-      },
-      {
-        "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
-        "positive": 0.334,
-        "negative": 0.3303,
-        "neutral": 0.3357,
-        "score": 0.37,
         "label": "neutral"
       },
       {
@@ -243,11 +198,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.97,
-    "inferenceSeconds": 8.75,
-    "peakRssMB": 638.7,
+    "loadSeconds": 6.82,
+    "inferenceSeconds": 3.88,
+    "peakRssMB": 707.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
