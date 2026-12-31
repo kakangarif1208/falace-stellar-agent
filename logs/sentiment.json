@@ -1,41 +1,16 @@
 {
-  "asOf": "2026-12-31 13:21 WIB",
-  "asOfUtc": "2026-12-31T06:21:02.930797+00:00",
-  "sentiment": "neutral",
+  "asOf": "2026-12-31 14:21 WIB",
+  "asOfUtc": "2026-12-31T07:21:01.319324+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "Sentiment is neutral because the provided headlines are generic news coverage with no clear bullish or bearish catalysts, and XLM shows only a slight 24h decline.",
-  "drivers": [
-    "Generic Stellar news coverage via aggregators",
-    "Slight 24h price decline of 0.36%",
-    "No specific bullish or bearish news catalysts in the provided headlines"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1097,
-    "change24hPct": -0.363
+    "xlm": 0.1092,
+    "change24hPct": -0.091
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -15.31,
@@ -223,11 +198,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.33,
-    "inferenceSeconds": 2.48,
-    "peakRssMB": 718.0,
+    "loadSeconds": 6.59,
+    "inferenceSeconds": 3.09,
+    "peakRssMB": 649.4,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
