@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-01 04:21 WIB",
-  "asOfUtc": "2026-12-31T21:21:43.109641+00:00",
+  "asOf": "2027-01-01 05:21 WIB",
+  "asOfUtc": "2026-12-31T22:21:10.788287+00:00",
   "sentiment": "neutral",
-  "score": 0,
-  "summary": "XLM holds around $0.1065 with a slight 24h dip, and recent news reflects mixed market sentiment without strong bullish or bearish catalysts.",
+  "score": -10,
+  "summary": "XLM trades slightly lower at $0.1074 (-1.01% in 24h), and recent headlines are generic news aggregator pages with no specific bullish or bearish catalysts. Overall sentiment is neutral with a mild bearish tilt from the modest price decline.",
   "drivers": [
-    "Minor 24h price decline",
-    "Broad crypto market consolidation",
-    "Stellar ecosystem press releases and updates"
+    "XLM down 1.01% in 24h to $0.1074",
+    "Headlines are generic news hubs without directional signals",
+    "No specific positive or negative Stellar catalysts in recent coverage"
   ],
   "headlines": [
     {
@@ -29,11 +29,31 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Latest Crypto News - CoinDesk",
+      "url": "https://www.coindesk.com/latest-crypto-news",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     }
   ],
   "price": {
-    "xlm": 0.1065,
-    "change24hPct": -0.094
+    "xlm": 0.1074,
+    "change24hPct": -1.014
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.73,
-    "inferenceSeconds": 8.63,
-    "peakRssMB": 640.7,
+    "loadSeconds": 6.7,
+    "inferenceSeconds": 7.28,
+    "peakRssMB": 640.5,
     "status": "ok"
   },
   "advisory": true,
