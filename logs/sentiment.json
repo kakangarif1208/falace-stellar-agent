@@ -1,44 +1,19 @@
 {
-  "asOf": "2026-12-31 20:20 WIB",
-  "asOfUtc": "2026-12-31T13:20:55.307041+00:00",
-  "sentiment": "neutral",
+  "asOf": "2026-12-31 21:21 WIB",
+  "asOfUtc": "2026-12-31T14:21:05.801729+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "Stellar (XLM) is trading flat at $0.1098 with no clear upward or downward momentum indicated by recent headlines.",
-  "drivers": [
-    "Price unchanged over the last 24 hours",
-    "Headlines are generic news links without strong sentiment cues",
-    "Market appears indecisive with no recent catalyst"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1098,
-    "change24hPct": 0.0
+    "xlm": 0.109,
+    "change24hPct": -1.625
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -31.75,
+    "score": -28.99,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -46,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 14:10:18 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
         "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -91,17 +77,6 @@
         "label": "positive"
       },
       {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 06:00:00 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
-      },
-      {
         "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
         "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
@@ -133,6 +108,17 @@
         "neutral": 0.2244,
         "score": -74.16,
         "label": "negative"
+      },
+      {
+        "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+        "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+        "source": "Decrypt",
+        "pubDate": "Thu, 31 Dec 2026 14:01:02 +0000",
+        "positive": 0.0404,
+        "negative": 0.0264,
+        "neutral": 0.9332,
+        "score": 1.4,
+        "label": "neutral"
       },
       {
         "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
@@ -210,24 +196,13 @@
         "neutral": 0.9156,
         "score": 2.68,
         "label": "neutral"
-      },
-      {
-        "title": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model",
-        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-        "source": "Decrypt",
-        "pubDate": "Tue, 29 Dec 2026 20:34:57 +0000",
-        "positive": 0.0419,
-        "negative": 0.4697,
-        "neutral": 0.4884,
-        "score": -42.78,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.74,
-    "inferenceSeconds": 4.84,
-    "peakRssMB": 676.0,
+    "loadSeconds": 6.67,
+    "inferenceSeconds": 2.77,
+    "peakRssMB": 689.5,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
