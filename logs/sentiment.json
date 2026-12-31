@@ -1,19 +1,64 @@
 {
-  "asOf": "2026-12-31 22:21 WIB",
-  "asOfUtc": "2026-12-31T15:21:19.376191+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-31 23:21 WIB",
+  "asOfUtc": "2026-12-31T16:21:04.862624+00:00",
+  "sentiment": "bearish",
+  "score": -25,
+  "summary": "XLM fell 2.21% in 24 hours with no significant positive news flow, indicating mild bearish sentiment.",
+  "drivers": [
+    "2.21% price drop in 24h",
+    "Absence of bullish catalysts in recent headlines",
+    "Broader crypto market caution"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    }
+  ],
   "price": {
-    "xlm": 0.1079,
-    "change24hPct": -1.371
+    "xlm": 0.1063,
+    "change24hPct": -2.208
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -28.99,
+    "score": -31.44,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -110,6 +155,17 @@
         "label": "negative"
       },
       {
+        "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+        "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+        "source": "Decrypt",
+        "pubDate": "Thu, 31 Dec 2026 16:01:03 +0000",
+        "positive": 0.0247,
+        "negative": 0.3906,
+        "neutral": 0.5847,
+        "score": -36.59,
+        "label": "neutral"
+      },
+      {
         "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
         "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
         "source": "Decrypt",
@@ -185,24 +241,13 @@
         "neutral": 0.2723,
         "score": 68.63,
         "label": "positive"
-      },
-      {
-        "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-        "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-        "source": "Decrypt",
-        "pubDate": "Tue, 29 Dec 2026 21:36:03 +0000",
-        "positive": 0.0556,
-        "negative": 0.0288,
-        "neutral": 0.9156,
-        "score": 2.68,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.8,
-    "inferenceSeconds": 2.74,
-    "peakRssMB": 693.0,
+    "loadSeconds": 6.66,
+    "inferenceSeconds": 2.65,
+    "peakRssMB": 717.9,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
