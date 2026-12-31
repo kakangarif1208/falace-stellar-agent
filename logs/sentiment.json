@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-31 16:21 WIB",
-  "asOfUtc": "2026-12-31T09:21:15.562207+00:00",
+  "asOf": "2026-12-31 17:21 WIB",
+  "asOfUtc": "2026-12-31T10:21:19.326563+00:00",
   "sentiment": "neutral",
   "score": 0,
-  "summary": "XLM trades near $0.1088 with a slight 24h decline, indicating short-term stability amid consolidated crypto market conditions.",
+  "summary": "XLM is trading slightly lower at $0.1085 (-0.64% in 24h) with no specific news catalysts provided, indicating a neutral short-term sentiment.",
   "drivers": [
-    "Minor 24h price dip",
-    "Stable on-chain activity",
-    "Overall crypto market consolidation"
+    "Minor 24h price decline (-0.64%)",
+    "No actionable news headlines provided",
+    "Broad crypto market sources without specific XLM stories"
   ],
   "headlines": [
     {
@@ -31,29 +31,29 @@
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
-    },
-    {
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
       "url": "https://www.reuters.com/markets/cryptocurrency/",
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "Markets - CoinDesk",
-      "url": "https://www.coindesk.com/markets",
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     }
   ],
   "price": {
-    "xlm": 0.1088,
-    "change24hPct": -0.73
+    "xlm": 0.1085,
+    "change24hPct": -0.641
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.26,
-    "inferenceSeconds": 2.5,
-    "peakRssMB": 700.2,
+    "loadSeconds": 6.67,
+    "inferenceSeconds": 8.43,
+    "peakRssMB": 637.8,
     "status": "ok"
   },
   "advisory": true,
