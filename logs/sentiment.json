@@ -1,44 +1,44 @@
 {
-  "asOf": "2027-01-01 00:20 WIB",
-  "asOfUtc": "2026-12-31T17:20:55.635121+00:00",
+  "asOf": "2027-01-01 01:20 WIB",
+  "asOfUtc": "2026-12-31T18:20:54.026713+00:00",
   "sentiment": "neutral",
-  "score": -10,
-  "summary": "XLM is down about 2% over 24 hours with no clear bullish catalysts in the provided headlines, leaving short-term sentiment cautious.",
+  "score": -5,
+  "summary": "XLM trades flat near $0.1066 with no material news in the provided generic crypto headlines; sentiment lacks directional catalysts.",
   "drivers": [
-    "24-hour price decline of 2.04%",
-    "Generic news updates without specific positive catalysts",
-    "Absence of major bullish or bearish news drivers"
+    "No XLM-specific headlines provided",
+    "Price change negligible (-0.19% 24h)",
+    "Generic crypto news feeds only"
   ],
   "headlines": [
     {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     }
   ],
   "price": {
-    "xlm": 0.1058,
-    "change24hPct": -2.037
+    "xlm": 0.1066,
+    "change24hPct": -0.187
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -31.82,
+    "score": -41.75,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -46,6 +46,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
+        "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 18:00:00 +0000",
+        "positive": 0.0626,
+        "negative": 0.0163,
+        "neutral": 0.9211,
+        "score": 4.63,
+        "label": "neutral"
+      },
+      {
+        "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 17:32:01 +0000",
+        "positive": 0.0178,
+        "negative": 0.959,
+        "neutral": 0.0232,
+        "score": -94.11,
+        "label": "negative"
+      },
       {
         "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
         "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -113,26 +135,15 @@
         "label": "positive"
       },
       {
-        "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-        "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 05:09:07 +0000",
-        "positive": 0.2201,
-        "negative": 0.0128,
-        "neutral": 0.7672,
-        "score": 20.73,
+        "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+        "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+        "source": "Decrypt",
+        "pubDate": "Thu, 31 Dec 2026 18:01:03 +0000",
+        "positive": 0.0364,
+        "negative": 0.0551,
+        "neutral": 0.9086,
+        "score": -1.87,
         "label": "neutral"
-      },
-      {
-        "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-        "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 02:14:05 +0000",
-        "positive": 0.3616,
-        "negative": 0.5797,
-        "neutral": 0.0587,
-        "score": -21.81,
-        "label": "negative"
       },
       {
         "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
@@ -210,22 +221,11 @@
         "neutral": 0.0343,
         "score": -94.78,
         "label": "negative"
-      },
-      {
-        "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-        "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 11:01:03 +0000",
-        "positive": 0.707,
-        "negative": 0.0207,
-        "neutral": 0.2723,
-        "score": 68.63,
-        "label": "positive"
       }
     ],
-    "loadSeconds": 6.66,
-    "inferenceSeconds": 2.97,
-    "peakRssMB": 680.5,
+    "loadSeconds": 6.54,
+    "inferenceSeconds": 2.99,
+    "peakRssMB": 672.5,
     "status": "ok"
   },
   "advisory": true,
