@@ -1,24 +1,19 @@
 {
-  "asOf": "2026-12-31 15:20 WIB",
-  "asOfUtc": "2026-12-31T08:20:53.048569+00:00",
+  "asOf": "2026-12-31 16:21 WIB",
+  "asOfUtc": "2026-12-31T09:21:15.562207+00:00",
   "sentiment": "neutral",
-  "score": -5,
-  "summary": "XLM is trading slightly lower at $0.1089 with no substantive fresh news, as the available headlines are only generic aggregator and press-release pages rather than market-moving developments. Sentiment is therefore balanced and directionless, tracking broader crypto market tone.",
+  "score": 0,
+  "summary": "XLM trades near $0.1088 with a slight 24h decline, indicating short-term stability amid consolidated crypto market conditions.",
   "drivers": [
-    "No specific XLM news catalysts in recent headlines",
-    "Mild -0.64% 24h price decline",
-    "Sentiment dependent on broader crypto market direction"
+    "Minor 24h price dip",
+    "Stable on-chain activity",
+    "Overall crypto market consolidation"
   ],
   "headlines": [
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "Press releases - Stellar",
@@ -31,9 +26,19 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
       "title": "Cryptocurrency News - Coinspeaker",
       "url": "https://www.coinspeaker.com/news/crypto/",
       "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
       "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
@@ -41,31 +46,37 @@
       "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Markets - CoinDesk",
+      "url": "https://www.coindesk.com/markets",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     }
   ],
   "price": {
-    "xlm": 0.1089,
-    "change24hPct": -0.639
+    "xlm": 0.1088,
+    "change24hPct": -0.73
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -15.31,
-    "label": "bearish",
+    "score": -8.27,
+    "label": "neutral",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 08:38:29 +0000",
+        "positive": 0.6636,
+        "negative": 0.0774,
+        "neutral": 0.2589,
+        "score": 58.62,
+        "label": "positive"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +153,6 @@
         "neutral": 0.031,
         "score": 91.96,
         "label": "positive"
-      },
-      {
-        "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-        "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 19:38:27 +0000",
-        "positive": 0.0272,
-        "negative": 0.5676,
-        "neutral": 0.4052,
-        "score": -54.05,
-        "label": "negative"
       },
       {
         "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.4,
-    "inferenceSeconds": 2.69,
-    "peakRssMB": 693.9,
+    "loadSeconds": 6.26,
+    "inferenceSeconds": 2.5,
+    "peakRssMB": 700.2,
     "status": "ok"
   },
   "advisory": true,
