@@ -1,26 +1,37 @@
 {
-  "asOf": "2026-12-31 06:20 WIB",
-  "asOfUtc": "2026-12-30T23:20:46.580008+00:00",
+  "asOf": "2026-12-31 07:20 WIB",
+  "asOfUtc": "2026-12-31T00:20:45.854677+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1078,
-    "change24hPct": -1.911
+    "xlm": 0.1085,
+    "change24hPct": -1.987
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -14.58,
-    "label": "neutral",
+    "score": -20.25,
+    "label": "bearish",
     "headlines": 16,
     "sources": [
       "Cointelegraph",
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "US agencies name cryptographic algorithms at risk from AI advances",
+        "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Wed, 30 Dec 2026 23:26:58 +0000",
+        "positive": 0.0151,
+        "negative": 0.8748,
+        "neutral": 0.1101,
+        "score": -85.97,
+        "label": "negative"
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,17 +107,6 @@
         "negative": 0.0088,
         "neutral": 0.783,
         "score": 19.93,
-        "label": "neutral"
-      },
-      {
-        "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-        "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 16:21:32 +0000",
-        "positive": 0.0648,
-        "negative": 0.017,
-        "neutral": 0.9182,
-        "score": 4.79,
         "label": "neutral"
       },
       {
@@ -198,9 +198,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.82,
-    "inferenceSeconds": 3.88,
-    "peakRssMB": 707.0,
+    "loadSeconds": 6.71,
+    "inferenceSeconds": 2.4,
+    "peakRssMB": 715.4,
     "status": "ok"
   },
   "advisory": true,
