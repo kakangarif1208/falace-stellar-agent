@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-31 11:21 WIB",
-  "asOfUtc": "2026-12-31T04:21:00.856800+00:00",
+  "asOf": "2026-12-31 12:21 WIB",
+  "asOfUtc": "2026-12-31T05:21:02.571462+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1109,
-    "change24hPct": 1.743
+    "xlm": 0.1102,
+    "change24hPct": -0.271
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -22.86,
+    "score": -15.31,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+        "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 05:09:07 +0000",
+        "positive": 0.2201,
+        "negative": 0.0128,
+        "neutral": 0.7672,
+        "score": 20.73,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
         "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -33,14 +44,14 @@
         "label": "negative"
       },
       {
-        "title": "US agencies name cryptographic algorithms at risk from AI advances",
+        "title": "NSA names cryptographic algorithms at risk from AI advances",
         "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "pubDate": "Wed, 30 Dec 2026 23:26:58 +0000",
-        "positive": 0.0151,
-        "negative": 0.8748,
-        "neutral": 0.1101,
-        "score": -85.97,
+        "positive": 0.017,
+        "negative": 0.7586,
+        "neutral": 0.2244,
+        "score": -74.16,
         "label": "negative"
       },
       {
@@ -96,17 +107,6 @@
         "negative": 0.5676,
         "neutral": 0.4052,
         "score": -54.05,
-        "label": "negative"
-      },
-      {
-        "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-        "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 19:09:45 +0000",
-        "positive": 0.038,
-        "negative": 0.9215,
-        "neutral": 0.0405,
-        "score": -88.36,
         "label": "negative"
       },
       {
@@ -198,9 +198,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 7.12,
-    "inferenceSeconds": 3.34,
-    "peakRssMB": 664.6,
+    "loadSeconds": 6.4,
+    "inferenceSeconds": 5.05,
+    "peakRssMB": 641.8,
     "status": "ok"
   },
   "advisory": true,
