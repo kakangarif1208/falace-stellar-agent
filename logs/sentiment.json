@@ -1,44 +1,44 @@
 {
-  "asOf": "2026-12-31 08:21 WIB",
-  "asOfUtc": "2026-12-31T01:21:15.371685+00:00",
-  "sentiment": "bullish",
-  "score": 20,
-  "summary": "XLM is slightly bullish as its price rose 1.73% in 24h, while the headlines only reflect general crypto news coverage without specific negative developments.",
+  "asOf": "2026-12-31 09:21 WIB",
+  "asOfUtc": "2026-12-31T02:21:21.700430+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "XLM is trading near $0.1105 with a modest 1% gain in the last 24 hours, reflecting mixed but largely stable market sentiment amid typical network development updates.",
   "drivers": [
-    "XLM price up 1.73% in 24h",
-    "General crypto news coverage from CoinDesk, Reuters, Bloomberg",
-    "No specific negative XLM news"
+    "+1.00% 24h price uptick",
+    "Ongoing Stellar network adoption and partnerships",
+    "General crypto market stability"
   ],
   "headlines": [
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
-      "url": "https://www.reuters.com/markets/cryptocurrency/",
-      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
-      "title": "Latest Crypto News - CoinDesk",
-      "url": "https://www.coindesk.com/latest-crypto-news",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     }
   ],
   "price": {
-    "xlm": 0.1118,
-    "change24hPct": 1.729
+    "xlm": 0.1105,
+    "change24hPct": 1.005
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -20.25,
+    "score": -22.86,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -46,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 02:14:05 +0000",
+        "positive": 0.3616,
+        "negative": 0.5797,
+        "neutral": 0.0587,
+        "score": -21.81,
+        "label": "negative"
+      },
       {
         "title": "US agencies name cryptographic algorithms at risk from AI advances",
         "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +133,6 @@
         "neutral": 0.0405,
         "score": -88.36,
         "label": "negative"
-      },
-      {
-        "title": "Bittensor co-founder pledges to repay users after $39M hack",
-        "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 18:25:50 +0000",
-        "positive": 0.2081,
-        "negative": 0.0088,
-        "neutral": 0.783,
-        "score": 19.93,
-        "label": "neutral"
       },
       {
         "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
@@ -223,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 7.02,
-    "inferenceSeconds": 3.28,
-    "peakRssMB": 664.4,
+    "loadSeconds": 6.73,
+    "inferenceSeconds": 3.03,
+    "peakRssMB": 666.0,
     "status": "ok"
   },
   "advisory": true,
