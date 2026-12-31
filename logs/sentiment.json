@@ -1,16 +1,41 @@
 {
-  "asOf": "2026-12-31 07:20 WIB",
-  "asOfUtc": "2026-12-31T00:20:45.854677+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2026-12-31 08:21 WIB",
+  "asOfUtc": "2026-12-31T01:21:15.371685+00:00",
+  "sentiment": "bullish",
+  "score": 20,
+  "summary": "XLM is slightly bullish as its price rose 1.73% in 24h, while the headlines only reflect general crypto news coverage without specific negative developments.",
+  "drivers": [
+    "XLM price up 1.73% in 24h",
+    "General crypto news coverage from CoinDesk, Reuters, Bloomberg",
+    "No specific negative XLM news"
+  ],
+  "headlines": [
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
+      "url": "https://www.reuters.com/markets/cryptocurrency/",
+      "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Latest Crypto News - CoinDesk",
+      "url": "https://www.coindesk.com/latest-crypto-news",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    }
+  ],
   "price": {
-    "xlm": 0.1085,
-    "change24hPct": -1.987
+    "xlm": 0.1118,
+    "change24hPct": 1.729
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -20.25,
@@ -198,11 +223,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.71,
-    "inferenceSeconds": 2.4,
-    "peakRssMB": 715.4,
+    "loadSeconds": 7.02,
+    "inferenceSeconds": 3.28,
+    "peakRssMB": 664.4,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
