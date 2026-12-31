@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-01 05:21 WIB",
-  "asOfUtc": "2026-12-31T22:21:10.788287+00:00",
+  "asOf": "2027-01-01 06:21 WIB",
+  "asOfUtc": "2026-12-31T23:21:32.512291+00:00",
   "sentiment": "neutral",
   "score": -10,
-  "summary": "XLM trades slightly lower at $0.1074 (-1.01% in 24h), and recent headlines are generic news aggregator pages with no specific bullish or bearish catalysts. Overall sentiment is neutral with a mild bearish tilt from the modest price decline.",
+  "summary": "XLM trades slightly lower at $0.1062 (-1.48% in 24h), but recent headlines are generic news aggregator pages with no specific bullish or bearish catalysts for Stellar or the broader crypto market, leaving sentiment neutral with a mild negative tilt.",
   "drivers": [
-    "XLM down 1.01% in 24h to $0.1074",
-    "Headlines are generic news hubs without directional signals",
-    "No specific positive or negative Stellar catalysts in recent coverage"
+    "XLM price down 1.48% in 24h to $0.1062",
+    "Recent headlines are generic aggregator pages with no concrete XLM-specific catalysts",
+    "Broader crypto coverage (Reuters, Bloomberg, CoinDesk) shows no clear directional signal"
   ],
   "headlines": [
     {
@@ -16,14 +16,14 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
       "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     },
     {
       "title": "Latest news on Stellar | Cointelegraph",
@@ -31,39 +31,38 @@
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+    },
+    {
       "title": "Cryptocurrency News | Today's Latest Stories | Reuters",
       "url": "https://www.reuters.com/markets/cryptocurrency/",
       "snippet": "Reuters.com is your online source for the latest Cryptocurrency news stories and current events, ensuring our readers up to date with any breaking news developments"
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Latest Crypto News - CoinDesk",
-      "url": "https://www.coindesk.com/latest-crypto-news",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
       "url": "https://www.bloomberg.com/latest/crypto",
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     }
   ],
   "price": {
-    "xlm": 0.1074,
-    "change24hPct": -1.014
+    "xlm": 0.1062,
+    "change24hPct": -1.484
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -41.75,
+    "score": -43.66,
     "label": "bearish",
-    "headlines": 16,
+    "headlines": 8,
     "sources": [
-      "Cointelegraph",
-      "Decrypt"
+      "Cointelegraph"
     ],
     "perHeadline": [
       {
@@ -153,99 +152,11 @@
         "neutral": 0.2589,
         "score": 58.62,
         "label": "positive"
-      },
-      {
-        "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-        "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-        "source": "Decrypt",
-        "pubDate": "Thu, 31 Dec 2026 18:01:03 +0000",
-        "positive": 0.0364,
-        "negative": 0.0551,
-        "neutral": 0.9086,
-        "score": -1.87,
-        "label": "neutral"
-      },
-      {
-        "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-        "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-        "source": "Decrypt",
-        "pubDate": "Thu, 31 Dec 2026 16:01:03 +0000",
-        "positive": 0.0247,
-        "negative": 0.3906,
-        "neutral": 0.5847,
-        "score": -36.59,
-        "label": "neutral"
-      },
-      {
-        "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-        "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
-        "source": "Decrypt",
-        "pubDate": "Thu, 31 Dec 2026 14:01:02 +0000",
-        "positive": 0.0404,
-        "negative": 0.0264,
-        "neutral": 0.9332,
-        "score": 1.4,
-        "label": "neutral"
-      },
-      {
-        "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-        "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 20:56:52 +0000",
-        "positive": 0.0171,
-        "negative": 0.9143,
-        "neutral": 0.0686,
-        "score": -89.72,
-        "label": "negative"
-      },
-      {
-        "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
-        "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 18:46:04 +0000",
-        "positive": 0.1039,
-        "negative": 0.0998,
-        "neutral": 0.7963,
-        "score": 0.41,
-        "label": "neutral"
-      },
-      {
-        "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
-        "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 17:46:32 +0000",
-        "positive": 0.014,
-        "negative": 0.9407,
-        "neutral": 0.0453,
-        "score": -92.67,
-        "label": "negative"
-      },
-      {
-        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 17:01:02 +0000",
-        "positive": 0.0208,
-        "negative": 0.0697,
-        "neutral": 0.9095,
-        "score": -4.89,
-        "label": "neutral"
-      },
-      {
-        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
-        "positive": 0.0089,
-        "negative": 0.9567,
-        "neutral": 0.0343,
-        "score": -94.78,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 6.7,
-    "inferenceSeconds": 7.28,
-    "peakRssMB": 640.5,
+    "loadSeconds": 6.95,
+    "inferenceSeconds": 8.82,
+    "peakRssMB": 626.1,
     "status": "ok"
   },
   "advisory": true,
