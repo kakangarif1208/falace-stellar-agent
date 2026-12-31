@@ -1,16 +1,41 @@
 {
-  "asOf": "2026-12-31 12:21 WIB",
-  "asOfUtc": "2026-12-31T05:21:02.571462+00:00",
-  "sentiment": "unavailable",
+  "asOf": "2026-12-31 13:21 WIB",
+  "asOfUtc": "2026-12-31T06:21:02.930797+00:00",
+  "sentiment": "neutral",
   "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "summary": "Sentiment is neutral because the provided headlines are generic news coverage with no clear bullish or bearish catalysts, and XLM shows only a slight 24h decline.",
+  "drivers": [
+    "Generic Stellar news coverage via aggregators",
+    "Slight 24h price decline of 0.36%",
+    "No specific bullish or bearish news catalysts in the provided headlines"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    }
+  ],
   "price": {
-    "xlm": 0.1102,
-    "change24hPct": -0.271
+    "xlm": 0.1097,
+    "change24hPct": -0.363
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
     "score": -15.31,
@@ -21,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Thu, 31 Dec 2026 06:00:00 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
         "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -53,17 +89,6 @@
         "neutral": 0.2244,
         "score": -74.16,
         "label": "negative"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Wed, 30 Dec 2026 22:19:54 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
       },
       {
         "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -198,11 +223,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.4,
-    "inferenceSeconds": 5.05,
-    "peakRssMB": 641.8,
+    "loadSeconds": 6.33,
+    "inferenceSeconds": 2.48,
+    "peakRssMB": 718.0,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
