@@ -1,64 +1,19 @@
 {
-  "asOf": "2027-01-01 20:21 WIB",
-  "asOfUtc": "2027-01-01T13:21:29.727122+00:00",
-  "sentiment": "neutral",
+  "asOf": "2027-01-01 21:21 WIB",
+  "asOfUtc": "2027-01-01T14:21:01.185229+00:00",
+  "sentiment": "unavailable",
   "score": 0,
-  "summary": "XLM shows modest 24-hour decline amid mixed crypto market sentiment, with price action reflecting short-term volatility rather than a clear trend shift.",
-  "drivers": [
-    "24h price dip of 1.73% prompting short-term caution",
-    "Broader crypto market uncertainty affecting altcoin momentum",
-    "Ongoing Stellar ecosystem developments supporting medium-term outlook"
-  ],
-  "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
-    }
-  ],
+  "summary": "Sentiment unavailable this hour.",
+  "drivers": [],
+  "headlines": [],
   "price": {
-    "xlm": 0.1079,
-    "change24hPct": -1.73
+    "xlm": 0.1078,
+    "change24hPct": -1.101
   },
-  "model": "openrouter/free",
+  "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -50.88,
+    "score": -34.6,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -66,6 +21,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 01 Jan 2027 13:33:03 +0000",
+        "positive": 0.804,
+        "negative": 0.1629,
+        "neutral": 0.0331,
+        "score": 64.12,
+        "label": "positive"
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 01 Jan 2027 13:31:03 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
       {
         "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
         "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +99,6 @@
         "label": "negative"
       },
       {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 14:10:18 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
-      },
-      {
         "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
         "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
@@ -144,15 +110,15 @@
         "label": "negative"
       },
       {
-        "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-        "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 12:30:00 +0000",
-        "positive": 0.0322,
-        "negative": 0.9472,
-        "neutral": 0.0205,
-        "score": -91.5,
-        "label": "negative"
+        "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+        "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+        "source": "Decrypt",
+        "pubDate": "Fri, 01 Jan 2027 14:01:03 +0000",
+        "positive": 0.1176,
+        "negative": 0.0171,
+        "neutral": 0.8653,
+        "score": 10.06,
+        "label": "neutral"
       },
       {
         "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
@@ -230,24 +196,13 @@
         "neutral": 0.9095,
         "score": -4.89,
         "label": "neutral"
-      },
-      {
-        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
-        "positive": 0.0089,
-        "negative": 0.9567,
-        "neutral": 0.0343,
-        "score": -94.78,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 6.72,
-    "inferenceSeconds": 2.57,
-    "peakRssMB": 713.1,
+    "loadSeconds": 6.62,
+    "inferenceSeconds": 2.99,
+    "peakRssMB": 688.4,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
+  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
 }
