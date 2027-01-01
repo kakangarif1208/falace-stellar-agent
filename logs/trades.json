@@ -10690,5 +10690,68 @@
       "skipped": true,
       "reason": "position-already-open"
     }
+  },
+  {
+    "timestamp": "2027-01-01T22:53:24.531Z",
+    "price": 0.1048,
+    "priceSource": "binance-vision",
+    "signal": {
+      "action": "BUY",
+      "rsi1h": 39.19,
+      "rsi15m": 25.81,
+      "support": 0.1043,
+      "resistance": 0.1087,
+      "trend": "down",
+      "reasons": [
+        "RSI(1h)=39.2",
+        "RSI(15m)=25.8",
+        "harga $0.1048 vs support $0.1043 (0.48% di atas) / resistance $0.1087",
+        "trend SMA20 0.1070 vs SMA50 0.1077 = down",
+        "Kondisi BUY: RSI oversold di kedua timeframe + harga menempel support."
+      ]
+    },
+    "forecast": {
+      "direction": "turun",
+      "confidence": 28,
+      "score": -20,
+      "reasons": [
+        "RSI 39.2 oversold ringan (<45)",
+        "SMA20 ($0.1070) di bawah SMA50 ($0.1077) -> tren turun",
+        "Momentum 24j -1.87% (lemah)"
+      ]
+    },
+    "settledPositions": [
+      {
+        "side": "BUY",
+        "entry": 0.117,
+        "notionalUsd": 6,
+        "amountXlm": 51.2820513,
+        "txHash": "9784bbe7b980b22c838c1f37195cb8fc2104a4256a57d5481335c543b176326f",
+        "openedAt": "2026-12-20T16:02:48.230Z",
+        "closeReason": "STOP_LOSS",
+        "closePrice": 0.1053,
+        "pnlUsd": -0.6,
+        "closedAt": "2027-01-01T22:53:24.530Z"
+      }
+    ],
+    "dailyPnlUsd": -0.6,
+    "brakeActive": false,
+    "trade": {
+      "side": "BUY",
+      "amountXlm": 11.4503817,
+      "notionalUsd": 1.2,
+      "maxRiskUsd": 0.12,
+      "entryPrice": 0.1048,
+      "stopPrice": 0.09432,
+      "takeProfitPrice": 0.12576,
+      "memo": "BUY RSI39 S0.1043",
+      "agentAddress": "GASXW5MP4ORRWZYK54XWXZSNVQLFMQV6NNK5QLEPZKG5TYN7M4AUAEE5",
+      "counterpartyAddress": "GBJYR5P6HCZDKRWMQCF5IIUE4YZG73HBJN6P55RT3ODIHUNA3LWKUBS6",
+      "txHash": "d2856afa228cd0aab33b18883f8f151908958bcfa2f16f814a92914cb399345f",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/d2856afa228cd0aab33b18883f8f151908958bcfa2f16f814a92914cb399345f",
+      "ledger": 6564070,
+      "journalTxHash": "04590266a45176290e5f31b5b6ecc35308ba3d6f58deeeac993837727d4c827f",
+      "journalIndex": 20
+    }
   }
 ]
