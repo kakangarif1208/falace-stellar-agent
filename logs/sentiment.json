@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-02 01:20 WIB",
-  "asOfUtc": "2027-01-01T18:20:50.577928+00:00",
-  "sentiment": "bullish",
-  "score": 7,
-  "summary": "Stellar (XLM) is trading at $0.1076, up 0.84% in the last 24 hours, and recent press releases and news outlets highlight its future outlook and cross\u2011border payment utility.",
+  "asOf": "2027-01-02 02:21 WIB",
+  "asOfUtc": "2027-01-01T19:21:09.476550+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "XLM trades at $0.1079 with a modest 0.65% gain in 24h, reflecting limited price movement and neutral market sentiment.",
   "drivers": [
-    "Positive 24h price movement (+0.84%)",
-    "Stellar press releases announcing future outlook and product trends",
-    "Favorable mentions on Crypto.com and Coinbird news sites"
+    "modest 24h price increase",
+    "stable trading volume",
+    "neutral news flow"
   ],
   "headlines": [
     {
@@ -16,24 +16,44 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
       "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Stellar News Today (XLM) - Latest Updates & Trends",
-      "url": "https://www.coinbird.com/cryptocurrencies/stellar/news",
-      "snippet": "Latest Stellar news today with live updates, summaries, market sentiment, recent price moves, trends, and more from trusted sources."
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1076,
-    "change24hPct": 0.843
+    "xlm": 0.1079,
+    "change24hPct": 0.653
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.53,
-    "inferenceSeconds": 2.64,
-    "peakRssMB": 711.3,
+    "loadSeconds": 6.6,
+    "inferenceSeconds": 2.52,
+    "peakRssMB": 711.0,
     "status": "ok"
   },
   "advisory": true,
