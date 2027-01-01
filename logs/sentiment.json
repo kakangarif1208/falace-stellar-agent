@@ -1,19 +1,29 @@
 {
-  "asOf": "2027-01-01 18:21 WIB",
-  "asOfUtc": "2027-01-01T11:21:01.814814+00:00",
-  "sentiment": "neutral",
-  "score": -10,
-  "summary": "XLM trades marginally lower with no major news catalysts; price action reflects broader market consolidation.",
+  "asOf": "2027-01-01 19:20 WIB",
+  "asOfUtc": "2027-01-01T12:20:50.526131+00:00",
+  "sentiment": "bearish",
+  "score": -8,
+  "summary": "Stellar (XLM) is currently priced at $0.1074, down 1.20% over the past 24 hours. Recent coverage highlights a price decline driven by reduced demand and market concerns, suggesting cautious pessimism despite general crypto optimism.",
   "drivers": [
-    "-1.01% 24h price decline",
-    "absence of material headlines",
-    "general crypto market sideways movement"
+    "-1.20% price drop in the last 24 hours",
+    "Economic Times analysis stating Stellar price is falling",
+    "Broader crypto news emphasizing market uncertainty"
   ],
   "headlines": [
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Stellar price live today (01 Jan 2027) - Why Stellar price is falling ...",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/stellar-price/cryptodetail/symbol-xlm.cms",
+      "snippet": "Stellar price live updates on The Economic Times. Check out why Stellar price is falling (01 Jan 2027) today. Get detailed Stellar cryptocurrency price news, analysis and more."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -21,24 +31,34 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    },
+    {
+      "title": "Latest Cryptocurrency & Bitcoin (BTC) News | Seeking Alpha",
+      "url": "https://seekingalpha.com/market-news/cryptocurrency",
+      "snippet": "Get the latest cryptocurrency news on Bitcoin, Ethereum, Litecoin, Zcash, Dash, Ripple and others."
     }
   ],
   "price": {
-    "xlm": 0.1078,
-    "change24hPct": -1.01
+    "xlm": 0.1074,
+    "change24hPct": -1.196
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -41.75,
+    "score": -51.06,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -46,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+        "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 01 Jan 2027 11:43:13 +0000",
+        "positive": 0.0087,
+        "negative": 0.9126,
+        "neutral": 0.0786,
+        "score": -90.39,
+        "label": "negative"
+      },
       {
         "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
         "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +153,6 @@
         "neutral": 0.0219,
         "score": -96.35,
         "label": "negative"
-      },
-      {
-        "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-        "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 08:38:29 +0000",
-        "positive": 0.6636,
-        "negative": 0.0774,
-        "neutral": 0.2589,
-        "score": 58.62,
-        "label": "positive"
       },
       {
         "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
@@ -223,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.71,
-    "inferenceSeconds": 2.97,
-    "peakRssMB": 673.9,
+    "loadSeconds": 6.63,
+    "inferenceSeconds": 3.37,
+    "peakRssMB": 675.4,
     "status": "ok"
   },
   "advisory": true,
