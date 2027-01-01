@@ -1,19 +1,19 @@
 {
-  "asOf": "2027-01-01 22:21 WIB",
-  "asOfUtc": "2027-01-01T15:21:16.337947+00:00",
+  "asOf": "2027-01-01 23:21 WIB",
+  "asOfUtc": "2027-01-01T16:21:20.636831+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1075,
-    "change24hPct": -0.371
+    "xlm": 0.1078,
+    "change24hPct": 1.316
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -34.6,
+    "score": -37.23,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -21,6 +21,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+        "url": "https://cointelegraph.com/news/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 01 Jan 2027 16:14:13 +0000",
+        "positive": 0.0151,
+        "negative": 0.9723,
+        "neutral": 0.0126,
+        "score": -95.73,
+        "label": "negative"
+      },
       {
         "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
         "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,15 +110,15 @@
         "label": "negative"
       },
       {
-        "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
-        "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 12:40:29 +0000",
-        "positive": 0.0249,
-        "negative": 0.5057,
-        "neutral": 0.4694,
-        "score": -48.08,
-        "label": "negative"
+        "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+        "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+        "source": "Decrypt",
+        "pubDate": "Fri, 01 Jan 2027 16:01:04 +0000",
+        "positive": 0.0364,
+        "negative": 0.0287,
+        "neutral": 0.935,
+        "score": 0.77,
+        "label": "neutral"
       },
       {
         "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
@@ -185,22 +196,11 @@
         "neutral": 0.0453,
         "score": -92.67,
         "label": "negative"
-      },
-      {
-        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 17:01:02 +0000",
-        "positive": 0.0208,
-        "negative": 0.0697,
-        "neutral": 0.9095,
-        "score": -4.89,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.65,
-    "inferenceSeconds": 3.07,
-    "peakRssMB": 700.9,
+    "loadSeconds": 6.75,
+    "inferenceSeconds": 3.31,
+    "peakRssMB": 641.0,
     "status": "ok"
   },
   "advisory": true,
