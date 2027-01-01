@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-01 15:21 WIB",
-  "asOfUtc": "2027-01-01T08:21:14.932818+00:00",
-  "sentiment": "bearish",
-  "score": -18,
-  "summary": "XLM is down 2.11% to $0.1066 with no substantive project-specific news in the feed, only generic aggregator and press page links. Sentiment is mildly negative, tracking broader market drift and lack of fresh catalysts.",
+  "asOf": "2027-01-01 16:21 WIB",
+  "asOfUtc": "2027-01-01T09:21:08.680405+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "Stellar (XLM) is trading at $0.1067, down 1.84% over 24 hours, but the provided headlines contain no specific market-moving news to shift sentiment. Without clear catalysts, the outlook remains neutral.",
   "drivers": [
-    "2.11% 24h price decline",
-    "No fresh Stellar-specific news catalysts",
-    "Generic aggregator headlines only"
+    "Minor 24-hour price decline of 1.84%",
+    "No specific bullish or bearish news in provided sources",
+    "Lack of clear market catalyst for XLM"
   ],
   "headlines": [
     {
@@ -16,14 +16,14 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
       "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     },
     {
       "title": "Latest news on Stellar | Cointelegraph",
@@ -36,9 +36,9 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
     },
     {
       "title": "Cryptocurrency News - Coinspeaker",
@@ -46,14 +46,14 @@
       "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Latest Crypto News - CoinDesk",
+      "url": "https://www.coindesk.com/latest-crypto-news",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     }
   ],
   "price": {
-    "xlm": 0.1066,
-    "change24hPct": -2.112
+    "xlm": 0.1067,
+    "change24hPct": -1.84
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.74,
-    "inferenceSeconds": 7.72,
-    "peakRssMB": 636.5,
+    "loadSeconds": 6.93,
+    "inferenceSeconds": 3.33,
+    "peakRssMB": 655.4,
     "status": "ok"
   },
   "advisory": true,
