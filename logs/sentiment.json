@@ -1,19 +1,19 @@
 {
-  "asOf": "2027-01-01 23:21 WIB",
-  "asOfUtc": "2027-01-01T16:21:20.636831+00:00",
+  "asOf": "2027-01-02 00:20 WIB",
+  "asOfUtc": "2027-01-01T17:20:57.025848+00:00",
   "sentiment": "unavailable",
   "score": 0,
   "summary": "Sentiment unavailable this hour.",
   "drivers": [],
   "headlines": [],
   "price": {
-    "xlm": 0.1078,
-    "change24hPct": 1.316
+    "xlm": 0.1083,
+    "change24hPct": 2.363
   },
   "model": null,
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -37.23,
+    "score": -33.84,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -22,8 +22,19 @@
     ],
     "perHeadline": [
       {
+        "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
+        "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 01 Jan 2027 17:13:39 +0000",
+        "positive": 0.0266,
+        "negative": 0.2872,
+        "neutral": 0.6862,
+        "score": -26.05,
+        "label": "neutral"
+      },
+      {
         "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-        "url": "https://cointelegraph.com/news/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
         "pubDate": "Fri, 01 Jan 2027 16:14:13 +0000",
         "positive": 0.0151,
@@ -96,17 +107,6 @@
         "negative": 0.959,
         "neutral": 0.0232,
         "score": -94.11,
-        "label": "negative"
-      },
-      {
-        "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 16:59:29 +0000",
-        "positive": 0.0183,
-        "negative": 0.8203,
-        "neutral": 0.1614,
-        "score": -80.19,
         "label": "negative"
       },
       {
@@ -198,9 +198,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.75,
-    "inferenceSeconds": 3.31,
-    "peakRssMB": 641.0,
+    "loadSeconds": 6.79,
+    "inferenceSeconds": 2.32,
+    "peakRssMB": 709.3,
     "status": "ok"
   },
   "advisory": true,
