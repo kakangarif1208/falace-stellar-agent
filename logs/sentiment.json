@@ -1,19 +1,44 @@
 {
-  "asOf": "2027-01-02 00:20 WIB",
-  "asOfUtc": "2027-01-01T17:20:57.025848+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2027-01-02 01:20 WIB",
+  "asOfUtc": "2027-01-01T18:20:50.577928+00:00",
+  "sentiment": "bullish",
+  "score": 7,
+  "summary": "Stellar (XLM) is trading at $0.1076, up 0.84% in the last 24 hours, and recent press releases and news outlets highlight its future outlook and cross\u2011border payment utility.",
+  "drivers": [
+    "Positive 24h price movement (+0.84%)",
+    "Stellar press releases announcing future outlook and product trends",
+    "Favorable mentions on Crypto.com and Coinbird news sites"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Stellar News Today (XLM) - Latest Updates & Trends",
+      "url": "https://www.coinbird.com/cryptocurrencies/stellar/news",
+      "snippet": "Latest Stellar news today with live updates, summaries, market sentiment, recent price moves, trends, and more from trusted sources."
+    }
+  ],
   "price": {
-    "xlm": 0.1083,
-    "change24hPct": 2.363
+    "xlm": 0.1076,
+    "change24hPct": 0.843
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -33.84,
+    "score": -27.97,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -110,6 +135,17 @@
         "label": "negative"
       },
       {
+        "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+        "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+        "source": "Decrypt",
+        "pubDate": "Fri, 01 Jan 2027 18:01:03 +0000",
+        "positive": 0.0421,
+        "negative": 0.0286,
+        "neutral": 0.9293,
+        "score": 1.35,
+        "label": "neutral"
+      },
+      {
         "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
         "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
         "source": "Decrypt",
@@ -185,24 +221,13 @@
         "neutral": 0.7963,
         "score": 0.41,
         "label": "neutral"
-      },
-      {
-        "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
-        "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 17:46:32 +0000",
-        "positive": 0.014,
-        "negative": 0.9407,
-        "neutral": 0.0453,
-        "score": -92.67,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 6.79,
-    "inferenceSeconds": 2.32,
-    "peakRssMB": 709.3,
+    "loadSeconds": 6.53,
+    "inferenceSeconds": 2.64,
+    "peakRssMB": 711.3,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
