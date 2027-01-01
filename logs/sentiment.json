@@ -1,29 +1,19 @@
 {
-  "asOf": "2027-01-01 19:20 WIB",
-  "asOfUtc": "2027-01-01T12:20:50.526131+00:00",
-  "sentiment": "bearish",
-  "score": -8,
-  "summary": "Stellar (XLM) is currently priced at $0.1074, down 1.20% over the past 24 hours. Recent coverage highlights a price decline driven by reduced demand and market concerns, suggesting cautious pessimism despite general crypto optimism.",
+  "asOf": "2027-01-01 20:21 WIB",
+  "asOfUtc": "2027-01-01T13:21:29.727122+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "XLM shows modest 24-hour decline amid mixed crypto market sentiment, with price action reflecting short-term volatility rather than a clear trend shift.",
   "drivers": [
-    "-1.20% price drop in the last 24 hours",
-    "Economic Times analysis stating Stellar price is falling",
-    "Broader crypto news emphasizing market uncertainty"
+    "24h price dip of 1.73% prompting short-term caution",
+    "Broader crypto market uncertainty affecting altcoin momentum",
+    "Ongoing Stellar ecosystem developments supporting medium-term outlook"
   ],
   "headlines": [
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
     {
       "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
       "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Stellar price live today (01 Jan 2027) - Why Stellar price is falling ...",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/stellar-price/cryptodetail/symbol-xlm.cms",
-      "snippet": "Stellar price live updates on The Economic Times. Check out why Stellar price is falling (01 Jan 2027) today. Get detailed Stellar cryptocurrency price news, analysis and more."
     },
     {
       "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
@@ -31,9 +21,14 @@
       "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
     },
     {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
     },
     {
       "title": "Cryptocurrency News - Coinspeaker",
@@ -41,24 +36,29 @@
       "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Latest Cryptocurrency & Bitcoin (BTC) News | Seeking Alpha",
-      "url": "https://seekingalpha.com/market-news/cryptocurrency",
-      "snippet": "Get the latest cryptocurrency news on Bitcoin, Ethereum, Litecoin, Zcash, Dash, Ripple and others."
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
     }
   ],
   "price": {
-    "xlm": 0.1074,
-    "change24hPct": -1.196
+    "xlm": 0.1079,
+    "change24hPct": -1.73
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -51.06,
+    "score": -50.88,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -66,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+        "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Fri, 01 Jan 2027 12:20:41 +0000",
+        "positive": 0.0205,
+        "negative": 0.9545,
+        "neutral": 0.025,
+        "score": -93.41,
+        "label": "negative"
+      },
       {
         "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
         "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,17 +152,6 @@
         "negative": 0.9472,
         "neutral": 0.0205,
         "score": -91.5,
-        "label": "negative"
-      },
-      {
-        "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-        "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 10:25:50 +0000",
-        "positive": 0.0073,
-        "negative": 0.9708,
-        "neutral": 0.0219,
-        "score": -96.35,
         "label": "negative"
       },
       {
@@ -243,9 +243,9 @@
         "label": "negative"
       }
     ],
-    "loadSeconds": 6.63,
-    "inferenceSeconds": 3.37,
-    "peakRssMB": 675.4,
+    "loadSeconds": 6.72,
+    "inferenceSeconds": 2.57,
+    "peakRssMB": 713.1,
     "status": "ok"
   },
   "advisory": true,
