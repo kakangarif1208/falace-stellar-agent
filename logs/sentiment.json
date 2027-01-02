@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-02 11:21 WIB",
-  "asOfUtc": "2027-01-02T04:21:13.639279+00:00",
+  "asOf": "2027-01-02 12:20 WIB",
+  "asOfUtc": "2027-01-02T05:20:55.536261+00:00",
   "sentiment": "bearish",
-  "score": -25,
-  "summary": "XLM declined 2.83% in 24h, and recent headlines offer no clear bullish catalyst, indicating weak bearish sentiment.",
+  "score": -30,
+  "summary": "XLM is down 2.64% in 24h, and the recent headlines are generic source links without specific bullish or bearish catalysts.",
   "drivers": [
-    "XLM down 2.83% in 24h",
-    "No specific bullish Stellar news",
-    "Generic market coverage"
+    "XLM down 2.64% in 24h",
+    "Generic news source links",
+    "No concrete sentiment drivers"
   ],
   "headlines": [
     {
@@ -16,19 +16,19 @@
       "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
     },
     {
-      "title": "Stellar price live today (02 Jan 2027) - Why Stellar price is up by 1. ...",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/stellar-price/cryptodetail/symbol-xlm.cms",
-      "snippet": "Stellar price live updates on The Economic Times. Check out why Stellar price is up (02 Jan 2027) today. Get detailed Stellar cryptocurrency price news, analysis and more."
-    },
-    {
-      "title": "Stellar News Today (XLM) - Latest Updates & Trends",
-      "url": "https://www.coinbird.com/cryptocurrencies/stellar/news",
-      "snippet": "Latest Stellar news today with live updates, summaries, market sentiment, recent price moves, trends, and more from trusted sources."
-    },
-    {
       "title": "Press releases - Stellar",
       "url": "https://stellar.org/press",
       "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
     },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
@@ -36,24 +36,24 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
-    },
-    {
-      "title": "Crypto Market News Today - CoinMarketCap",
-      "url": "https://coinmarketcap.com/top-stories/",
-      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
     },
     {
       "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
       "url": "https://www.forbes.com/digital-assets/news/",
       "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
+    },
+    {
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     }
   ],
   "price": {
-    "xlm": 0.1031,
-    "change24hPct": -2.828
+    "xlm": 0.1032,
+    "change24hPct": -2.642
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.19,
-    "inferenceSeconds": 2.57,
-    "peakRssMB": 710.4,
+    "loadSeconds": 6.34,
+    "inferenceSeconds": 2.39,
+    "peakRssMB": 711.2,
     "status": "ok"
   },
   "advisory": true,
