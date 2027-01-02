@@ -1,19 +1,64 @@
 {
-  "asOf": "2027-01-02 14:20 WIB",
-  "asOfUtc": "2027-01-02T07:20:41.996747+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2027-01-02 15:20 WIB",
+  "asOfUtc": "2027-01-02T08:20:52.180146+00:00",
+  "sentiment": "neutral",
+  "score": -10,
+  "summary": "XLM is down 3.75% in 24 hours to $0.1026, indicating mild short-term weakness without clear directional news from the listed sources.",
+  "drivers": [
+    "24-hour price decline of 3.75%",
+    "No specific bullish headlines provided",
+    "Broad market sources listed without concrete updates"
+  ],
+  "headlines": [
+    {
+      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
+      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
+      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
+    },
+    {
+      "title": "Press releases - Stellar",
+      "url": "https://stellar.org/press",
+      "snippet": "A collection of all Stellar news and press releases"
+    },
+    {
+      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
+      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
+      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
+    },
+    {
+      "title": "Latest news on Stellar | Cointelegraph",
+      "url": "https://cointelegraph.com/tags/stellar",
+      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
+    },
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+    },
+    {
+      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/",
+      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    }
+  ],
   "price": {
-    "xlm": 0.1034,
-    "change24hPct": -2.911
+    "xlm": 0.1026,
+    "change24hPct": -3.752
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -27.97,
+    "score": -21.47,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -21,6 +66,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "China proposes AI law requiring companies to keep systems under control",
+        "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Sat, 02 Jan 2027 07:31:00 +0000",
+        "positive": 0.1287,
+        "negative": 0.031,
+        "neutral": 0.8404,
+        "score": 9.77,
+        "label": "neutral"
+      },
       {
         "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
         "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -97,17 +153,6 @@
         "neutral": 0.9211,
         "score": 4.63,
         "label": "neutral"
-      },
-      {
-        "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-        "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 17:32:01 +0000",
-        "positive": 0.0178,
-        "negative": 0.959,
-        "neutral": 0.0232,
-        "score": -94.11,
-        "label": "negative"
       },
       {
         "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
@@ -198,11 +243,11 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.17,
-    "inferenceSeconds": 2.4,
-    "peakRssMB": 711.2,
+    "loadSeconds": 6.51,
+    "inferenceSeconds": 2.35,
+    "peakRssMB": 713.6,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
