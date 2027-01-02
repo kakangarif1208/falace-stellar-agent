@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-02 12:20 WIB",
-  "asOfUtc": "2027-01-02T05:20:55.536261+00:00",
-  "sentiment": "bearish",
-  "score": -30,
-  "summary": "XLM is down 2.64% in 24h, and the recent headlines are generic source links without specific bullish or bearish catalysts.",
+  "asOf": "2027-01-02 13:20 WIB",
+  "asOfUtc": "2027-01-02T06:20:51.244360+00:00",
+  "sentiment": "neutral",
+  "score": -10,
+  "summary": "XLM is down 2.64% in 24 hours to $0.1033, but headlines are generic news aggregators with no major fundamental catalysts, suggesting mild short-term weakness without clear directional conviction. Overall sentiment is neutral with a slight bearish tilt from the recent price decline.",
   "drivers": [
-    "XLM down 2.64% in 24h",
-    "Generic news source links",
-    "No concrete sentiment drivers"
+    "XLM price down 2.64% in 24h",
+    "No specific bullish catalysts in recent headlines",
+    "News flow dominated by generic aggregator updates, lacking event-driven momentum"
   ],
   "headlines": [
     {
@@ -29,31 +29,11 @@
       "title": "Latest news on Stellar | Cointelegraph",
       "url": "https://cointelegraph.com/tags/stellar",
       "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
-    {
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
-    },
-    {
-      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
-      "url": "https://www.forbes.com/digital-assets/news/",
-      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
-    },
-    {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     }
   ],
   "price": {
-    "xlm": 0.1032,
-    "change24hPct": -2.642
+    "xlm": 0.1033,
+    "change24hPct": -2.639
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.34,
-    "inferenceSeconds": 2.39,
-    "peakRssMB": 711.2,
+    "loadSeconds": 6.13,
+    "inferenceSeconds": 2.45,
+    "peakRssMB": 690.6,
     "status": "ok"
   },
   "advisory": true,
