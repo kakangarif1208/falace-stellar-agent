@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-02 19:20 WIB",
-  "asOfUtc": "2027-01-02T12:20:50.377315+00:00",
+  "asOf": "2027-01-02 20:20 WIB",
+  "asOfUtc": "2027-01-02T13:20:59.647516+00:00",
   "sentiment": "bearish",
-  "score": -25,
-  "summary": "XLM is down 3.9% in 24 hours with no specific positive catalysts evident in the latest news feeds, suggesting mild bearish pressure amid broader market consolidation.",
+  "score": -35,
+  "summary": "Stellar (XLM) is down about 5% in the last 24 hours, reflecting a bearish short\u2011term outlook amid limited positive news.",
   "drivers": [
-    "24h price decline of 3.91%",
-    "Absence of positive news catalysts in major feeds",
-    "General crypto market risk-off tone"
+    "4.8% price decline in 24h",
+    "General crypto market pressure",
+    "Absence of clear bullish catalysts"
   ],
   "headlines": [
     {
@@ -36,24 +36,24 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Latest Crypto News - CoinDesk",
-      "url": "https://www.coindesk.com/latest-crypto-news",
-      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
-    },
-    {
-      "title": "CoinMeta: 24/7 Crypto Breaking News & Market Updates",
-      "url": "https://www.coinmeta.com/en",
-      "snippet": "CoinMeta delivers 24/7 real-time crypto flash news. Track breaking market trends, Bitcoin updates, and Web3 insights instantly to stay ahead."
-    },
-    {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
       "url": "https://www.bloomberg.com/latest/crypto",
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+    },
+    {
+      "title": "Crypto News | Barron's",
+      "url": "https://www.barrons.com/topics/cryptocurrencies",
+      "snippet": "Up-to-date crypto news at Barron's. Latest breaking news about Bitcoin, Ethereum, blockchain, Altcoins, and cryptocurrency trends."
     }
   ],
   "price": {
-    "xlm": 0.1032,
-    "change24hPct": -3.911
+    "xlm": 0.1027,
+    "change24hPct": -4.819
   },
   "model": "openrouter/free",
   "finbert": {
@@ -243,9 +243,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.52,
-    "inferenceSeconds": 2.39,
-    "peakRssMB": 709.2,
+    "loadSeconds": 6.18,
+    "inferenceSeconds": 2.6,
+    "peakRssMB": 687.8,
     "status": "ok"
   },
   "advisory": true,
