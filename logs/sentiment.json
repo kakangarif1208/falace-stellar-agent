@@ -1,19 +1,44 @@
 {
-  "asOf": "2027-01-02 22:20 WIB",
-  "asOfUtc": "2027-01-02T15:20:43.583887+00:00",
-  "sentiment": "unavailable",
-  "score": 0,
-  "summary": "Sentiment unavailable this hour.",
-  "drivers": [],
-  "headlines": [],
+  "asOf": "2027-01-02 23:20 WIB",
+  "asOfUtc": "2027-01-02T16:20:58.233501+00:00",
+  "sentiment": "bearish",
+  "score": -40,
+  "summary": "XLM dropped 5.66% in 24 hours to $0.1017, and the available headlines are generic news-aggregator pages with no XLM-specific or market-positive catalysts to offset the price weakness. Absence of supportive news alongside a sharp daily decline points to bearish near-term sentiment.",
+  "drivers": [
+    "XLM down 5.66% in 24h to $0.1017",
+    "No XLM-specific bullish catalysts in headlines",
+    "Only generic market news coverage, no offsetting positive signals"
+  ],
+  "headlines": [
+    {
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
+      "url": "https://www.bloomberg.com/latest/crypto",
+      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+    },
+    {
+      "title": "Markets - CoinDesk",
+      "url": "https://www.coindesk.com/markets",
+      "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
+    },
+    {
+      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
+    }
+  ],
   "price": {
-    "xlm": 0.1019,
-    "change24hPct": -5.209
+    "xlm": 0.1017,
+    "change24hPct": -5.659
   },
-  "model": null,
+  "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -27.72,
+    "score": -22.02,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -110,6 +135,17 @@
         "label": "negative"
       },
       {
+        "title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+        "url": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+        "source": "Decrypt",
+        "pubDate": "Sat, 02 Jan 2027 16:01:04 +0000",
+        "positive": 0.0383,
+        "negative": 0.0239,
+        "neutral": 0.9378,
+        "score": 1.44,
+        "label": "neutral"
+      },
+      {
         "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
         "url": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
         "source": "Decrypt",
@@ -185,24 +221,13 @@
         "neutral": 0.9332,
         "score": 1.4,
         "label": "neutral"
-      },
-      {
-        "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-        "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 20:56:52 +0000",
-        "positive": 0.0171,
-        "negative": 0.9143,
-        "neutral": 0.0686,
-        "score": -89.72,
-        "label": "negative"
       }
     ],
-    "loadSeconds": 6.54,
-    "inferenceSeconds": 2.45,
-    "peakRssMB": 711.8,
+    "loadSeconds": 6.52,
+    "inferenceSeconds": 2.4,
+    "peakRssMB": 711.4,
     "status": "ok"
   },
   "advisory": true,
-  "note": "LLM sentiment is read-only and never affects trades. Reason unavailable: no news results"
+  "note": "LLM sentiment is read-only and advisory only. It never changes a signal, a trade, or any risk rule."
 }
