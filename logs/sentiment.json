@@ -1,35 +1,15 @@
 {
-  "asOf": "2027-01-02 20:20 WIB",
-  "asOfUtc": "2027-01-02T13:20:59.647516+00:00",
+  "asOf": "2027-01-02 21:20 WIB",
+  "asOfUtc": "2027-01-02T14:20:47.286466+00:00",
   "sentiment": "bearish",
   "score": -35,
-  "summary": "Stellar (XLM) is down about 5% in the last 24 hours, reflecting a bearish short\u2011term outlook amid limited positive news.",
+  "summary": "XLM is down 5.01% to $0.1023 in the past 24 hours, underperforming amid a broadly cautious crypto tape. The supplied headlines are generic aggregator pages with no XLM-specific catalysts, so the move reads as sentiment-driven weakness rather than news-driven.",
   "drivers": [
-    "4.8% price decline in 24h",
-    "General crypto market pressure",
-    "Absence of clear bullish catalysts"
+    "5% 24h price decline",
+    "No XLM-specific positive catalysts in headlines",
+    "Broad crypto market caution"
   ],
   "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
@@ -41,24 +21,24 @@
       "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
     },
     {
-      "title": "Crypto News",
-      "url": "https://crypto.news/",
-      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
+      "title": "Cryptocurrency News - Coinspeaker",
+      "url": "https://www.coinspeaker.com/news/crypto/",
+      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
     },
     {
-      "title": "Crypto News | Barron's",
-      "url": "https://www.barrons.com/topics/cryptocurrencies",
-      "snippet": "Up-to-date crypto news at Barron's. Latest breaking news about Bitcoin, Ethereum, blockchain, Altcoins, and cryptocurrency trends."
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     }
   ],
   "price": {
-    "xlm": 0.1027,
-    "change24hPct": -4.819
+    "xlm": 0.1023,
+    "change24hPct": -5.014
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -27.4,
+    "score": -27.72,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -66,6 +46,28 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Sat, 02 Jan 2027 13:53:00 +0000",
+        "positive": 0.0331,
+        "negative": 0.0565,
+        "neutral": 0.9104,
+        "score": -2.33,
+        "label": "neutral"
+      },
+      {
+        "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+        "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Sat, 02 Jan 2027 13:38:00 +0000",
+        "positive": 0.0152,
+        "negative": 0.8764,
+        "neutral": 0.1084,
+        "score": -86.12,
+        "label": "negative"
+      },
       {
         "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
         "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,17 +124,6 @@
         "label": "positive"
       },
       {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 01 Jan 2027 13:31:03 +0000",
-        "positive": 0.0331,
-        "negative": 0.0565,
-        "neutral": 0.9104,
-        "score": -2.33,
-        "label": "neutral"
-      },
-      {
         "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
         "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph",
@@ -144,15 +135,15 @@
         "label": "negative"
       },
       {
-        "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-        "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Fri, 01 Jan 2027 11:43:13 +0000",
-        "positive": 0.0087,
-        "negative": 0.9126,
-        "neutral": 0.0786,
-        "score": -90.39,
-        "label": "negative"
+        "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
+        "url": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+        "source": "Decrypt",
+        "pubDate": "Sat, 02 Jan 2027 14:01:03 +0000",
+        "positive": 0.0885,
+        "negative": 0.1777,
+        "neutral": 0.7338,
+        "score": -8.92,
+        "label": "neutral"
       },
       {
         "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
@@ -230,22 +221,11 @@
         "neutral": 0.0686,
         "score": -89.72,
         "label": "negative"
-      },
-      {
-        "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
-        "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-        "source": "Decrypt",
-        "pubDate": "Wed, 30 Dec 2026 18:46:04 +0000",
-        "positive": 0.1039,
-        "negative": 0.0998,
-        "neutral": 0.7963,
-        "score": 0.41,
-        "label": "neutral"
       }
     ],
-    "loadSeconds": 6.18,
-    "inferenceSeconds": 2.6,
-    "peakRssMB": 687.8,
+    "loadSeconds": 6.55,
+    "inferenceSeconds": 2.5,
+    "peakRssMB": 711.9,
     "status": "ok"
   },
   "advisory": true,
