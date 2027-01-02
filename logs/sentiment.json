@@ -1,64 +1,44 @@
 {
-  "asOf": "2027-01-02 15:20 WIB",
-  "asOfUtc": "2027-01-02T08:20:52.180146+00:00",
-  "sentiment": "neutral",
+  "asOf": "2027-01-02 16:21 WIB",
+  "asOfUtc": "2027-01-02T09:21:14.822191+00:00",
+  "sentiment": "bearish",
   "score": -10,
-  "summary": "XLM is down 3.75% in 24 hours to $0.1026, indicating mild short-term weakness without clear directional news from the listed sources.",
+  "summary": "XLM is down 3.09% in 24h, while the recent headlines are generic crypto news sources without specific XLM catalysts.",
   "drivers": [
-    "24-hour price decline of 3.75%",
-    "No specific bullish headlines provided",
-    "Broad market sources listed without concrete updates"
+    "XLM price down 3.09% in 24h",
+    "Generic crypto news headlines",
+    "No specific XLM news"
   ],
   "headlines": [
-    {
-      "title": "Latest Stellar News - (XLM) Future Outlook, Trends & Market Insights",
-      "url": "https://coinmarketcap.com/cmc-ai/stellar/latest-updates/",
-      "snippet": "Latest Stellar News - Discover Market Trends, Price Updates, and Insights on the Future of Stellar for Traders and Investors."
-    },
-    {
-      "title": "Press releases - Stellar",
-      "url": "https://stellar.org/press",
-      "snippet": "A collection of all Stellar news and press releases"
-    },
-    {
-      "title": "Stellar (XLM) Latest News & Market Updates - Crypto.com",
-      "url": "https://crypto.com/us/coins-ai/stellar/latest-news",
-      "snippet": "Discover the latest Stellar (XLM) news, price updates, and market insights. What is the investors' sentiment and future outlook for Stellar (XLM)."
-    },
-    {
-      "title": "Latest news on Stellar | Cointelegraph",
-      "url": "https://cointelegraph.com/tags/stellar",
-      "snippet": "Find the latest XLM crypto news with 24-hour trading volume, predictions, live price updates for Stellar cryptocurrency, blockchain at Cointelegraph."
-    },
     {
       "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "url": "https://www.coindesk.com/",
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+      "title": "Crypto Market News Today - CoinMarketCap",
+      "url": "https://coinmarketcap.com/top-stories/",
+      "snippet": "Read the latest crypto market news stories for major cryptocurrency coins, tokens and companies. 24h coverage with new content added throughout the day."
     },
     {
-      "title": "Cryptocurrency pricing, market & regulation news - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/",
-      "snippet": "Get the latest cryptocurrency market news, pricing and regulation information to inform your defi investment strategy. From bitcoin to altcoins, Yahoo Finance has you covered."
+      "title": "Today's Latest Crypto News & NFT, Blockchain, Web3 Updates - Forbes",
+      "url": "https://www.forbes.com/digital-assets/news/",
+      "snippet": "Forbes' comprehensive source for the latest cryptocurrency news, cutting-edge blockchain updates, Web3 developments, and all things Bitcoin."
     },
     {
-      "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
-      "url": "https://www.bloomberg.com/latest/crypto",
-      "snippet": "See the latest on Crypto. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time."
+      "title": "Crypto News",
+      "url": "https://crypto.news/",
+      "snippet": "crypto.news delivers breaking Bitcoin, Ethereum, XRP and altcoin news 24/7. Market analysis, regulation updates, on-chain data, and expert commentary \u2014 everything serious crypto readers need."
     }
   ],
   "price": {
-    "xlm": 0.1026,
-    "change24hPct": -3.752
+    "xlm": 0.1034,
+    "change24hPct": -3.093
   },
   "model": "openrouter/free",
   "finbert": {
     "model": "ProsusAI/finbert",
-    "score": -21.47,
+    "score": -27.4,
     "label": "bearish",
     "headlines": 16,
     "sources": [
@@ -66,6 +46,17 @@
       "Decrypt"
     ],
     "perHeadline": [
+      {
+        "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+        "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "pubDate": "Sat, 02 Jan 2027 08:51:00 +0000",
+        "positive": 0.0429,
+        "negative": 0.9448,
+        "neutral": 0.0123,
+        "score": -90.19,
+        "label": "negative"
+      },
       {
         "title": "China proposes AI law requiring companies to keep systems under control",
         "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -142,17 +133,6 @@
         "neutral": 0.0786,
         "score": -90.39,
         "label": "negative"
-      },
-      {
-        "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
-        "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph",
-        "pubDate": "Thu, 31 Dec 2026 18:00:00 +0000",
-        "positive": 0.0626,
-        "negative": 0.0163,
-        "neutral": 0.9211,
-        "score": 4.63,
-        "label": "neutral"
       },
       {
         "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
@@ -243,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.51,
-    "inferenceSeconds": 2.35,
-    "peakRssMB": 713.6,
+    "loadSeconds": 6.2,
+    "inferenceSeconds": 2.4,
+    "peakRssMB": 709.5,
     "status": "ok"
   },
   "advisory": true,
