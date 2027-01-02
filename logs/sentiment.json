@@ -1,13 +1,13 @@
 {
-  "asOf": "2027-01-02 07:20 WIB",
-  "asOfUtc": "2027-01-02T00:20:48.243393+00:00",
-  "sentiment": "bearish",
-  "score": -15,
-  "summary": "XLM declined 2.82% in the last 24 hours with no major positive catalysts evident from the generic news sources provided.",
+  "asOf": "2027-01-02 08:21 WIB",
+  "asOfUtc": "2027-01-02T01:21:10.802324+00:00",
+  "sentiment": "neutral",
+  "score": 0,
+  "summary": "Stellar (XLM) is currently priced at $0.1027, down 3.30% in the last 24 hours. Although several crypto news platforms are active, none point to a specific adverse event for XLM, leading to a balanced outlook.",
   "drivers": [
-    "2.82% price drop over 24h",
-    "No XLM-specific bullish headlines in the feed",
-    "Broad market uncertainty reflected in generic crypto news coverage"
+    "XLM price fell 3.30% over the past day.",
+    "Headlines from CoinDesk, Barron's, Bloomberg, and CoinMarketCap focus on general cryptocurrency news rather than XLM-specific developments.",
+    "Absence of prominent negative news regarding Stellar amid modest price pullback."
   ],
   "headlines": [
     {
@@ -16,9 +16,9 @@
       "snippet": "Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates."
     },
     {
-      "title": "Cryptocurrency News - Coinspeaker",
-      "url": "https://www.coinspeaker.com/news/crypto/",
-      "snippet": "Stay up to date and explore the latest news stories about cryptocurrencies including price forecasts, expert analyses and much more we know about cryptos."
+      "title": "Crypto News | Barron's",
+      "url": "https://www.barrons.com/topics/cryptocurrencies",
+      "snippet": "Up-to-date crypto news at Barron's. Latest breaking news about Bitcoin, Ethereum, blockchain, Altcoins, and cryptocurrency trends."
     },
     {
       "title": "Crypto: Trending News, Latest Updates, Analysis - Bloomberg.com",
@@ -32,8 +32,8 @@
     }
   ],
   "price": {
-    "xlm": 0.1035,
-    "change24hPct": -2.817
+    "xlm": 0.1027,
+    "change24hPct": -3.296
   },
   "model": "openrouter/free",
   "finbert": {
@@ -223,9 +223,9 @@
         "label": "neutral"
       }
     ],
-    "loadSeconds": 6.49,
-    "inferenceSeconds": 2.48,
-    "peakRssMB": 694.8,
+    "loadSeconds": 6.51,
+    "inferenceSeconds": 2.54,
+    "peakRssMB": 672.3,
     "status": "ok"
   },
   "advisory": true,
